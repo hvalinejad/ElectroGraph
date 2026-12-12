@@ -1,0 +1,3298 @@
+{
+  "categories": [
+    {
+      "id": "fund",
+      "en": "Circuit fundamentals",
+      "fa": "مبانی مدار",
+      "color": "#38bdf8",
+      "order": 0
+    },
+    {
+      "id": "passive",
+      "en": "Passive components",
+      "fa": "قطعات پسیو",
+      "color": "#2dd4bf",
+      "order": 1
+    },
+    {
+      "id": "ac",
+      "en": "AC & resonance",
+      "fa": "جریان متناوب و تشدید",
+      "color": "#a78bfa",
+      "order": 2
+    },
+    {
+      "id": "analog",
+      "en": "Analog & filters",
+      "fa": "آنالوگ و فیلتر",
+      "color": "#f472b6",
+      "order": 3
+    },
+    {
+      "id": "semi",
+      "en": "Semiconductors",
+      "fa": "نیمه‌رساناها",
+      "color": "#fb923c",
+      "order": 4
+    },
+    {
+      "id": "em",
+      "en": "Electromagnetism",
+      "fa": "الکترومغناطیس",
+      "color": "#facc15",
+      "order": 5
+    },
+    {
+      "id": "power",
+      "en": "Power electronics",
+      "fa": "الکترونیک قدرت",
+      "color": "#34d399",
+      "order": 6
+    },
+    {
+      "id": "digital",
+      "en": "Digital & converters",
+      "fa": "دیجیتال و مبدل‌ها",
+      "color": "#60a5fa",
+      "order": 7
+    },
+    {
+      "id": "signal",
+      "en": "Signals & noise",
+      "fa": "سیگنال و نویز",
+      "color": "#e879f9",
+      "order": 8
+    },
+    {
+      "id": "rf",
+      "en": "RF & transmission",
+      "fa": "فرکانس رادیویی و انتقال",
+      "color": "#f87171",
+      "order": 9
+    },
+    {
+      "id": "control",
+      "en": "Control & stability",
+      "fa": "کنترل و پایداری",
+      "color": "#a3e635",
+      "order": 10
+    },
+    {
+      "id": "measure",
+      "en": "Measurement & sensors",
+      "fa": "اندازه‌گیری و حسگر",
+      "color": "#22d3ee",
+      "order": 11
+    }
+  ],
+  "nodes": [
+    {
+      "id": "charge",
+      "category": "fund",
+      "en": "Electric charge",
+      "fa": "بار الکتریکی",
+      "equation": "Q = Nq",
+      "desc_en": "N carriers of charge q.",
+      "desc_fa": "تعداد N حامل با بار q.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "current",
+      "category": "fund",
+      "en": "Electric current",
+      "fa": "جریان الکتریکی",
+      "equation": "I = dQ/dt",
+      "desc_en": "Rate of charge crossing a surface.",
+      "desc_fa": "نرخ عبور بار از یک سطح.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "voltage",
+      "category": "fund",
+      "en": "Electric potential difference",
+      "fa": "اختلاف پتانسیل",
+      "equation": "V = W/Q",
+      "desc_en": "W is energy transferred per charge.",
+      "desc_fa": "انرژی منتقل‌شده به ازای واحد بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "ohm",
+      "category": "fund",
+      "en": "Ohm’s law",
+      "fa": "قانون اهم",
+      "equation": "V = IR",
+      "desc_en": "Linear ohmic element, fixed temperature.",
+      "desc_fa": "عنصر اهمی خطی در دمای ثابت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1827,
+      "person_en": "Georg Simon Ohm",
+      "person_fa": "گئورگ سیمون اهم",
+      "history_en": "Publication of mathematical theory of the galvanic circuit.",
+      "history_fa": "انتشار نظریه ریاضی مدار گالوانیکی.",
+      "history_source": "https://ethw.org/Archives%3AHistory_of_IEEE_Since_1984_-_TECHNICAL_TOPICS"
+    },
+    {
+      "id": "power",
+      "category": "fund",
+      "en": "Electric power",
+      "fa": "توان الکتریکی",
+      "equation": "p(t) = v(t)i(t)",
+      "desc_en": "Passive sign convention.",
+      "desc_fa": "قرارداد علامت مصرف‌کننده.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "energy",
+      "category": "fund",
+      "en": "Electrical energy",
+      "fa": "انرژی الکتریکی",
+      "equation": "W = ∫ p(t) dt",
+      "desc_en": "Integral over the time interval.",
+      "desc_fa": "انتگرال توان در بازه زمانی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "joule",
+      "category": "fund",
+      "en": "Resistive heating",
+      "fa": "گرمایش ژول",
+      "equation": "P = I²R = V²/R",
+      "desc_en": "DC or RMS values for a linear resistor.",
+      "desc_fa": "مقادیر DC یا مؤثر در مقاومت خطی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "derivation_en": "Substitute V = IR into P = VI.",
+      "derivation_fa": "رابطه V = IR را در P = VI جای‌گذاری کنید."
+    },
+    {
+      "id": "resistivity",
+      "category": "fund",
+      "en": "Resistivity",
+      "fa": "مقاومت ویژه",
+      "equation": "R = ρℓ/A",
+      "desc_en": "Uniform conductor of length ℓ and area A.",
+      "desc_fa": "هادی یکنواخت با طول ℓ و سطح A.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "kcl",
+      "category": "fund",
+      "en": "Kirchhoff current law",
+      "fa": "قانون جریان کیرشهف",
+      "equation": "Σ Iₖ = 0",
+      "desc_en": "Lumped node without unmodelled charge storage.",
+      "desc_fa": "گره متمرکز بدون ذخیره بار مدل‌نشده.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1845,
+      "person_en": "Gustav Kirchhoff",
+      "person_fa": "گوستاو کیرشهف",
+      "history_en": "Publication of circuit laws.",
+      "history_fa": "انتشار قوانین مدار.",
+      "history_source": "https://ieeexplore.ieee.org/document/4066784"
+    },
+    {
+      "id": "kvl",
+      "category": "fund",
+      "en": "Kirchhoff voltage law",
+      "fa": "قانون ولتاژ کیرشهف",
+      "equation": "Σ Vₖ = 0",
+      "desc_en": "Lumped loop; induced emf included as a branch.",
+      "desc_fa": "حلقه متمرکز؛ نیروی محرکه القایی در مدل لحاظ شود.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1845,
+      "person_en": "Gustav Kirchhoff",
+      "person_fa": "گوستاو کیرشهف",
+      "history_en": "Publication of circuit laws.",
+      "history_fa": "انتشار قوانین مدار.",
+      "history_source": "https://ieeexplore.ieee.org/document/4066784"
+    },
+    {
+      "id": "seriesr",
+      "category": "fund",
+      "en": "Series resistors",
+      "fa": "مقاومت‌های سری",
+      "equation": "Rₑq = Σ Rₖ",
+      "desc_en": "Same current in every resistor.",
+      "desc_fa": "جریان مشترک در تمام مقاومت‌ها.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "parallelr",
+      "category": "fund",
+      "en": "Parallel resistors",
+      "fa": "مقاومت‌های موازی",
+      "equation": "1/Rₑq = Σ 1/Rₖ",
+      "desc_en": "Same voltage across every resistor.",
+      "desc_fa": "ولتاژ مشترک دو سر مقاومت‌ها.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "vdiv",
+      "category": "fund",
+      "en": "Voltage divider",
+      "fa": "تقسیم ولتاژ",
+      "equation": "Vₒ = VᵢR₂/(R₁+R₂)",
+      "desc_en": "Unloaded two-resistor divider.",
+      "desc_fa": "تقسیم‌کننده دو مقاومتی بدون بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "derivation_en": "KVL gives I = Vᵢ/(R₁+R₂); Ohm gives Vₒ = IR₂.",
+      "derivation_fa": "از KVL جریان I = Vᵢ/(R₁+R₂) و سپس Vₒ = IR₂ به دست می‌آید."
+    },
+    {
+      "id": "idiv",
+      "category": "fund",
+      "en": "Current divider",
+      "fa": "تقسیم جریان",
+      "equation": "I₁ = IₜR₂/(R₁+R₂)",
+      "desc_en": "Two parallel resistors.",
+      "desc_fa": "دو مقاومت موازی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "thevenin",
+      "category": "fund",
+      "en": "Thévenin equivalent",
+      "fa": "معادل تونن",
+      "equation": "V = Vₜₕ − IRₜₕ",
+      "desc_en": "Linear one-port; I delivered to load.",
+      "desc_fa": "تک‌درگاه خطی؛ I جریان تحویلی به بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1883,
+      "person_en": "Léon Charles Thévenin",
+      "person_fa": "لئون شارل تونن",
+      "history_en": "Thévenin published the voltage-source equivalent; Helmholtz had proposed it in 1853.",
+      "history_fa": "تونن معادل منبع ولتاژ را منتشر کرد؛ هلمهولتز در ۱۸۵۳ پیش‌تر آن را مطرح کرده بود.",
+      "history_source": "https://ieeexplore.ieee.org/document/48845"
+    },
+    {
+      "id": "norton",
+      "category": "fund",
+      "en": "Norton equivalent",
+      "fa": "معادل نورتن",
+      "equation": "Iₙ = Vₜₕ/Rₜₕ",
+      "desc_en": "Linear one-port with finite nonzero resistance.",
+      "desc_fa": "تک‌درگاه خطی با مقاومت محدود و غیرصفر.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1926,
+      "person_en": "Edward Lawry Norton",
+      "person_fa": "ادوارد لوری نورتن",
+      "history_en": "Independent current-source equivalent formulation.",
+      "history_fa": "صورت‌بندی مستقل معادل منبع جریان.",
+      "history_source": "https://technav.ieee.org/topic/equivalent-circuits/"
+    },
+    {
+      "id": "maxpower",
+      "category": "fund",
+      "en": "Maximum power transfer",
+      "fa": "انتقال بیشینه توان",
+      "equation": "Rᴸ = Rₜₕ; Pₘₐₓ = Vₜₕ²/(4Rₜₕ)",
+      "desc_en": "DC positive source resistance.",
+      "desc_fa": "منبع DC با مقاومت داخلی مثبت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "cap",
+      "category": "passive",
+      "en": "Capacitance",
+      "fa": "ظرفیت خازنی",
+      "equation": "Q = CV",
+      "desc_en": "Linear capacitor, constant C.",
+      "desc_fa": "خازن خطی با ظرفیت ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capcurrent",
+      "category": "passive",
+      "en": "Capacitor current",
+      "fa": "جریان خازن",
+      "equation": "i = C dv/dt",
+      "desc_en": "Constant C.",
+      "desc_fa": "ظرفیت ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capenergy",
+      "category": "passive",
+      "en": "Capacitor energy",
+      "fa": "انرژی خازن",
+      "equation": "W = ½CV²",
+      "desc_en": "Ideal linear capacitor.",
+      "desc_fa": "خازن خطی ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capseries",
+      "category": "passive",
+      "en": "Series capacitors",
+      "fa": "خازن‌های سری",
+      "equation": "1/Cₑq = Σ 1/Cₖ",
+      "desc_en": "Isolated intermediate nodes; incremental relation.",
+      "desc_fa": "گره‌های میانی ایزوله؛ رابطه افزایشی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capparallel",
+      "category": "passive",
+      "en": "Parallel capacitors",
+      "fa": "خازن‌های موازی",
+      "equation": "Cₑq = Σ Cₖ",
+      "desc_en": "Same terminal voltage.",
+      "desc_fa": "ولتاژ مشترک پایانه‌ها.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "ind",
+      "category": "passive",
+      "en": "Inductor voltage",
+      "fa": "ولتاژ سلف",
+      "equation": "v = L di/dt",
+      "desc_en": "Constant L, passive convention.",
+      "desc_fa": "اندوکتانس ثابت و قرارداد مصرف‌کننده.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indenergy",
+      "category": "passive",
+      "en": "Inductor energy",
+      "fa": "انرژی سلف",
+      "equation": "W = ½LI²",
+      "desc_en": "Ideal linear inductor.",
+      "desc_fa": "سلف خطی ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indseries",
+      "category": "passive",
+      "en": "Series inductors",
+      "fa": "سلف‌های سری",
+      "equation": "Lₑq = Σ Lₖ",
+      "desc_en": "No mutual coupling.",
+      "desc_fa": "بدون کوپل متقابل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indparallel",
+      "category": "passive",
+      "en": "Parallel inductors",
+      "fa": "سلف‌های موازی",
+      "equation": "1/Lₑq = Σ 1/Lₖ",
+      "desc_en": "No mutual coupling.",
+      "desc_fa": "بدون کوپل متقابل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rc",
+      "category": "passive",
+      "en": "RC time constant",
+      "fa": "ثابت زمانی RC",
+      "equation": "τ = RC",
+      "desc_en": "First-order RC circuit, R seen by C.",
+      "desc_fa": "مدار مرتبه اول؛ مقاومت دیده‌شده از خازن.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "KVL: Vᵢ = Ri + v; substitute i = C dv/dt. The coefficient of dv/dt is RC.",
+      "derivation_fa": "در KVL رابطه Vᵢ = Ri + v و سپس i = C dv/dt را جای‌گذاری کنید؛ ضریب مشتق RC است."
+    },
+    {
+      "id": "rcstep",
+      "category": "passive",
+      "en": "RC step response",
+      "fa": "پاسخ پله RC",
+      "equation": "v(t) = V𝒻 + (V₀−V𝒻)e^(−t/RC)",
+      "desc_en": "Constant final value and initial V₀.",
+      "desc_fa": "مقدار نهایی ثابت و ولتاژ اولیه V₀.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rl",
+      "category": "passive",
+      "en": "RL time constant",
+      "fa": "ثابت زمانی RL",
+      "equation": "τ = L/R",
+      "desc_en": "First-order RL circuit.",
+      "desc_fa": "مدار RL مرتبه اول.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rlstep",
+      "category": "passive",
+      "en": "RL step response",
+      "fa": "پاسخ پله RL",
+      "equation": "i(t) = I𝒻 + (I₀−I𝒻)e^(−tR/L)",
+      "desc_en": "Constant final current.",
+      "desc_fa": "جریان نهایی ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "omega",
+      "category": "ac",
+      "en": "Angular frequency",
+      "fa": "فرکانس زاویه‌ای",
+      "equation": "ω = 2πf",
+      "desc_en": "Sinusoidal frequency f in Hz.",
+      "desc_fa": "فرکانس سینوسی f بر حسب هرتز.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "rms",
+      "category": "ac",
+      "en": "RMS value",
+      "fa": "مقدار مؤثر",
+      "equation": "Xᵣₘₛ = √[(1/T)∫₀ᵀ x²(t)dt]",
+      "desc_en": "Periodic waveform.",
+      "desc_fa": "شکل موج تناوبی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "sinrms",
+      "category": "ac",
+      "en": "Sine RMS",
+      "fa": "مقدار مؤثر سینوسی",
+      "equation": "Vᵣₘₛ = Vₚ/√2",
+      "desc_en": "Zero-offset sine.",
+      "desc_fa": "سینوس بدون مؤلفه DC.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "zc",
+      "category": "ac",
+      "en": "Capacitor impedance",
+      "fa": "امپدانس خازن",
+      "equation": "Z꜀ = 1/(jωC)",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "zl",
+      "category": "ac",
+      "en": "Inductor impedance",
+      "fa": "امپدانس سلف",
+      "equation": "Zᴸ = jωL",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "impedance",
+      "category": "ac",
+      "en": "Complex Ohm law",
+      "fa": "قانون اهم مختلط",
+      "equation": "Ṽ = ZĨ",
+      "desc_en": "Phasors at one frequency.",
+      "desc_fa": "فازورهای یک فرکانس.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "rlcz",
+      "category": "ac",
+      "en": "Series RLC impedance",
+      "fa": "امپدانس RLC سری",
+      "equation": "Z = R + j(ωL − 1/ωC)",
+      "desc_en": "Ideal series RLC.",
+      "desc_fa": "مدار RLC سری ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "resonance",
+      "category": "ac",
+      "en": "LC resonance",
+      "fa": "تشدید LC",
+      "equation": "f₀ = 1/(2π√LC)",
+      "desc_en": "Ideal LC or series RLC reactance cancellation.",
+      "desc_fa": "خنثی شدن راکتانس در LC یا RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/",
+      "derivation_en": "Set the imaginary part of series RLC impedance to zero: ωL = 1/(ωC). Solve for f.",
+      "derivation_fa": "قسمت موهومی امپدانس RLC سری را صفر کنید: ωL = 1/(ωC). سپس f را به دست آورید."
+    },
+    {
+      "id": "qseries",
+      "category": "ac",
+      "en": "Series RLC quality",
+      "fa": "ضریب کیفیت RLC سری",
+      "equation": "Q = ω₀L/R",
+      "desc_en": "Series RLC with total series resistance R.",
+      "desc_fa": "مدار سری با مقاومت کل R.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "bandwidth",
+      "category": "ac",
+      "en": "Resonant bandwidth",
+      "fa": "پهنای باند تشدید",
+      "equation": "Δf = f₀/Q",
+      "desc_en": "Series RLC half-power bandwidth.",
+      "desc_fa": "پهنای باند نیم‌توان RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "acpower",
+      "category": "ac",
+      "en": "Active AC power",
+      "fa": "توان اکتیو AC",
+      "equation": "P = VᵣₘₛIᵣₘₛ cos φ",
+      "desc_en": "Sinusoidal voltage and current.",
+      "desc_fa": "ولتاژ و جریان سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "reactive",
+      "category": "ac",
+      "en": "Reactive power",
+      "fa": "توان راکتیو",
+      "equation": "Q = VᵣₘₛIᵣₘₛ sin φ",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "apparent",
+      "category": "ac",
+      "en": "Apparent power",
+      "fa": "توان ظاهری",
+      "equation": "S = VᵣₘₛIᵣₘₛ",
+      "desc_en": "Single-phase apparent power.",
+      "desc_fa": "توان ظاهری تک‌فاز.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "pf",
+      "category": "ac",
+      "en": "Power factor",
+      "fa": "ضریب توان",
+      "equation": "PF = P/S",
+      "desc_en": "S nonzero; includes distortion in general.",
+      "desc_fa": "توان ظاهری غیرصفر؛ در حالت کلی شامل اعوجاج.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "transfer",
+      "category": "analog",
+      "en": "Transfer function",
+      "fa": "تابع انتقال",
+      "equation": "H(s) = Y(s)/X(s)",
+      "desc_en": "LTI system with zero initial conditions.",
+      "desc_fa": "سیستم خطی تغییرناپذیر با شرایط اولیه صفر.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "lowpass",
+      "category": "analog",
+      "en": "RC low-pass",
+      "fa": "فیلتر پایین‌گذر RC",
+      "equation": "H(s) = 1/(1+sRC)",
+      "desc_en": "Output across capacitor, unloaded.",
+      "desc_fa": "خروجی روی خازن بدون بار.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "highpass",
+      "category": "analog",
+      "en": "RC high-pass",
+      "fa": "فیلتر بالاگذر RC",
+      "equation": "H(s) = sRC/(1+sRC)",
+      "desc_en": "Output across resistor, unloaded.",
+      "desc_fa": "خروجی روی مقاومت بدون بار.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "cutoff",
+      "category": "analog",
+      "en": "RC cutoff",
+      "fa": "فرکانس قطع RC",
+      "equation": "f꜀ = 1/(2πRC)",
+      "desc_en": "First-order −3 dB point.",
+      "desc_fa": "نقطه منفی ۳ دسی‌بل مرتبه اول.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "For low-pass, magnitude squared is 1/[1+(ωRC)²]. Set it to 1/2.",
+      "derivation_fa": "مربع قدرمطلق پایین‌گذر برابر 1/[1+(ωRC)²] است؛ آن را برابر ۱/۲ قرار دهید."
+    },
+    {
+      "id": "db",
+      "category": "analog",
+      "en": "Voltage gain in dB",
+      "fa": "بهره ولتاژ دسی‌بل",
+      "equation": "Aᵥ,dB = 20 log₁₀(∣Vₒ/Vᵢ∣)",
+      "desc_en": "Magnitude ratio uses 20 log₁₀(∣Vₒ/Vᵢ∣).",
+      "desc_fa": "نسبت قدرمطلق ولتاژ در ۲۰ لگاریتم مبنای ده.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opinv",
+      "category": "analog",
+      "en": "Inverting op-amp",
+      "fa": "آپ‌امپ معکوس‌کننده",
+      "equation": "Aᵥ = −R𝒻/Rᵢ",
+      "desc_en": "Ideal op-amp, negative feedback, linear operation.",
+      "desc_fa": "آپ‌امپ ایده‌آل با فیدبک منفی و عملکرد خطی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "Virtual ground gives Iᵢ = Vᵢ/Rᵢ; KCL forces that current through R𝒻, so Vₒ = −IᵢR𝒻.",
+      "derivation_fa": "زمین مجازی جریان Iᵢ = Vᵢ/Rᵢ را تعیین می‌کند؛ KCL همان جریان را از R𝒻 عبور می‌دهد، پس Vₒ = −IᵢR𝒻."
+    },
+    {
+      "id": "opnon",
+      "category": "analog",
+      "en": "Non-inverting op-amp",
+      "fa": "آپ‌امپ غیرمعکوس‌کننده",
+      "equation": "Aᵥ = 1+R𝒻/Rg",
+      "desc_en": "Ideal op-amp in linear negative feedback.",
+      "desc_fa": "آپ‌امپ ایده‌آل در فیدبک منفی خطی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opsum",
+      "category": "analog",
+      "en": "Summing amplifier",
+      "fa": "تقویت‌کننده جمع‌کننده",
+      "equation": "Vₒ = −R𝒻 Σ(Vₖ/Rₖ)",
+      "desc_en": "Ideal inverting summing amplifier.",
+      "desc_fa": "جمع‌کننده معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opint",
+      "category": "analog",
+      "en": "Op-amp integrator",
+      "fa": "انتگرال‌گیر آپ‌امپی",
+      "equation": "H(s) = −1/(sRC)",
+      "desc_en": "Ideal inverting integrator.",
+      "desc_fa": "انتگرال‌گیر معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opdiff",
+      "category": "analog",
+      "en": "Op-amp differentiator",
+      "fa": "مشتق‌گیر آپ‌امپی",
+      "equation": "H(s) = −sRC",
+      "desc_en": "Ideal inverting differentiator.",
+      "desc_fa": "مشتق‌گیر معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "feedback",
+      "category": "analog",
+      "en": "Negative feedback gain",
+      "fa": "بهره فیدبک منفی",
+      "equation": "A꜀ₗ = A/(1+Aβ)",
+      "desc_en": "Linear loop with negative summing sign.",
+      "desc_fa": "حلقه خطی با علامت جمع منفی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "gbw",
+      "category": "analog",
+      "en": "Gain bandwidth product",
+      "fa": "حاصل‌ضرب بهره پهنای باند",
+      "equation": "GBW ≈ A꜀ₗ fBW",
+      "desc_en": "Dominant-pole amplifier; use noise gain.",
+      "desc_fa": "تقویت‌کننده تک‌قطب غالب؛ بهره نویز.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "slew",
+      "category": "analog",
+      "en": "Slew-rate requirement",
+      "fa": "نرخ تغییر لازم",
+      "equation": "SR ≥ 2πfVₚ",
+      "desc_en": "For a sinusoidal output without slew limiting.",
+      "desc_fa": "خروجی سینوسی بدون محدودیت نرخ تغییر.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bark",
+      "category": "analog",
+      "en": "Oscillator loop condition",
+      "fa": "شرط حلقه نوسان‌ساز",
+      "equation": "∣Aβ∣ = 1; ∠Aβ = 2πm",
+      "desc_en": "At steady sinusoidal oscillation: magnitude of positive loop gain = 1, phase = 2πm; not sufficient for startup.",
+      "desc_fa": "در نوسان سینوسی ماندگار اندازه بهره حلقه مثبت یک و فاز ۲πm است؛ برای راه‌اندازی کافی نیست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "thermalv",
+      "category": "semi",
+      "en": "Thermal voltage",
+      "fa": "ولتاژ حرارتی",
+      "equation": "Vₜ = kT/q",
+      "desc_en": "Absolute temperature T.",
+      "desc_fa": "دمای مطلق T.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "diode",
+      "category": "semi",
+      "en": "Shockley diode equation",
+      "fa": "معادله دیود شاکلی",
+      "equation": "I = Iₛ(e^(V/nVₜ) − 1)",
+      "desc_en": "Ideal diode model, no series resistance or breakdown.",
+      "desc_fa": "مدل دیود بدون مقاومت سری یا شکست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "diodesmall",
+      "category": "semi",
+      "en": "Diode dynamic resistance",
+      "fa": "مقاومت دینامیکی دیود",
+      "equation": "r_d ≈ nVₜ/I_D",
+      "desc_en": "Forward current much larger than saturation current.",
+      "desc_fa": "جریان مستقیم بسیار بزرگ‌تر از جریان اشباع.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjt",
+      "category": "semi",
+      "en": "BJT current gain",
+      "fa": "بهره جریان BJT",
+      "equation": "I꜀ = βIᵦ",
+      "desc_en": "Forward active region; β not constant in practice.",
+      "desc_fa": "ناحیه فعال مستقیم؛ بتا در عمل ثابت نیست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjtgm",
+      "category": "semi",
+      "en": "BJT transconductance",
+      "fa": "ترارسانایی BJT",
+      "equation": "gₘ = I꜀/Vₜ",
+      "desc_en": "Small signal, forward active.",
+      "desc_fa": "سیگنال کوچک در ناحیه فعال مستقیم.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjtrpi",
+      "category": "semi",
+      "en": "BJT input resistance",
+      "fa": "مقاومت ورودی BJT",
+      "equation": "rπ = β/gₘ",
+      "desc_en": "Hybrid-pi small-signal model.",
+      "desc_fa": "مدل سیگنال کوچک هایبرید پی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "moslin",
+      "category": "semi",
+      "en": "MOSFET triode current",
+      "fa": "جریان ماسفت در ناحیه خطی",
+      "equation": "I_D = k[(V_GS−V_TH)V_DS−V_DS²/2]",
+      "desc_en": "Long-channel NMOS, k=μCox W/L, 0≤VDS<VOV.",
+      "desc_fa": "ماسفت NMOS کانال بلند در ناحیه خطی؛ k=μCox W/L.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mossat",
+      "category": "semi",
+      "en": "MOSFET saturation",
+      "fa": "اشباع ماسفت",
+      "equation": "I_D = ½k(V_GS−V_TH)²",
+      "desc_en": "Long channel, VDS≥VOV>0, ignore channel-length modulation.",
+      "desc_fa": "کانال بلند، ولتاژ درین کافی و صرف‌نظر از مدولاسیون طول کانال.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mosgm",
+      "category": "semi",
+      "en": "MOSFET transconductance",
+      "fa": "ترارسانایی ماسفت",
+      "equation": "gₘ = 2I_D/(V_GS−V_TH)",
+      "desc_en": "Long-channel saturation small signal.",
+      "desc_fa": "سیگنال کوچک در اشباع کانال بلند.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "Differentiate saturation current with respect to VGS at fixed VDS.",
+      "derivation_fa": "از جریان اشباع نسبت به VGS در VDS ثابت مشتق بگیرید."
+    },
+    {
+      "id": "common",
+      "category": "semi",
+      "en": "Common-source gain",
+      "fa": "بهره سورس مشترک",
+      "equation": "Aᵥ ≈ −gₘ(R_D ∥ rₒ ∥ R_L)",
+      "desc_en": "Source AC-grounded; small signal.",
+      "desc_fa": "سورس زمین AC؛ سیگنال کوچک.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "thermal",
+      "category": "semi",
+      "en": "Junction temperature",
+      "fa": "دمای پیوند",
+      "equation": "Tⱼ ≈ Tₐ + P_D θⱼₐ",
+      "desc_en": "Steady state with specified thermal environment.",
+      "desc_fa": "حالت ماندگار با شرایط حرارتی مشخص.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "faraday",
+      "category": "em",
+      "en": "Faraday induction",
+      "fa": "قانون القای فارادی",
+      "equation": "ℰ = −N dΦ/dt",
+      "desc_en": "N turns linking identical magnetic flux.",
+      "desc_fa": "N دور با شار مغناطیسی مشترک.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1831,
+      "person_en": "Michael Faraday",
+      "person_fa": "مایکل فارادی",
+      "history_en": "Discovery of electromagnetic induction; displayed equation uses modern notation.",
+      "history_fa": "کشف القای الکترومغناطیسی؛ معادله با نمادگذاری امروزی.",
+      "history_source": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "id": "flux",
+      "category": "em",
+      "en": "Magnetic flux",
+      "fa": "شار مغناطیسی",
+      "equation": "Φ = ∫ B·dA",
+      "desc_en": "Surface integral of magnetic flux density.",
+      "desc_fa": "انتگرال سطحی چگالی شار مغناطیسی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "coulomb",
+      "category": "em",
+      "en": "Coulomb law",
+      "fa": "قانون کولن",
+      "equation": "F = q₁q₂/(4πεr²)",
+      "desc_en": "Signed radial force between point charges in uniform medium.",
+      "desc_fa": "نیروی شعاعی علامت‌دار بین بارهای نقطه‌ای در محیط یکنواخت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1785,
+      "person_en": "Charles-Augustin de Coulomb",
+      "person_fa": "شارل آگوستن کولن",
+      "history_en": "Inverse-square electrostatic force experiments.",
+      "history_fa": "آزمایش‌های نیروی الکترواستاتیکی با قانون عکس مربع.",
+      "history_source": "https://www.nationalacademies.org/read/10736/chapter/3"
+    },
+    {
+      "id": "gauss",
+      "category": "em",
+      "en": "Gauss electric law",
+      "fa": "قانون گوس الکتریکی",
+      "equation": "∮ E·dA = Qₑₙ꜀/ε₀",
+      "desc_en": "Vacuum electric field and enclosed total charge.",
+      "desc_fa": "میدان الکتریکی خلأ و بار کل محصور.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "gaussb",
+      "category": "em",
+      "en": "Gauss magnetic law",
+      "fa": "قانون گوس مغناطیسی",
+      "equation": "∮ B·dA = 0",
+      "desc_en": "Closed surface.",
+      "desc_fa": "سطح بسته.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "ampere",
+      "category": "em",
+      "en": "Ampère–Maxwell law",
+      "fa": "قانون آمپر-ماکسول",
+      "equation": "∮ B·dl = μ₀I + μ₀ε₀ dΦ_E/dt",
+      "desc_en": "Vacuum, stationary integration contour.",
+      "desc_fa": "خلأ و مسیر انتگرال ثابت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1865,
+      "person_en": "James Clerk Maxwell",
+      "person_fa": "جیمز کلرک ماکسول",
+      "history_en": "Publication of unified field theory, including displacement current.",
+      "history_fa": "انتشار نظریه یکپارچه میدان شامل جریان جابه‌جایی.",
+      "history_source": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "id": "maxwell",
+      "category": "em",
+      "en": "EM wave speed",
+      "fa": "سرعت موج الکترومغناطیسی",
+      "equation": "c = 1/√(μ₀ε₀)",
+      "desc_en": "Source-free vacuum Maxwell equations.",
+      "desc_fa": "معادلات ماکسول در خلأ بدون منبع.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1865,
+      "person_en": "James Clerk Maxwell",
+      "person_fa": "جیمز کلرک ماکسول",
+      "history_en": "Electromagnetic wave prediction from unified field theory.",
+      "history_fa": "پیش‌بینی موج الکترومغناطیسی از نظریه یکپارچه میدان.",
+      "history_source": "https://ethw.org/Archives%3AHistory_of_IEEE_Since_1984_-_TECHNICAL_TOPICS"
+    },
+    {
+      "id": "transformer",
+      "category": "em",
+      "en": "Ideal transformer",
+      "fa": "ترانسفورماتور ایده‌آل",
+      "equation": "V₂/V₁ = N₂/N₁",
+      "desc_en": "Ideal coupling, same polarity reference.",
+      "desc_fa": "کوپل ایده‌آل و مرجع قطبیت یکسان.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "mutual",
+      "category": "em",
+      "en": "Mutual inductance",
+      "fa": "اندوکتانس متقابل",
+      "equation": "M = k√(L₁L₂)",
+      "desc_en": "k is coupling magnitude between 0 and 1.",
+      "desc_fa": "ضریب کوپل بین صفر و یک.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "parallelplate",
+      "category": "em",
+      "en": "Parallel plate capacitance",
+      "fa": "ظرفیت صفحات موازی",
+      "equation": "C ≈ εA/d",
+      "desc_en": "Neglect fringing; uniform dielectric.",
+      "desc_fa": "صرف‌نظر از اثر لبه؛ دی‌الکتریک یکنواخت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "solenoid",
+      "category": "em",
+      "en": "Solenoid inductance",
+      "fa": "اندوکتانس سیم‌پیچ",
+      "equation": "L ≈ μN²A/ℓ",
+      "desc_en": "Long solenoid, linear core.",
+      "desc_fa": "سیم‌پیچ بلند با هسته خطی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "duty",
+      "category": "power",
+      "en": "Duty cycle",
+      "fa": "چرخه کاری",
+      "equation": "D = t_on/T",
+      "desc_en": "Periodic switching.",
+      "desc_fa": "کلیدزنی تناوبی.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "eff",
+      "category": "power",
+      "en": "Conversion efficiency",
+      "fa": "بازده تبدیل",
+      "equation": "η = Pₒ/Pᵢ",
+      "desc_en": "Average real powers, input positive.",
+      "desc_fa": "توان‌های حقیقی متوسط؛ ورودی مثبت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buck",
+      "category": "power",
+      "en": "Buck conversion ratio",
+      "fa": "نسبت تبدیل باک",
+      "equation": "Vₒ = DVᵢ",
+      "desc_en": "Ideal steady-state continuous conduction (CCM).",
+      "desc_fa": "حالت ماندگار ایده‌آل با هدایت پیوسته.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/",
+      "derivation_en": "Inductor volt-second balance: D(Vᵢ−Vₒ)+(1−D)(−Vₒ)=0.",
+      "derivation_fa": "تعادل ولت‌ثانیه سلف: D(Vᵢ−Vₒ)+(1−D)(−Vₒ)=0."
+    },
+    {
+      "id": "buckripple",
+      "category": "power",
+      "en": "Buck inductor ripple",
+      "fa": "ریپل جریان سلف باک",
+      "equation": "ΔIᴸ = (Vᵢ−Vₒ)D/(Lfₛ)",
+      "desc_en": "Ideal CCM peak-to-peak ripple.",
+      "desc_fa": "ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buckcap",
+      "category": "power",
+      "en": "Buck capacitor ripple",
+      "fa": "ریپل خازن باک",
+      "equation": "ΔVₒ ≈ ΔIᴸ/(8Cfₛ)",
+      "desc_en": "Triangular current, ignore ESR.",
+      "desc_fa": "جریان مثلثی، صرف‌نظر از ESR.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boost",
+      "category": "power",
+      "en": "Boost conversion ratio",
+      "fa": "نسبت تبدیل بوست",
+      "equation": "Vₒ = Vᵢ/(1−D)",
+      "desc_en": "Ideal CCM, 0≤D<1.",
+      "desc_fa": "هدایت پیوسته ایده‌آل و D کمتر از یک.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/",
+      "derivation_en": "Volt-second balance: DVᵢ+(1−D)(Vᵢ−Vₒ)=0.",
+      "derivation_fa": "تعادل ولت‌ثانیه: DVᵢ+(1−D)(Vᵢ−Vₒ)=0."
+    },
+    {
+      "id": "boostripple",
+      "category": "power",
+      "en": "Boost inductor ripple",
+      "fa": "ریپل جریان سلف بوست",
+      "equation": "ΔIᴸ = VᵢD/(Lfₛ)",
+      "desc_en": "Ideal CCM peak-to-peak ripple.",
+      "desc_fa": "ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buckboost",
+      "category": "power",
+      "en": "Inverting buck-boost",
+      "fa": "باک‌بوست معکوس",
+      "equation": "Vₒ = −VᵢD/(1−D)",
+      "desc_en": "Ideal CCM inverting topology.",
+      "desc_fa": "توپولوژی معکوس با هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "flyback",
+      "category": "power",
+      "en": "Flyback conversion ratio",
+      "fa": "نسبت تبدیل فلای‌بک",
+      "equation": "Vₒ = (Nₛ/Nₚ)VᵢD/(1−D)",
+      "desc_en": "Ideal CCM, magnitude with rectifying polarity.",
+      "desc_fa": "هدایت پیوسته ایده‌آل؛ قدرمطلق با قطبیت یکسوساز.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "conduction",
+      "category": "power",
+      "en": "MOSFET conduction loss",
+      "fa": "تلفات هدایت ماسفت",
+      "equation": "Pcond = Iᵣₘₛ² R_DS(on)",
+      "desc_en": "RMS over full cycle; resistance approximately constant.",
+      "desc_fa": "جریان مؤثر در کل دوره؛ مقاومت تقریباً ثابت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "switchloss",
+      "category": "power",
+      "en": "Switching overlap loss",
+      "fa": "تلفات هم‌پوشانی کلیدزنی",
+      "equation": "Psw ≈ ½VI(tᵣ+t𝒻)fₛ",
+      "desc_en": "Linear hard-switching overlap approximation.",
+      "desc_fa": "تقریب هم‌پوشانی خطی در کلیدزنی سخت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "gateloss",
+      "category": "power",
+      "en": "Gate drive power",
+      "fa": "توان درایو گیت",
+      "equation": "Pgate ≈ Qg Vg fₛ",
+      "desc_en": "Conventional non-energy-recovering gate drive.",
+      "desc_fa": "درایو گیت معمولی بدون بازیابی انرژی.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "rectifier",
+      "category": "power",
+      "en": "Rectifier reservoir ripple",
+      "fa": "ریپل خازن یکسوساز",
+      "equation": "ΔV ≈ Iload/(Cfᵣ)",
+      "desc_en": "Small ripple, approximately constant load current; fᵣ ripple frequency.",
+      "desc_fa": "ریپل کوچک، جریان بار تقریباً ثابت؛ fᵣ فرکانس ریپل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "linearreg",
+      "category": "power",
+      "en": "Linear regulator loss",
+      "fa": "تلفات رگولاتور خطی",
+      "equation": "P_D ≈ (Vᵢ−Vₒ)Iₒ",
+      "desc_en": "Neglect quiescent current.",
+      "desc_fa": "صرف‌نظر از جریان سکون.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boolean",
+      "category": "digital",
+      "en": "De Morgan law",
+      "fa": "قانون دمورگان",
+      "equation": "¬(A·B) = ¬A + ¬B",
+      "desc_en": "Boolean algebra, + means OR.",
+      "desc_fa": "جبر بول؛ جمع به معنی OR.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "halfadder",
+      "category": "digital",
+      "en": "Half adder",
+      "fa": "نیم‌جمع‌کننده",
+      "equation": "S = A ⊕ B; C = A·B",
+      "desc_en": "Two single-bit inputs.",
+      "desc_fa": "دو ورودی تک‌بیتی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "fulladder",
+      "category": "digital",
+      "en": "Full adder",
+      "fa": "جمع‌کننده کامل",
+      "equation": "S = A⊕B⊕Cᵢ; Cₒ = AB+Cᵢ(A⊕B)",
+      "desc_en": "Single-bit addition with carry.",
+      "desc_fa": "جمع تک‌بیتی همراه نقلی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "digpower",
+      "category": "digital",
+      "en": "CMOS dynamic power",
+      "fa": "توان دینامیکی CMOS",
+      "equation": "P ≈ α Cᴸ V_DD² f",
+      "desc_en": "α rising transitions per clock cycle; ignore leakage and short-circuit.",
+      "desc_fa": "α تعداد گذار صعودی در هر سیکل؛ بدون نشتی و اتصال کوتاه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "timing",
+      "category": "digital",
+      "en": "Synchronous timing",
+      "fa": "زمان‌بندی سنکرون",
+      "equation": "Tclk ≥ tCQ,max+tPD,max+tsetup",
+      "desc_en": "Zero skew/jitter; one register-to-register path.",
+      "desc_fa": "بدون اسکوی کلاک و جیتر؛ یک مسیر رجیستر به رجیستر.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "clockmax",
+      "category": "digital",
+      "en": "Maximum clock rate",
+      "fa": "حداکثر فرکانس کلاک",
+      "equation": "fₘₐₓ ≤ 1/(tCQ+tPD+tsetup)",
+      "desc_en": "Same zero-skew assumptions; maximum delays.",
+      "desc_fa": "فرض بدون اسکوی کلاک؛ تأخیرهای بیشینه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "hold",
+      "category": "digital",
+      "en": "Hold-time constraint",
+      "fa": "قید زمان نگهداری",
+      "equation": "tCQ,min+tCD,min ≥ thold",
+      "desc_en": "Zero clock skew; minimum delays.",
+      "desc_fa": "اسکوی صفر و تأخیرهای کمینه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "adc",
+      "category": "digital",
+      "en": "Ideal ADC step",
+      "fa": "گام ADC ایده‌آل",
+      "equation": "Δ = FSR/2ᴺ",
+      "desc_en": "N-bit uniform quantizer, full-scale range FSR.",
+      "desc_fa": "کوانتیزر یکنواخت N بیتی با گستره کامل FSR.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "quant",
+      "category": "digital",
+      "en": "Quantization noise",
+      "fa": "نویز کوانتیزاسیون",
+      "equation": "σq = Δ/√12",
+      "desc_en": "Uniform uncorrelated error model, no overload.",
+      "desc_fa": "مدل خطای یکنواخت و نامرتبط، بدون اضافه‌بار.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "For uniform error on [−Δ/2, Δ/2], variance = Δ²/12.",
+      "derivation_fa": "برای خطای یکنواخت در بازه [−Δ/2, Δ/2]، واریانس Δ²/12 است."
+    },
+    {
+      "id": "adcsnr",
+      "category": "digital",
+      "en": "Ideal ADC SNR",
+      "fa": "نسبت سیگنال به نویز ADC",
+      "equation": "SNR ≈ 6.02N + 1.76 dB",
+      "desc_en": "Full-scale sine, ideal uniform quantization.",
+      "desc_fa": "سینوس تمام‌مقیاس و کوانتیزاسیون یکنواخت ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "Full-scale sine RMS = FSR/(2√2). Divide by Δ/√12 and take 20 log₁₀.",
+      "derivation_fa": "مقدار مؤثر سینوس تمام‌مقیاس FSR/(2√2) است؛ بر Δ/√12 تقسیم و ۲۰ لگاریتم بگیرید."
+    },
+    {
+      "id": "dac",
+      "category": "digital",
+      "en": "Ideal unipolar DAC",
+      "fa": "مبدل DAC تک‌قطبی ایده‌آل",
+      "equation": "Vₒ = Vref·D/2ᴺ",
+      "desc_en": "Binary code D from 0 to 2ᴺ−1.",
+      "desc_fa": "کد باینری D از صفر تا ۲ به توان N منهای یک.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "fourier",
+      "category": "signal",
+      "en": "Fourier transform",
+      "fa": "تبدیل فوریه",
+      "equation": "X(f) = ∫ x(t)e^(−j2πft) dt",
+      "desc_en": "Integral over all time, when transform exists.",
+      "desc_fa": "انتگرال روی کل زمان در صورت وجود تبدیل.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/",
+      "year": 1822,
+      "person_en": "Joseph Fourier",
+      "person_fa": "ژوزف فوریه",
+      "history_en": "Heat theory publication develops Fourier series and integrals; the displayed transform uses later notation.",
+      "history_fa": "انتشار نظریه گرما و توسعه سری‌ها و انتگرال‌های فوریه؛ رابطه نمایشی نمادگذاری متأخر دارد.",
+      "history_source": "https://doi.org/10.1016/B978-044450871-3/50107-8"
+    },
+    {
+      "id": "convolve",
+      "category": "signal",
+      "en": "Convolution",
+      "fa": "کانولوشن",
+      "equation": "y(t) = ∫ x(τ)h(t−τ)dτ",
+      "desc_en": "Continuous LTI system; all-time integral.",
+      "desc_fa": "سیستم LTI پیوسته؛ انتگرال روی کل زمان.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "convfreq",
+      "category": "signal",
+      "en": "Convolution theorem",
+      "fa": "قضیه کانولوشن",
+      "equation": "Y(f) = X(f)H(f)",
+      "desc_en": "Transforms exist in the chosen convention.",
+      "desc_fa": "تبدیل‌ها در قرارداد انتخابی وجود دارند.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "laplace",
+      "category": "signal",
+      "en": "Laplace transform",
+      "fa": "تبدیل لاپلاس",
+      "equation": "X(s) = ∫₀∞ x(t)e^(−st)dt",
+      "desc_en": "Unilateral transform in region of convergence.",
+      "desc_fa": "تبدیل یک‌طرفه در ناحیه همگرایی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "sample",
+      "category": "signal",
+      "en": "Sampling theorem",
+      "fa": "قضیه نمونه‌برداری",
+      "equation": "fₛ > 2B",
+      "desc_en": "Ideal baseband signal limited to B Hz.",
+      "desc_fa": "سیگنال باندپایه ایده‌آل محدود به B هرتز.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/",
+      "year": 1949,
+      "person_en": "Claude Shannon",
+      "person_fa": "کلود شانون",
+      "history_en": "Communication in the Presence of Noise includes a sampling-theorem formulation; earlier results also exist.",
+      "history_fa": "مقاله ارتباط در حضور نویز شامل صورت‌بندی قضیه نمونه‌برداری است؛ نتایج پیشین نیز وجود دارند.",
+      "history_source": "https://doi.org/10.1109/JRPROC.1949.232969"
+    },
+    {
+      "id": "dft",
+      "category": "signal",
+      "en": "Discrete Fourier transform",
+      "fa": "تبدیل فوریه گسسته",
+      "equation": "X[k] = Σₙ₌₀ᴺ⁻¹ x[n]e^(−j2πkn/N)",
+      "desc_en": "N equally spaced samples.",
+      "desc_fa": "N نمونه با فاصله مساوی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "fird",
+      "category": "signal",
+      "en": "FIR filter",
+      "fa": "فیلتر FIR",
+      "equation": "y[n] = Σₖ₌₀ᴹ bₖx[n−k]",
+      "desc_en": "Finite impulse response.",
+      "desc_fa": "پاسخ ضربه محدود.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "iird",
+      "category": "signal",
+      "en": "IIR filter",
+      "fa": "فیلتر IIR",
+      "equation": "y[n] = Σ bₖx[n−k] − Σ aₖy[n−k]",
+      "desc_en": "Normalized a₀=1; feedback sum starts at k=1.",
+      "desc_fa": "نرمال‌سازی a₀=1؛ جمع فیدبک از k=1.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "shannon",
+      "category": "signal",
+      "en": "Shannon channel capacity",
+      "fa": "ظرفیت کانال شانون",
+      "equation": "C = B log₂(1+S/N)",
+      "desc_en": "Band-limited AWGN channel, S/N linear.",
+      "desc_fa": "کانال نویز سفید گاوسی محدود به باند؛ نسبت خطی.",
+      "source": "https://ieeexplore.ieee.org/document/6773024",
+      "year": 1948,
+      "person_en": "Claude Shannon",
+      "person_fa": "کلود شانون",
+      "history_en": "Publication of A Mathematical Theory of Communication.",
+      "history_fa": "انتشار مقاله نظریه ریاضی ارتباطات.",
+      "history_source": "https://ieeexplore.ieee.org/document/6773024"
+    },
+    {
+      "id": "noise",
+      "category": "signal",
+      "en": "Johnson noise voltage",
+      "fa": "نویز حرارتی جانسون",
+      "equation": "vₙ = √(4kTRB)",
+      "desc_en": "Resistor open-circuit RMS, classical white-noise band.",
+      "desc_fa": "ولتاژ مؤثر مدار باز مقاومت در باند نویز سفید کلاسیک.",
+      "source": "https://doi.org/10.1103/PhysRev.32.110",
+      "year": 1928,
+      "person_en": "J. B. Johnson / Harry Nyquist",
+      "person_fa": "جان جانسون / هری نایکوئیست",
+      "history_en": "Johnson measured thermal noise; Nyquist provided the theoretical explanation.",
+      "history_fa": "جانسون نویز حرارتی را اندازه‌گیری کرد و نایکوئیست توضیح نظری ارائه داد.",
+      "history_source": "https://doi.org/10.1103/PhysRev.32.110"
+    },
+    {
+      "id": "snr",
+      "category": "signal",
+      "en": "Signal-to-noise ratio",
+      "fa": "نسبت سیگنال به نویز",
+      "equation": "SNR_dB = 10 log₁₀(Pₛ/Pₙ)",
+      "desc_en": "Same bandwidth for signal and noise powers.",
+      "desc_fa": "پهنای باند یکسان برای توان سیگنال و نویز.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "shot",
+      "category": "signal",
+      "en": "Shot noise current",
+      "fa": "نویز شات",
+      "equation": "iₙ = √(2qIB)",
+      "desc_en": "Independent Poisson carrier flow, one-sided bandwidth.",
+      "desc_fa": "عبور مستقل پواسونی حامل‌ها، پهنای باند یک‌طرفه.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "wavelength",
+      "category": "rf",
+      "en": "Wavelength",
+      "fa": "طول موج",
+      "equation": "λ = vₚ/f",
+      "desc_en": "Phase velocity vₚ in medium.",
+      "desc_fa": "سرعت فاز در محیط.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "linez",
+      "category": "rf",
+      "en": "Transmission line impedance",
+      "fa": "امپدانس خط انتقال",
+      "equation": "Z₀ = √[(R′+jωL′)/(G′+jωC′)]",
+      "desc_en": "Uniform line; primed values per unit length.",
+      "desc_fa": "خط یکنواخت؛ پارامترهای واحد طول.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "reflection",
+      "category": "rf",
+      "en": "Reflection coefficient",
+      "fa": "ضریب بازتاب",
+      "equation": "Γ = (Zᴸ−Z₀)/(Zᴸ+Z₀)",
+      "desc_en": "Voltage-wave coefficient at load.",
+      "desc_fa": "ضریب موج ولتاژ در محل بار.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "vswr",
+      "category": "rf",
+      "en": "Standing wave ratio",
+      "fa": "نسبت موج ایستاده",
+      "equation": "VSWR = (1+∣Γ∣)/(1−∣Γ∣)",
+      "desc_en": "Lossless line, passive load with magnitude Γ<1.",
+      "desc_fa": "خط بدون تلفات و بار پسیو با قدرمطلق گاما کمتر از یک.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "returnloss",
+      "category": "rf",
+      "en": "Return loss",
+      "fa": "تلفات بازگشتی",
+      "equation": "RL = −20 log₁₀∣Γ∣",
+      "desc_en": "Reflection magnitude, dB.",
+      "desc_fa": "قدر مطلق بازتاب بر حسب دسی‌بل.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "quarter",
+      "category": "rf",
+      "en": "Quarter-wave transformer",
+      "fa": "ترانس ربع موج",
+      "equation": "Zₜ = √(Z₀Rᴸ)",
+      "desc_en": "Lossless quarter wavelength, real positive load.",
+      "desc_fa": "خط ربع موج بی‌تلفات با بار حقیقی مثبت.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "friis",
+      "category": "rf",
+      "en": "Friis transmission",
+      "fa": "رابطه انتقال فریس",
+      "equation": "Pᵣ/Pₜ = GₜGᵣ(λ/4πd)²",
+      "desc_en": "Free-space far field, matched polarization and antennas.",
+      "desc_fa": "فضای آزاد میدان دور، تطبیق قطبش و آنتن.",
+      "source": "https://doi.org/10.1109/JRPROC.1946.234568",
+      "year": 1946,
+      "person_en": "Harald T. Friis",
+      "person_fa": "هارالد فریس",
+      "history_en": "Publication of a simple radio transmission formula; modern form shown.",
+      "history_fa": "انتشار رابطه ساده انتقال رادیویی؛ صورت امروزی نمایش داده شده است.",
+      "history_source": "https://doi.org/10.1109/JRPROC.1946.234568"
+    },
+    {
+      "id": "fspl",
+      "category": "rf",
+      "en": "Free-space path loss",
+      "fa": "تلفات مسیر فضای آزاد",
+      "equation": "L_dB = 20 log₁₀(4πd/λ)",
+      "desc_en": "Isotropic free-space reference.",
+      "desc_fa": "مرجع همسانگرد در فضای آزاد.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "star",
+      "category": "fund",
+      "en": "Delta to star resistance",
+      "fa": "تبدیل مثلث به ستاره",
+      "equation": "R_A = R_AB R_CA/(R_AB+R_BC+R_CA)",
+      "desc_en": "Passive delta; cyclic permutations give other arms.",
+      "desc_fa": "مثلث پسیو؛ جایگشت دوری دو شاخه دیگر را می‌دهد.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "loadeddiv",
+      "category": "fund",
+      "en": "Loaded voltage divider",
+      "fa": "تقسیم ولتاژ با بار",
+      "equation": "Vₒ = Vᵢ(R₂∥Rᴸ)/(R₁+R₂∥Rᴸ)",
+      "desc_en": "Resistive load across lower resistor.",
+      "desc_fa": "بار مقاومتی موازی مقاومت پایینی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "capesr",
+      "category": "passive",
+      "en": "Capacitor ESR loss",
+      "fa": "تلفات ESR خازن",
+      "equation": "P ≈ Iᵣₘₛ² ESR",
+      "desc_en": "Frequency-appropriate effective series resistance.",
+      "desc_fa": "مقاومت سری معادل در فرکانس موردنظر.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "selfres",
+      "category": "passive",
+      "en": "Self-resonant frequency",
+      "fa": "فرکانس خودتشدیدی",
+      "equation": "fₛᵣ ≈ 1/(2π√(ESL·C))",
+      "desc_en": "Single parasitic series inductance model for capacitor.",
+      "desc_fa": "مدل خازن با یک سلف سری پارازیتی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rlcdamp",
+      "category": "ac",
+      "en": "Series RLC damping",
+      "fa": "میرایی RLC سری",
+      "equation": "ζ = (R/2)√(C/L)",
+      "desc_en": "Natural response of series RLC.",
+      "desc_fa": "پاسخ طبیعی مدار RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "complexpower",
+      "category": "ac",
+      "en": "Complex power",
+      "fa": "توان مختلط",
+      "equation": "S̃ = Ṽ Ĩ* = P + jQ",
+      "desc_en": "RMS phasors and passive convention.",
+      "desc_fa": "فازورهای مؤثر و قرارداد مصرف‌کننده.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "butter",
+      "category": "analog",
+      "en": "Butterworth magnitude",
+      "fa": "دامنه فیلتر باترورث",
+      "equation": "∣H(jω)∣ = 1/√[1+(ω/ω꜀)^(2n)]",
+      "desc_en": "Normalized low-pass, order n.",
+      "desc_fa": "پایین‌گذر نرمال مرتبه n.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "wein",
+      "category": "analog",
+      "en": "Wien bridge frequency",
+      "fa": "فرکانس پل وین",
+      "equation": "f₀ = 1/(2πRC)",
+      "desc_en": "Equal R and C in lead-lag network.",
+      "desc_fa": "مقاومت‌ها و خازن‌های برابر در شبکه پیش‌فاز و پس‌فاز.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "555",
+      "category": "analog",
+      "en": "555 astable frequency",
+      "fa": "فرکانس آستابل ۵۵۵",
+      "equation": "f ≈ 1/[ln(2)(R_A+2R_B)C]",
+      "desc_en": "Standard astable connection, ideal 1/3 and 2/3 thresholds.",
+      "desc_fa": "اتصال آستابل متداول؛ آستانه‌های ایده‌آل یک‌سوم و دوسوم.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "cmrr",
+      "category": "analog",
+      "en": "Common-mode rejection",
+      "fa": "نسبت حذف حالت مشترک",
+      "equation": "CMRR_dB = 20 log₁₀∣A_d/A_cm∣",
+      "desc_en": "Differential gain divided by common-mode gain.",
+      "desc_fa": "بهره تفاضلی تقسیم بر بهره حالت مشترک.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "led",
+      "category": "semi",
+      "en": "LED series resistor",
+      "fa": "مقاومت سری LED",
+      "equation": "R = (Vₛ−V_F)/I_F",
+      "desc_en": "DC supply; use LED forward voltage at target current.",
+      "desc_fa": "منبع DC؛ ولتاژ مستقیم LED در جریان هدف.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mosoff",
+      "category": "semi",
+      "en": "MOSFET subthreshold slope",
+      "fa": "شیب زیرآستانه ماسفت",
+      "equation": "S ≈ ln(10)·n·Vₜ",
+      "desc_en": "Weak inversion model; volts per decade.",
+      "desc_fa": "مدل وارونگی ضعیف؛ ولت بر دهه.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bodyeffect",
+      "category": "semi",
+      "en": "MOS body effect",
+      "fa": "اثر بدنه ماسفت",
+      "equation": "V_TH = V_TH0 + γ(√(2φ_F+V_SB)−√(2φ_F))",
+      "desc_en": "Long-channel NMOS with reverse-biased source-body junction.",
+      "desc_fa": "ماسفت کانال بلند با پیوند سورس-بدنه بایاس معکوس.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "hall",
+      "category": "em",
+      "en": "Hall voltage",
+      "fa": "ولتاژ هال",
+      "equation": "V_H = IB/(nqt)",
+      "desc_en": "Single carrier type, perpendicular field; signed q.",
+      "desc_fa": "یک نوع حامل، میدان عمود، بار علامت‌دار q.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "skin",
+      "category": "em",
+      "en": "Skin depth",
+      "fa": "عمق نفوذ پوستی",
+      "equation": "δ = √[2/(ωμσ)]",
+      "desc_en": "Good conductor, sinusoidal steady state.",
+      "desc_fa": "هادی خوب در حالت ماندگار سینوسی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "buckboundary",
+      "category": "power",
+      "en": "Buck CCM boundary",
+      "fa": "مرز هدایت پیوسته باک",
+      "equation": "Iₒ,crit = ΔIᴸ/2",
+      "desc_en": "Ideal buck at boundary between CCM and DCM.",
+      "desc_fa": "باک ایده‌آل در مرز هدایت پیوسته و ناپیوسته.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boostboundary",
+      "category": "power",
+      "en": "Boost CCM boundary",
+      "fa": "مرز هدایت پیوسته بوست",
+      "equation": "Iₒ,crit = (1−D)ΔIᴸ/2",
+      "desc_en": "Ideal boost at conduction-mode boundary.",
+      "desc_fa": "بوست ایده‌آل در مرز دو حالت هدایت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "thermalres",
+      "category": "power",
+      "en": "Thermal resistance chain",
+      "fa": "زنجیره مقاومت حرارتی",
+      "equation": "Tⱼ ≈ Tₐ+P(θJC+θCS+θSA)",
+      "desc_en": "Single steady-state heat path through heatsink.",
+      "desc_fa": "مسیر حرارتی واحد در حالت ماندگار با هیت‌سینک.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "rcosc",
+      "category": "digital",
+      "en": "Clock period",
+      "fa": "دوره کلاک",
+      "equation": "T = 1/f",
+      "desc_en": "Periodic digital clock.",
+      "desc_fa": "کلاک دیجیتال تناوبی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "enob",
+      "category": "digital",
+      "en": "Effective number of bits",
+      "fa": "تعداد بیت مؤثر",
+      "equation": "ENOB = (SINAD_dB−1.76)/6.02",
+      "desc_en": "Full-scale sine test; SINAD includes distortion.",
+      "desc_fa": "آزمون سینوس تمام‌مقیاس؛ SINAD شامل اعوجاج است.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "throughput",
+      "category": "digital",
+      "en": "Data throughput",
+      "fa": "نرخ داده",
+      "equation": "R_b = fclk·b·u",
+      "desc_en": "b payload bits per cycle; u utilization fraction.",
+      "desc_fa": "b بیت مفید در هر سیکل و u ضریب بهره‌برداری.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "ztransform",
+      "category": "signal",
+      "en": "Z transform",
+      "fa": "تبدیل زد",
+      "equation": "X(z) = Σₙ x[n]z^(−n)",
+      "desc_en": "Bilateral transform with region of convergence.",
+      "desc_fa": "تبدیل دوطرفه همراه ناحیه همگرایی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "parseval",
+      "category": "signal",
+      "en": "Parseval energy identity",
+      "fa": "همانی انرژی پارسوال",
+      "equation": "∫∣x(t)∣²dt = ∫∣X(f)∣²df",
+      "desc_en": "Square-integrable signal and Hz Fourier convention.",
+      "desc_fa": "سیگنال با مربع انتگرال‌پذیر و قرارداد هرتز فوریه.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "nyqfilter",
+      "category": "signal",
+      "en": "Aliased frequency",
+      "fa": "فرکانس الیاس",
+      "equation": "f_alias = ∣f−round(f/fₛ)fₛ∣",
+      "desc_en": "Real single-tone sampling, alias in first Nyquist zone.",
+      "desc_fa": "نمونه‌برداری تک‌فرکانس حقیقی در ناحیه اول نایکوئیست.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "lineinput",
+      "category": "rf",
+      "en": "Lossless line input impedance",
+      "fa": "امپدانس ورودی خط بی‌تلفات",
+      "equation": "Zin = Z₀(Zᴸ+jZ₀tanβℓ)/(Z₀+jZᴸtanβℓ)",
+      "desc_en": "Lossless line of length ℓ; β phase constant.",
+      "desc_fa": "خط بی‌تلفات با طول ℓ؛ بتا ثابت فاز.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "phaseconst",
+      "category": "rf",
+      "en": "Phase constant",
+      "fa": "ثابت فاز",
+      "equation": "β = 2π/λ",
+      "desc_en": "Uniform propagating wave.",
+      "desc_fa": "موج منتشرشونده یکنواخت.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "rfdelay",
+      "category": "rf",
+      "en": "Line propagation delay",
+      "fa": "تأخیر انتشار خط",
+      "equation": "t_d = ℓ/vₚ",
+      "desc_en": "Nondispersive transmission line.",
+      "desc_fa": "خط انتقال غیرپاشنده.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "loopgain",
+      "category": "control",
+      "en": "Loop gain",
+      "fa": "بهره حلقه",
+      "equation": "L(s) = G(s)H(s)",
+      "desc_en": "Forward path G, feedback H.",
+      "desc_fa": "مسیر مستقیم G و بازخورد H.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "closedloop",
+      "category": "control",
+      "en": "Closed-loop transfer",
+      "fa": "تابع انتقال حلقه بسته",
+      "equation": "T(s) = G(s)/(1+L(s))",
+      "desc_en": "Single negative-feedback loop.",
+      "desc_fa": "حلقه فیدبک منفی واحد.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "pid",
+      "category": "control",
+      "en": "PID controller",
+      "fa": "کنترل‌کننده PID",
+      "equation": "u(t) = Kₚe + Kᵢ∫e dt + K_d de/dt",
+      "desc_en": "Ideal parallel continuous-time controller.",
+      "desc_fa": "کنترل‌کننده موازی پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "secondorder",
+      "category": "control",
+      "en": "Second-order response",
+      "fa": "پاسخ مرتبه دوم",
+      "equation": "H(s) = ωₙ²/(s²+2ζωₙs+ωₙ²)",
+      "desc_en": "Unity DC gain, standard second-order model.",
+      "desc_fa": "بهره DC واحد و مدل استاندارد مرتبه دوم.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "overshoot",
+      "category": "control",
+      "en": "Step overshoot",
+      "fa": "فراجهش پاسخ پله",
+      "equation": "Mₚ = e^(−πζ/√(1−ζ²))",
+      "desc_en": "Underdamped standard second-order system, 0<ζ<1.",
+      "desc_fa": "سیستم مرتبه دوم کم‌میرا با میرایی بین صفر و یک.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "settling",
+      "category": "control",
+      "en": "Settling time",
+      "fa": "زمان نشست",
+      "equation": "tₛ ≈ 4/(ζωₙ)",
+      "desc_en": "Approximate 2% settling time for standard underdamped response.",
+      "desc_fa": "تقریب زمان نشست دو درصد برای پاسخ کم‌میرا.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "phasemargin",
+      "category": "control",
+      "en": "Phase margin",
+      "fa": "حاشیه فاز",
+      "equation": "PM = 180°+∠L(jωgc)",
+      "desc_en": "At unity loop magnitude; interpret with Nyquist criterion.",
+      "desc_fa": "در اندازه واحد بهره حلقه؛ با معیار نایکوئیست تفسیر شود.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "shunt",
+      "category": "measure",
+      "en": "Current shunt",
+      "fa": "شنت اندازه‌گیری جریان",
+      "equation": "I = Vsh/Rsh",
+      "desc_en": "Calibrated shunt, account for self-heating.",
+      "desc_fa": "شنت کالیبره؛ گرمایش خودی لحاظ شود.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "bridge",
+      "category": "measure",
+      "en": "Wheatstone bridge balance",
+      "fa": "تعادل پل وتستون",
+      "equation": "R₁/R₂ = R₃/R₄",
+      "desc_en": "Two dividers, zero differential voltage.",
+      "desc_fa": "دو تقسیم‌کننده با ولتاژ تفاضلی صفر.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "strain",
+      "category": "measure",
+      "en": "Strain gauge factor",
+      "fa": "ضریب گیج کرنش",
+      "equation": "GF = (ΔR/R)/ε",
+      "desc_en": "Small mechanical strain ε.",
+      "desc_fa": "کرنش مکانیکی کوچک ε.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "thermistor",
+      "category": "measure",
+      "en": "NTC beta model",
+      "fa": "مدل بتای ترمیستور NTC",
+      "equation": "R(T) = R₀ e^[B(1/T−1/T₀)]",
+      "desc_en": "Temperature in kelvin, approximate constant beta B.",
+      "desc_fa": "دما بر حسب کلوین و بتای تقریباً ثابت.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "uncertainty",
+      "category": "measure",
+      "en": "Independent uncertainty propagation",
+      "fa": "انتشار عدم قطعیت مستقل",
+      "equation": "u_y ≈ √[Σ(∂f/∂xᵢ)²uᵢ²]",
+      "desc_en": "First-order propagation of uncorrelated input uncertainties.",
+      "desc_fa": "انتشار مرتبه اول عدم قطعیت ورودی‌های نامرتبط.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "scope",
+      "category": "measure",
+      "en": "Oscilloscope rise time",
+      "fa": "زمان خیز اسیلوسکوپ",
+      "equation": "tᵣ ≈ 0.35/BW",
+      "desc_en": "Single-pole response; 10–90% rise time.",
+      "desc_fa": "پاسخ تک‌قطبی؛ زمان خیز ۱۰ تا ۹۰ درصد.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    }
+  ],
+  "edges": [
+    {
+      "source": "charge",
+      "target": "current",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "voltage",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "ohm",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "ohm",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "power",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "power",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "energy",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "joule",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "joule",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "resistivity",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "kcl",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "kvl",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "seriesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "seriesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "parallelr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "parallelr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "seriesr",
+      "target": "vdiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "vdiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "idiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "idiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "thevenin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "thevenin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thevenin",
+      "target": "norton",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "norton",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thevenin",
+      "target": "maxpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "maxpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "charge",
+      "target": "cap",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "cap",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cap",
+      "target": "capcurrent",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "current",
+      "target": "capcurrent",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "energy",
+      "target": "capenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "capseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "capparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "current",
+      "target": "ind",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "ind",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ind",
+      "target": "indenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "energy",
+      "target": "indenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "indseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "indseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "indparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "indparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "rcstep",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rl",
+      "target": "rlstep",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "rms",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "sinrms",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "zc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "zc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "zl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "zl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "zc",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "zl",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "rlcz",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rlcz",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "resonance",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "resonance",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resonance",
+      "target": "qseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "qseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "qseries",
+      "target": "bandwidth",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "reactive",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "apparent",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "apparent",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "pf",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "apparent",
+      "target": "pf",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "transfer",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "lowpass",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "highpass",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "db",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "kcl",
+      "target": "opinv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "opinv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "vdiv",
+      "target": "opnon",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "opnon",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opsum",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "opsum",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "feedback",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "gbw",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "slew",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "bark",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "bark",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "thermalv",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thermalv",
+      "target": "diode",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "diode",
+      "target": "diodesmall",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "diode",
+      "target": "bjt",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "kcl",
+      "target": "bjt",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bjt",
+      "target": "bjtgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermalv",
+      "target": "bjtgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "bjtgm",
+      "target": "bjtrpi",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "bjt",
+      "target": "bjtrpi",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "voltage",
+      "target": "moslin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "moslin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "mossat",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "mossat",
+      "target": "mosgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "mosgm",
+      "target": "common",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "common",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "joule",
+      "target": "thermal",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "faraday",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "coulomb",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "coulomb",
+      "target": "gauss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "gaussb",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "ampere",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gauss",
+      "target": "ampere",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ampere",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gaussb",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "transformer",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "mutual",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "mutual",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cap",
+      "target": "parallelplate",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gauss",
+      "target": "parallelplate",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ind",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "duty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "eff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "duty",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buck",
+      "target": "buckripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "buckripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buckripple",
+      "target": "buckcap",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "buckcap",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "duty",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boost",
+      "target": "boostripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "boostripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buck",
+      "target": "buckboost",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "boost",
+      "target": "buckboost",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "buckboost",
+      "target": "flyback",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transformer",
+      "target": "flyback",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "moslin",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rms",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "switchloss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "duty",
+      "target": "switchloss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "duty",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "rectifier",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "linearreg",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "eff",
+      "target": "linearreg",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boolean",
+      "target": "halfadder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "halfadder",
+      "target": "fulladder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "capenergy",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "timing",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "timing",
+      "target": "clockmax",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "timing",
+      "target": "hold",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "adc",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "adc",
+      "target": "quant",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rms",
+      "target": "quant",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "quant",
+      "target": "adcsnr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "sinrms",
+      "target": "adcsnr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "adc",
+      "target": "dac",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "fourier",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "convolve",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "convfreq",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "convolve",
+      "target": "convfreq",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "laplace",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "sample",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "dft",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "dft",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "convolve",
+      "target": "fird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "fird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fird",
+      "target": "iird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "shannon",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thermalv",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "snr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "maxwell",
+      "target": "wavelength",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "wavelength",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "linez",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "linez",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "linez",
+      "target": "reflection",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "vswr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "reflection",
+      "target": "returnloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "db",
+      "target": "returnloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "linez",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "friis",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "friis",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "friis",
+      "target": "fspl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "star",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "seriesr",
+      "target": "star",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "vdiv",
+      "target": "loadeddiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "loadeddiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "capesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "capesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resonance",
+      "target": "selfres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "selfres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "rlcdamp",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "resonance",
+      "target": "rlcdamp",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "complexpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "reactive",
+      "target": "complexpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "butter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "lowpass",
+      "target": "butter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bark",
+      "target": "wein",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cutoff",
+      "target": "wein",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rcstep",
+      "target": "555",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "db",
+      "target": "cmrr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "opnon",
+      "target": "cmrr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "diode",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermalv",
+      "target": "mosoff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "mosoff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "bodyeffect",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "hall",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "hall",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ampere",
+      "target": "skin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "skin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "buckripple",
+      "target": "buckboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boostripple",
+      "target": "boostboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boost",
+      "target": "boostboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermal",
+      "target": "thermalres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "rcosc",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "adcsnr",
+      "target": "enob",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rcosc",
+      "target": "throughput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "ztransform",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "laplace",
+      "target": "ztransform",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "parseval",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "parseval",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "nyqfilter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "linez",
+      "target": "lineinput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "lineinput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "phaseconst",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "rfdelay",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "linez",
+      "target": "rfdelay",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "feedback",
+      "target": "loopgain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "loopgain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "loopgain",
+      "target": "closedloop",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "feedback",
+      "target": "closedloop",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "pid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "pid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "secondorder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rlcdamp",
+      "target": "secondorder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "secondorder",
+      "target": "overshoot",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "secondorder",
+      "target": "settling",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "loopgain",
+      "target": "phasemargin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "shunt",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "vdiv",
+      "target": "bridge",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "bridge",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resistivity",
+      "target": "strain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bridge",
+      "target": "strain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "resistivity",
+      "target": "thermistor",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "shunt",
+      "target": "uncertainty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "uncertainty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cutoff",
+      "target": "scope",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "ampere",
+      "type": "HISTORICAL",
+      "reference": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "source": "faraday",
+      "target": "maxwell",
+      "type": "HISTORICAL",
+      "reference": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "source": "kcl",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "kvl",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "ohm",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "boolean",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "flux",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "omega",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "faraday",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "adc",
+      "type": "CONCEPT"
+    }
+  ]
+}

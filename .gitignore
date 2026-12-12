@@ -1,0 +1,20 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python and tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Generated local assets and archives
+static/vendor/
+node_modules/
+*.zip
+*.log
+.DS_Store
+Thumbs.db

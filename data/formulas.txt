@@ -1,0 +1,166 @@
+# id|category|English|Persian|equation|parents (comma separated)|English conditions/meaning|Persian conditions/meaning
+charge|fund|Electric charge|بار الکتریکی|Q = Nq||N carriers of charge q.|تعداد N حامل با بار q.
+current|fund|Electric current|جریان الکتریکی|I = dQ/dt|charge|Rate of charge crossing a surface.|نرخ عبور بار از یک سطح.
+voltage|fund|Electric potential difference|اختلاف پتانسیل|V = W/Q|charge|W is energy transferred per charge.|انرژی منتقل‌شده به ازای واحد بار.
+ohm|fund|Ohm’s law|قانون اهم|V = IR|current,voltage|Linear ohmic element, fixed temperature.|عنصر اهمی خطی در دمای ثابت.
+power|fund|Electric power|توان الکتریکی|p(t) = v(t)i(t)|current,voltage|Passive sign convention.|قرارداد علامت مصرف‌کننده.
+energy|fund|Electrical energy|انرژی الکتریکی|W = ∫ p(t) dt|power|Integral over the time interval.|انتگرال توان در بازه زمانی.
+joule|fund|Resistive heating|گرمایش ژول|P = I²R = V²/R|ohm,power|DC or RMS values for a linear resistor.|مقادیر DC یا مؤثر در مقاومت خطی.
+resistivity|fund|Resistivity|مقاومت ویژه|R = ρℓ/A|ohm|Uniform conductor of length ℓ and area A.|هادی یکنواخت با طول ℓ و سطح A.
+kcl|fund|Kirchhoff current law|قانون جریان کیرشهف|Σ Iₖ = 0|current|Lumped node without unmodelled charge storage.|گره متمرکز بدون ذخیره بار مدل‌نشده.
+kvl|fund|Kirchhoff voltage law|قانون ولتاژ کیرشهف|Σ Vₖ = 0|voltage|Lumped loop; induced emf included as a branch.|حلقه متمرکز؛ نیروی محرکه القایی در مدل لحاظ شود.
+seriesr|fund|Series resistors|مقاومت‌های سری|Rₑq = Σ Rₖ|ohm,kvl|Same current in every resistor.|جریان مشترک در تمام مقاومت‌ها.
+parallelr|fund|Parallel resistors|مقاومت‌های موازی|1/Rₑq = Σ 1/Rₖ|ohm,kcl|Same voltage across every resistor.|ولتاژ مشترک دو سر مقاومت‌ها.
+vdiv|fund|Voltage divider|تقسیم ولتاژ|Vₒ = VᵢR₂/(R₁+R₂)|seriesr,ohm|Unloaded two-resistor divider.|تقسیم‌کننده دو مقاومتی بدون بار.
+idiv|fund|Current divider|تقسیم جریان|I₁ = IₜR₂/(R₁+R₂)|parallelr,kcl|Two parallel resistors.|دو مقاومت موازی.
+thevenin|fund|Thévenin equivalent|معادل تونن|V = Vₜₕ − IRₜₕ|kvl,ohm|Linear one-port; I delivered to load.|تک‌درگاه خطی؛ I جریان تحویلی به بار.
+norton|fund|Norton equivalent|معادل نورتن|Iₙ = Vₜₕ/Rₜₕ|thevenin,ohm|Linear one-port with finite nonzero resistance.|تک‌درگاه خطی با مقاومت محدود و غیرصفر.
+maxpower|fund|Maximum power transfer|انتقال بیشینه توان|Rᴸ = Rₜₕ; Pₘₐₓ = Vₜₕ²/(4Rₜₕ)|thevenin,joule|DC positive source resistance.|منبع DC با مقاومت داخلی مثبت.
+cap|passive|Capacitance|ظرفیت خازنی|Q = CV|charge,voltage|Linear capacitor, constant C.|خازن خطی با ظرفیت ثابت.
+capcurrent|passive|Capacitor current|جریان خازن|i = C dv/dt|cap,current|Constant C.|ظرفیت ثابت.
+capenergy|passive|Capacitor energy|انرژی خازن|W = ½CV²|cap,energy|Ideal linear capacitor.|خازن خطی ایده‌آل.
+capseries|passive|Series capacitors|خازن‌های سری|1/Cₑq = Σ 1/Cₖ|cap,kvl|Isolated intermediate nodes; incremental relation.|گره‌های میانی ایزوله؛ رابطه افزایشی.
+capparallel|passive|Parallel capacitors|خازن‌های موازی|Cₑq = Σ Cₖ|cap,kcl|Same terminal voltage.|ولتاژ مشترک پایانه‌ها.
+ind|passive|Inductor voltage|ولتاژ سلف|v = L di/dt|current,voltage|Constant L, passive convention.|اندوکتانس ثابت و قرارداد مصرف‌کننده.
+indenergy|passive|Inductor energy|انرژی سلف|W = ½LI²|ind,energy|Ideal linear inductor.|سلف خطی ایده‌آل.
+indseries|passive|Series inductors|سلف‌های سری|Lₑq = Σ Lₖ|ind,kvl|No mutual coupling.|بدون کوپل متقابل.
+indparallel|passive|Parallel inductors|سلف‌های موازی|1/Lₑq = Σ 1/Lₖ|ind,kcl|No mutual coupling.|بدون کوپل متقابل.
+rc|passive|RC time constant|ثابت زمانی RC|τ = RC|capcurrent,ohm,kvl|First-order RC circuit, R seen by C.|مدار مرتبه اول؛ مقاومت دیده‌شده از خازن.
+rcstep|passive|RC step response|پاسخ پله RC|v(t) = V𝒻 + (V₀−V𝒻)e^(−t/RC)|rc|Constant final value and initial V₀.|مقدار نهایی ثابت و ولتاژ اولیه V₀.
+rl|passive|RL time constant|ثابت زمانی RL|τ = L/R|ind,ohm,kvl|First-order RL circuit.|مدار RL مرتبه اول.
+rlstep|passive|RL step response|پاسخ پله RL|i(t) = I𝒻 + (I₀−I𝒻)e^(−tR/L)|rl|Constant final current.|جریان نهایی ثابت.
+omega|ac|Angular frequency|فرکانس زاویه‌ای|ω = 2πf||Sinusoidal frequency f in Hz.|فرکانس سینوسی f بر حسب هرتز.
+rms|ac|RMS value|مقدار مؤثر|Xᵣₘₛ = √[(1/T)∫₀ᵀ x²(t)dt]|power|Periodic waveform.|شکل موج تناوبی.
+sinrms|ac|Sine RMS|مقدار مؤثر سینوسی|Vᵣₘₛ = Vₚ/√2|rms|Zero-offset sine.|سینوس بدون مؤلفه DC.
+zc|ac|Capacitor impedance|امپدانس خازن|Z꜀ = 1/(jωC)|capcurrent,omega|Sinusoidal steady state.|حالت ماندگار سینوسی.
+zl|ac|Inductor impedance|امپدانس سلف|Zᴸ = jωL|ind,omega|Sinusoidal steady state.|حالت ماندگار سینوسی.
+impedance|ac|Complex Ohm law|قانون اهم مختلط|Ṽ = ZĨ|ohm,zc,zl|Phasors at one frequency.|فازورهای یک فرکانس.
+rlcz|ac|Series RLC impedance|امپدانس RLC سری|Z = R + j(ωL − 1/ωC)|impedance,kvl|Ideal series RLC.|مدار RLC سری ایده‌آل.
+resonance|ac|LC resonance|تشدید LC|f₀ = 1/(2π√LC)|rlcz,omega|Ideal LC or series RLC reactance cancellation.|خنثی شدن راکتانس در LC یا RLC سری.
+qseries|ac|Series RLC quality|ضریب کیفیت RLC سری|Q = ω₀L/R|resonance,rlcz|Series RLC with total series resistance R.|مدار سری با مقاومت کل R.
+bandwidth|ac|Resonant bandwidth|پهنای باند تشدید|Δf = f₀/Q|qseries|Series RLC half-power bandwidth.|پهنای باند نیم‌توان RLC سری.
+acpower|ac|Active AC power|توان اکتیو AC|P = VᵣₘₛIᵣₘₛ cos φ|power,rms,impedance|Sinusoidal voltage and current.|ولتاژ و جریان سینوسی.
+reactive|ac|Reactive power|توان راکتیو|Q = VᵣₘₛIᵣₘₛ sin φ|acpower|Sinusoidal steady state.|حالت ماندگار سینوسی.
+apparent|ac|Apparent power|توان ظاهری|S = VᵣₘₛIᵣₘₛ|rms,acpower|Single-phase apparent power.|توان ظاهری تک‌فاز.
+pf|ac|Power factor|ضریب توان|PF = P/S|acpower,apparent|S nonzero; includes distortion in general.|توان ظاهری غیرصفر؛ در حالت کلی شامل اعوجاج.
+transfer|analog|Transfer function|تابع انتقال|H(s) = Y(s)/X(s)|impedance|LTI system with zero initial conditions.|سیستم خطی تغییرناپذیر با شرایط اولیه صفر.
+lowpass|analog|RC low-pass|فیلتر پایین‌گذر RC|H(s) = 1/(1+sRC)|transfer,rc,zc|Output across capacitor, unloaded.|خروجی روی خازن بدون بار.
+highpass|analog|RC high-pass|فیلتر بالاگذر RC|H(s) = sRC/(1+sRC)|transfer,rc,zc|Output across resistor, unloaded.|خروجی روی مقاومت بدون بار.
+cutoff|analog|RC cutoff|فرکانس قطع RC|f꜀ = 1/(2πRC)|lowpass,highpass,omega|First-order −3 dB point.|نقطه منفی ۳ دسی‌بل مرتبه اول.
+db|analog|Voltage gain in dB|بهره ولتاژ دسی‌بل|Aᵥ,dB = 20 log₁₀(∣Vₒ/Vᵢ∣)|transfer|Magnitude ratio uses 20 log₁₀(∣Vₒ/Vᵢ∣).|نسبت قدرمطلق ولتاژ در ۲۰ لگاریتم مبنای ده.
+opinv|analog|Inverting op-amp|آپ‌امپ معکوس‌کننده|Aᵥ = −R𝒻/Rᵢ|kcl,ohm|Ideal op-amp, negative feedback, linear operation.|آپ‌امپ ایده‌آل با فیدبک منفی و عملکرد خطی.
+opnon|analog|Non-inverting op-amp|آپ‌امپ غیرمعکوس‌کننده|Aᵥ = 1+R𝒻/Rg|vdiv,ohm|Ideal op-amp in linear negative feedback.|آپ‌امپ ایده‌آل در فیدبک منفی خطی.
+opsum|analog|Summing amplifier|تقویت‌کننده جمع‌کننده|Vₒ = −R𝒻 Σ(Vₖ/Rₖ)|opinv,kcl|Ideal inverting summing amplifier.|جمع‌کننده معکوس ایده‌آل.
+opint|analog|Op-amp integrator|انتگرال‌گیر آپ‌امپی|H(s) = −1/(sRC)|opinv,zc,transfer|Ideal inverting integrator.|انتگرال‌گیر معکوس ایده‌آل.
+opdiff|analog|Op-amp differentiator|مشتق‌گیر آپ‌امپی|H(s) = −sRC|opinv,zc,transfer|Ideal inverting differentiator.|مشتق‌گیر معکوس ایده‌آل.
+feedback|analog|Negative feedback gain|بهره فیدبک منفی|A꜀ₗ = A/(1+Aβ)|transfer|Linear loop with negative summing sign.|حلقه خطی با علامت جمع منفی.
+gbw|analog|Gain bandwidth product|حاصل‌ضرب بهره پهنای باند|GBW ≈ A꜀ₗ fBW|feedback|Dominant-pole amplifier; use noise gain.|تقویت‌کننده تک‌قطب غالب؛ بهره نویز.
+slew|analog|Slew-rate requirement|نرخ تغییر لازم|SR ≥ 2πfVₚ|omega|For a sinusoidal output without slew limiting.|خروجی سینوسی بدون محدودیت نرخ تغییر.
+bark|analog|Oscillator loop condition|شرط حلقه نوسان‌ساز|∣Aβ∣ = 1; ∠Aβ = 2πm|feedback,transfer|At steady sinusoidal oscillation: magnitude of positive loop gain = 1, phase = 2πm; not sufficient for startup.|در نوسان سینوسی ماندگار اندازه بهره حلقه مثبت یک و فاز ۲πm است؛ برای راه‌اندازی کافی نیست.
+thermalv|semi|Thermal voltage|ولتاژ حرارتی|Vₜ = kT/q|charge|Absolute temperature T.|دمای مطلق T.
+diode|semi|Shockley diode equation|معادله دیود شاکلی|I = Iₛ(e^(V/nVₜ) − 1)|thermalv|Ideal diode model, no series resistance or breakdown.|مدل دیود بدون مقاومت سری یا شکست.
+diodesmall|semi|Diode dynamic resistance|مقاومت دینامیکی دیود|r_d ≈ nVₜ/I_D|diode|Forward current much larger than saturation current.|جریان مستقیم بسیار بزرگ‌تر از جریان اشباع.
+bjt|semi|BJT current gain|بهره جریان BJT|I꜀ = βIᵦ|diode,kcl|Forward active region; β not constant in practice.|ناحیه فعال مستقیم؛ بتا در عمل ثابت نیست.
+bjtgm|semi|BJT transconductance|ترارسانایی BJT|gₘ = I꜀/Vₜ|bjt,thermalv|Small signal, forward active.|سیگنال کوچک در ناحیه فعال مستقیم.
+bjtrpi|semi|BJT input resistance|مقاومت ورودی BJT|rπ = β/gₘ|bjtgm,bjt|Hybrid-pi small-signal model.|مدل سیگنال کوچک هایبرید پی.
+moslin|semi|MOSFET triode current|جریان ماسفت در ناحیه خطی|I_D = k[(V_GS−V_TH)V_DS−V_DS²/2]|voltage,current|Long-channel NMOS, k=μCox W/L, 0≤VDS<VOV.|ماسفت NMOS کانال بلند در ناحیه خطی؛ k=μCox W/L.
+mossat|semi|MOSFET saturation|اشباع ماسفت|I_D = ½k(V_GS−V_TH)²|moslin|Long channel, VDS≥VOV>0, ignore channel-length modulation.|کانال بلند، ولتاژ درین کافی و صرف‌نظر از مدولاسیون طول کانال.
+mosgm|semi|MOSFET transconductance|ترارسانایی ماسفت|gₘ = 2I_D/(V_GS−V_TH)|mossat|Long-channel saturation small signal.|سیگنال کوچک در اشباع کانال بلند.
+common|semi|Common-source gain|بهره سورس مشترک|Aᵥ ≈ −gₘ(R_D ∥ rₒ ∥ R_L)|mosgm,ohm|Source AC-grounded; small signal.|سورس زمین AC؛ سیگنال کوچک.
+thermal|semi|Junction temperature|دمای پیوند|Tⱼ ≈ Tₐ + P_D θⱼₐ|joule|Steady state with specified thermal environment.|حالت ماندگار با شرایط حرارتی مشخص.
+faraday|em|Faraday induction|قانون القای فارادی|ℰ = −N dΦ/dt|voltage|N turns linking identical magnetic flux.|N دور با شار مغناطیسی مشترک.
+flux|em|Magnetic flux|شار مغناطیسی|Φ = ∫ B·dA||Surface integral of magnetic flux density.|انتگرال سطحی چگالی شار مغناطیسی.
+coulomb|em|Coulomb law|قانون کولن|F = q₁q₂/(4πεr²)|charge|Signed radial force between point charges in uniform medium.|نیروی شعاعی علامت‌دار بین بارهای نقطه‌ای در محیط یکنواخت.
+gauss|em|Gauss electric law|قانون گوس الکتریکی|∮ E·dA = Qₑₙ꜀/ε₀|coulomb|Vacuum electric field and enclosed total charge.|میدان الکتریکی خلأ و بار کل محصور.
+gaussb|em|Gauss magnetic law|قانون گوس مغناطیسی|∮ B·dA = 0|flux|Closed surface.|سطح بسته.
+ampere|em|Ampère–Maxwell law|قانون آمپر-ماکسول|∮ B·dl = μ₀I + μ₀ε₀ dΦ_E/dt|current,gauss|Vacuum, stationary integration contour.|خلأ و مسیر انتگرال ثابت.
+maxwell|em|EM wave speed|سرعت موج الکترومغناطیسی|c = 1/√(μ₀ε₀)|faraday,ampere,gaussb|Source-free vacuum Maxwell equations.|معادلات ماکسول در خلأ بدون منبع.
+transformer|em|Ideal transformer|ترانسفورماتور ایده‌آل|V₂/V₁ = N₂/N₁|faraday|Ideal coupling, same polarity reference.|کوپل ایده‌آل و مرجع قطبیت یکسان.
+mutual|em|Mutual inductance|اندوکتانس متقابل|M = k√(L₁L₂)|ind,flux|k is coupling magnitude between 0 and 1.|ضریب کوپل بین صفر و یک.
+parallelplate|em|Parallel plate capacitance|ظرفیت صفحات موازی|C ≈ εA/d|cap,gauss|Neglect fringing; uniform dielectric.|صرف‌نظر از اثر لبه؛ دی‌الکتریک یکنواخت.
+solenoid|em|Solenoid inductance|اندوکتانس سیم‌پیچ|L ≈ μN²A/ℓ|ind,faraday,flux|Long solenoid, linear core.|سیم‌پیچ بلند با هسته خطی.
+duty|power|Duty cycle|چرخه کاری|D = t_on/T|omega|Periodic switching.|کلیدزنی تناوبی.
+eff|power|Conversion efficiency|بازده تبدیل|η = Pₒ/Pᵢ|power|Average real powers, input positive.|توان‌های حقیقی متوسط؛ ورودی مثبت.
+buck|power|Buck conversion ratio|نسبت تبدیل باک|Vₒ = DVᵢ|duty,ind,kvl|Ideal steady-state continuous conduction (CCM).|حالت ماندگار ایده‌آل با هدایت پیوسته.
+buckripple|power|Buck inductor ripple|ریپل جریان سلف باک|ΔIᴸ = (Vᵢ−Vₒ)D/(Lfₛ)|buck,ind|Ideal CCM peak-to-peak ripple.|ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.
+buckcap|power|Buck capacitor ripple|ریپل خازن باک|ΔVₒ ≈ ΔIᴸ/(8Cfₛ)|buckripple,capcurrent|Triangular current, ignore ESR.|جریان مثلثی، صرف‌نظر از ESR.
+boost|power|Boost conversion ratio|نسبت تبدیل بوست|Vₒ = Vᵢ/(1−D)|duty,ind,kvl|Ideal CCM, 0≤D<1.|هدایت پیوسته ایده‌آل و D کمتر از یک.
+boostripple|power|Boost inductor ripple|ریپل جریان سلف بوست|ΔIᴸ = VᵢD/(Lfₛ)|boost,ind|Ideal CCM peak-to-peak ripple.|ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.
+buckboost|power|Inverting buck-boost|باک‌بوست معکوس|Vₒ = −VᵢD/(1−D)|buck,boost|Ideal CCM inverting topology.|توپولوژی معکوس با هدایت پیوسته ایده‌آل.
+flyback|power|Flyback conversion ratio|نسبت تبدیل فلای‌بک|Vₒ = (Nₛ/Nₚ)VᵢD/(1−D)|buckboost,transformer|Ideal CCM, magnitude with rectifying polarity.|هدایت پیوسته ایده‌آل؛ قدرمطلق با قطبیت یکسوساز.
+conduction|power|MOSFET conduction loss|تلفات هدایت ماسفت|Pcond = Iᵣₘₛ² R_DS(on)|joule,moslin,rms|RMS over full cycle; resistance approximately constant.|جریان مؤثر در کل دوره؛ مقاومت تقریباً ثابت.
+switchloss|power|Switching overlap loss|تلفات هم‌پوشانی کلیدزنی|Psw ≈ ½VI(tᵣ+t𝒻)fₛ|power,duty|Linear hard-switching overlap approximation.|تقریب هم‌پوشانی خطی در کلیدزنی سخت.
+gateloss|power|Gate drive power|توان درایو گیت|Pgate ≈ Qg Vg fₛ|charge,power,duty|Conventional non-energy-recovering gate drive.|درایو گیت معمولی بدون بازیابی انرژی.
+rectifier|power|Rectifier reservoir ripple|ریپل خازن یکسوساز|ΔV ≈ Iload/(Cfᵣ)|capcurrent|Small ripple, approximately constant load current; fᵣ ripple frequency.|ریپل کوچک، جریان بار تقریباً ثابت؛ fᵣ فرکانس ریپل.
+linearreg|power|Linear regulator loss|تلفات رگولاتور خطی|P_D ≈ (Vᵢ−Vₒ)Iₒ|power,eff|Neglect quiescent current.|صرف‌نظر از جریان سکون.
+boolean|digital|De Morgan law|قانون دمورگان|¬(A·B) = ¬A + ¬B||Boolean algebra, + means OR.|جبر بول؛ جمع به معنی OR.
+halfadder|digital|Half adder|نیم‌جمع‌کننده|S = A ⊕ B; C = A·B|boolean|Two single-bit inputs.|دو ورودی تک‌بیتی.
+fulladder|digital|Full adder|جمع‌کننده کامل|S = A⊕B⊕Cᵢ; Cₒ = AB+Cᵢ(A⊕B)|halfadder|Single-bit addition with carry.|جمع تک‌بیتی همراه نقلی.
+digpower|digital|CMOS dynamic power|توان دینامیکی CMOS|P ≈ α Cᴸ V_DD² f|capenergy,power|α rising transitions per clock cycle; ignore leakage and short-circuit.|α تعداد گذار صعودی در هر سیکل؛ بدون نشتی و اتصال کوتاه.
+timing|digital|Synchronous timing|زمان‌بندی سنکرون|Tclk ≥ tCQ,max+tPD,max+tsetup|omega|Zero skew/jitter; one register-to-register path.|بدون اسکوی کلاک و جیتر؛ یک مسیر رجیستر به رجیستر.
+clockmax|digital|Maximum clock rate|حداکثر فرکانس کلاک|fₘₐₓ ≤ 1/(tCQ+tPD+tsetup)|timing|Same zero-skew assumptions; maximum delays.|فرض بدون اسکوی کلاک؛ تأخیرهای بیشینه.
+hold|digital|Hold-time constraint|قید زمان نگهداری|tCQ,min+tCD,min ≥ thold|timing|Zero clock skew; minimum delays.|اسکوی صفر و تأخیرهای کمینه.
+adc|digital|Ideal ADC step|گام ADC ایده‌آل|Δ = FSR/2ᴺ|voltage|N-bit uniform quantizer, full-scale range FSR.|کوانتیزر یکنواخت N بیتی با گستره کامل FSR.
+quant|digital|Quantization noise|نویز کوانتیزاسیون|σq = Δ/√12|adc,rms|Uniform uncorrelated error model, no overload.|مدل خطای یکنواخت و نامرتبط، بدون اضافه‌بار.
+adcsnr|digital|Ideal ADC SNR|نسبت سیگنال به نویز ADC|SNR ≈ 6.02N + 1.76 dB|quant,sinrms|Full-scale sine, ideal uniform quantization.|سینوس تمام‌مقیاس و کوانتیزاسیون یکنواخت ایده‌آل.
+dac|digital|Ideal unipolar DAC|مبدل DAC تک‌قطبی ایده‌آل|Vₒ = Vref·D/2ᴺ|adc|Binary code D from 0 to 2ᴺ−1.|کد باینری D از صفر تا ۲ به توان N منهای یک.
+fourier|signal|Fourier transform|تبدیل فوریه|X(f) = ∫ x(t)e^(−j2πft) dt|omega|Integral over all time, when transform exists.|انتگرال روی کل زمان در صورت وجود تبدیل.
+convolve|signal|Convolution|کانولوشن|y(t) = ∫ x(τ)h(t−τ)dτ|transfer|Continuous LTI system; all-time integral.|سیستم LTI پیوسته؛ انتگرال روی کل زمان.
+convfreq|signal|Convolution theorem|قضیه کانولوشن|Y(f) = X(f)H(f)|fourier,convolve|Transforms exist in the chosen convention.|تبدیل‌ها در قرارداد انتخابی وجود دارند.
+laplace|signal|Laplace transform|تبدیل لاپلاس|X(s) = ∫₀∞ x(t)e^(−st)dt|transfer|Unilateral transform in region of convergence.|تبدیل یک‌طرفه در ناحیه همگرایی.
+sample|signal|Sampling theorem|قضیه نمونه‌برداری|fₛ > 2B|fourier|Ideal baseband signal limited to B Hz.|سیگنال باندپایه ایده‌آل محدود به B هرتز.
+dft|signal|Discrete Fourier transform|تبدیل فوریه گسسته|X[k] = Σₙ₌₀ᴺ⁻¹ x[n]e^(−j2πkn/N)|fourier,sample|N equally spaced samples.|N نمونه با فاصله مساوی.
+fird|signal|FIR filter|فیلتر FIR|y[n] = Σₖ₌₀ᴹ bₖx[n−k]|convolve,sample|Finite impulse response.|پاسخ ضربه محدود.
+iird|signal|IIR filter|فیلتر IIR|y[n] = Σ bₖx[n−k] − Σ aₖy[n−k]|fird|Normalized a₀=1; feedback sum starts at k=1.|نرمال‌سازی a₀=1؛ جمع فیدبک از k=1.
+shannon|signal|Shannon channel capacity|ظرفیت کانال شانون|C = B log₂(1+S/N)|fourier|Band-limited AWGN channel, S/N linear.|کانال نویز سفید گاوسی محدود به باند؛ نسبت خطی.
+noise|signal|Johnson noise voltage|نویز حرارتی جانسون|vₙ = √(4kTRB)|thermalv,rms,ohm|Resistor open-circuit RMS, classical white-noise band.|ولتاژ مؤثر مدار باز مقاومت در باند نویز سفید کلاسیک.
+snr|signal|Signal-to-noise ratio|نسبت سیگنال به نویز|SNR_dB = 10 log₁₀(Pₛ/Pₙ)|power|Same bandwidth for signal and noise powers.|پهنای باند یکسان برای توان سیگنال و نویز.
+shot|signal|Shot noise current|نویز شات|iₙ = √(2qIB)|charge,current,rms|Independent Poisson carrier flow, one-sided bandwidth.|عبور مستقل پواسونی حامل‌ها، پهنای باند یک‌طرفه.
+wavelength|rf|Wavelength|طول موج|λ = vₚ/f|maxwell,omega|Phase velocity vₚ in medium.|سرعت فاز در محیط.
+linez|rf|Transmission line impedance|امپدانس خط انتقال|Z₀ = √[(R′+jωL′)/(G′+jωC′)]|impedance,omega|Uniform line; primed values per unit length.|خط یکنواخت؛ پارامترهای واحد طول.
+reflection|rf|Reflection coefficient|ضریب بازتاب|Γ = (Zᴸ−Z₀)/(Zᴸ+Z₀)|linez|Voltage-wave coefficient at load.|ضریب موج ولتاژ در محل بار.
+vswr|rf|Standing wave ratio|نسبت موج ایستاده|VSWR = (1+∣Γ∣)/(1−∣Γ∣)|reflection|Lossless line, passive load with magnitude Γ<1.|خط بدون تلفات و بار پسیو با قدرمطلق گاما کمتر از یک.
+returnloss|rf|Return loss|تلفات بازگشتی|RL = −20 log₁₀∣Γ∣|reflection,db|Reflection magnitude, dB.|قدر مطلق بازتاب بر حسب دسی‌بل.
+quarter|rf|Quarter-wave transformer|ترانس ربع موج|Zₜ = √(Z₀Rᴸ)|linez,reflection,wavelength|Lossless quarter wavelength, real positive load.|خط ربع موج بی‌تلفات با بار حقیقی مثبت.
+friis|rf|Friis transmission|رابطه انتقال فریس|Pᵣ/Pₜ = GₜGᵣ(λ/4πd)²|wavelength,power|Free-space far field, matched polarization and antennas.|فضای آزاد میدان دور، تطبیق قطبش و آنتن.
+fspl|rf|Free-space path loss|تلفات مسیر فضای آزاد|L_dB = 20 log₁₀(4πd/λ)|friis|Isotropic free-space reference.|مرجع همسانگرد در فضای آزاد.
+star|fund|Delta to star resistance|تبدیل مثلث به ستاره|R_A = R_AB R_CA/(R_AB+R_BC+R_CA)|parallelr,seriesr|Passive delta; cyclic permutations give other arms.|مثلث پسیو؛ جایگشت دوری دو شاخه دیگر را می‌دهد.
+loadeddiv|fund|Loaded voltage divider|تقسیم ولتاژ با بار|Vₒ = Vᵢ(R₂∥Rᴸ)/(R₁+R₂∥Rᴸ)|vdiv,parallelr|Resistive load across lower resistor.|بار مقاومتی موازی مقاومت پایینی.
+capesr|passive|Capacitor ESR loss|تلفات ESR خازن|P ≈ Iᵣₘₛ² ESR|joule,capcurrent|Frequency-appropriate effective series resistance.|مقاومت سری معادل در فرکانس موردنظر.
+selfres|passive|Self-resonant frequency|فرکانس خودتشدیدی|fₛᵣ ≈ 1/(2π√(ESL·C))|resonance,cap|Single parasitic series inductance model for capacitor.|مدل خازن با یک سلف سری پارازیتی.
+rlcdamp|ac|Series RLC damping|میرایی RLC سری|ζ = (R/2)√(C/L)|rlcz,resonance|Natural response of series RLC.|پاسخ طبیعی مدار RLC سری.
+complexpower|ac|Complex power|توان مختلط|S̃ = Ṽ Ĩ* = P + jQ|acpower,reactive|RMS phasors and passive convention.|فازورهای مؤثر و قرارداد مصرف‌کننده.
+butter|analog|Butterworth magnitude|دامنه فیلتر باترورث|∣H(jω)∣ = 1/√[1+(ω/ω꜀)^(2n)]|transfer,lowpass|Normalized low-pass, order n.|پایین‌گذر نرمال مرتبه n.
+wein|analog|Wien bridge frequency|فرکانس پل وین|f₀ = 1/(2πRC)|bark,cutoff|Equal R and C in lead-lag network.|مقاومت‌ها و خازن‌های برابر در شبکه پیش‌فاز و پس‌فاز.
+555|analog|555 astable frequency|فرکانس آستابل ۵۵۵|f ≈ 1/[ln(2)(R_A+2R_B)C]|rcstep|Standard astable connection, ideal 1/3 and 2/3 thresholds.|اتصال آستابل متداول؛ آستانه‌های ایده‌آل یک‌سوم و دوسوم.
+cmrr|analog|Common-mode rejection|نسبت حذف حالت مشترک|CMRR_dB = 20 log₁₀∣A_d/A_cm∣|db,opnon|Differential gain divided by common-mode gain.|بهره تفاضلی تقسیم بر بهره حالت مشترک.
+led|semi|LED series resistor|مقاومت سری LED|R = (Vₛ−V_F)/I_F|ohm,kvl,diode|DC supply; use LED forward voltage at target current.|منبع DC؛ ولتاژ مستقیم LED در جریان هدف.
+mosoff|semi|MOSFET subthreshold slope|شیب زیرآستانه ماسفت|S ≈ ln(10)·n·Vₜ|thermalv,moslin|Weak inversion model; volts per decade.|مدل وارونگی ضعیف؛ ولت بر دهه.
+bodyeffect|semi|MOS body effect|اثر بدنه ماسفت|V_TH = V_TH0 + γ(√(2φ_F+V_SB)−√(2φ_F))|moslin|Long-channel NMOS with reverse-biased source-body junction.|ماسفت کانال بلند با پیوند سورس-بدنه بایاس معکوس.
+hall|em|Hall voltage|ولتاژ هال|V_H = IB/(nqt)|current,flux|Single carrier type, perpendicular field; signed q.|یک نوع حامل، میدان عمود، بار علامت‌دار q.
+skin|em|Skin depth|عمق نفوذ پوستی|δ = √[2/(ωμσ)]|ampere,omega|Good conductor, sinusoidal steady state.|هادی خوب در حالت ماندگار سینوسی.
+buckboundary|power|Buck CCM boundary|مرز هدایت پیوسته باک|Iₒ,crit = ΔIᴸ/2|buckripple|Ideal buck at boundary between CCM and DCM.|باک ایده‌آل در مرز هدایت پیوسته و ناپیوسته.
+boostboundary|power|Boost CCM boundary|مرز هدایت پیوسته بوست|Iₒ,crit = (1−D)ΔIᴸ/2|boostripple,boost|Ideal boost at conduction-mode boundary.|بوست ایده‌آل در مرز دو حالت هدایت.
+thermalres|power|Thermal resistance chain|زنجیره مقاومت حرارتی|Tⱼ ≈ Tₐ+P(θJC+θCS+θSA)|thermal|Single steady-state heat path through heatsink.|مسیر حرارتی واحد در حالت ماندگار با هیت‌سینک.
+rcosc|digital|Clock period|دوره کلاک|T = 1/f|omega|Periodic digital clock.|کلاک دیجیتال تناوبی.
+enob|digital|Effective number of bits|تعداد بیت مؤثر|ENOB = (SINAD_dB−1.76)/6.02|adcsnr|Full-scale sine test; SINAD includes distortion.|آزمون سینوس تمام‌مقیاس؛ SINAD شامل اعوجاج است.
+throughput|digital|Data throughput|نرخ داده|R_b = fclk·b·u|rcosc|b payload bits per cycle; u utilization fraction.|b بیت مفید در هر سیکل و u ضریب بهره‌برداری.
+ztransform|signal|Z transform|تبدیل زد|X(z) = Σₙ x[n]z^(−n)|sample,laplace|Bilateral transform with region of convergence.|تبدیل دوطرفه همراه ناحیه همگرایی.
+parseval|signal|Parseval energy identity|همانی انرژی پارسوال|∫∣x(t)∣²dt = ∫∣X(f)∣²df|fourier,rms|Square-integrable signal and Hz Fourier convention.|سیگنال با مربع انتگرال‌پذیر و قرارداد هرتز فوریه.
+nyqfilter|signal|Aliased frequency|فرکانس الیاس|f_alias = ∣f−round(f/fₛ)fₛ∣|sample|Real single-tone sampling, alias in first Nyquist zone.|نمونه‌برداری تک‌فرکانس حقیقی در ناحیه اول نایکوئیست.
+lineinput|rf|Lossless line input impedance|امپدانس ورودی خط بی‌تلفات|Zin = Z₀(Zᴸ+jZ₀tanβℓ)/(Z₀+jZᴸtanβℓ)|linez,reflection|Lossless line of length ℓ; β phase constant.|خط بی‌تلفات با طول ℓ؛ بتا ثابت فاز.
+phaseconst|rf|Phase constant|ثابت فاز|β = 2π/λ|wavelength|Uniform propagating wave.|موج منتشرشونده یکنواخت.
+rfdelay|rf|Line propagation delay|تأخیر انتشار خط|t_d = ℓ/vₚ|wavelength,linez|Nondispersive transmission line.|خط انتقال غیرپاشنده.
+loopgain|control|Loop gain|بهره حلقه|L(s) = G(s)H(s)|feedback,transfer|Forward path G, feedback H.|مسیر مستقیم G و بازخورد H.
+closedloop|control|Closed-loop transfer|تابع انتقال حلقه بسته|T(s) = G(s)/(1+L(s))|loopgain,feedback|Single negative-feedback loop.|حلقه فیدبک منفی واحد.
+pid|control|PID controller|کنترل‌کننده PID|u(t) = Kₚe + Kᵢ∫e dt + K_d de/dt|transfer,feedback|Ideal parallel continuous-time controller.|کنترل‌کننده موازی پیوسته ایده‌آل.
+secondorder|control|Second-order response|پاسخ مرتبه دوم|H(s) = ωₙ²/(s²+2ζωₙs+ωₙ²)|transfer,rlcdamp|Unity DC gain, standard second-order model.|بهره DC واحد و مدل استاندارد مرتبه دوم.
+overshoot|control|Step overshoot|فراجهش پاسخ پله|Mₚ = e^(−πζ/√(1−ζ²))|secondorder|Underdamped standard second-order system, 0<ζ<1.|سیستم مرتبه دوم کم‌میرا با میرایی بین صفر و یک.
+settling|control|Settling time|زمان نشست|tₛ ≈ 4/(ζωₙ)|secondorder|Approximate 2% settling time for standard underdamped response.|تقریب زمان نشست دو درصد برای پاسخ کم‌میرا.
+phasemargin|control|Phase margin|حاشیه فاز|PM = 180°+∠L(jωgc)|loopgain|At unity loop magnitude; interpret with Nyquist criterion.|در اندازه واحد بهره حلقه؛ با معیار نایکوئیست تفسیر شود.
+shunt|measure|Current shunt|شنت اندازه‌گیری جریان|I = Vsh/Rsh|ohm|Calibrated shunt, account for self-heating.|شنت کالیبره؛ گرمایش خودی لحاظ شود.
+bridge|measure|Wheatstone bridge balance|تعادل پل وتستون|R₁/R₂ = R₃/R₄|vdiv,ohm|Two dividers, zero differential voltage.|دو تقسیم‌کننده با ولتاژ تفاضلی صفر.
+strain|measure|Strain gauge factor|ضریب گیج کرنش|GF = (ΔR/R)/ε|resistivity,bridge|Small mechanical strain ε.|کرنش مکانیکی کوچک ε.
+thermistor|measure|NTC beta model|مدل بتای ترمیستور NTC|R(T) = R₀ e^[B(1/T−1/T₀)]|resistivity|Temperature in kelvin, approximate constant beta B.|دما بر حسب کلوین و بتای تقریباً ثابت.
+uncertainty|measure|Independent uncertainty propagation|انتشار عدم قطعیت مستقل|u_y ≈ √[Σ(∂f/∂xᵢ)²uᵢ²]|shunt,transfer|First-order propagation of uncorrelated input uncertainties.|انتشار مرتبه اول عدم قطعیت ورودی‌های نامرتبط.
+scope|measure|Oscilloscope rise time|زمان خیز اسیلوسکوپ|tᵣ ≈ 0.35/BW|cutoff|Single-pole response; 10–90% rise time.|پاسخ تک‌قطبی؛ زمان خیز ۱۰ تا ۹۰ درصد.

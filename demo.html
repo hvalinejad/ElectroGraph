@@ -1,0 +1,3543 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ElectroGraph | الکتروگراف</title><style>@font-face{font-family:Vazir;src:url('vendor/vazir/Vazir-Regular.woff2') format('woff2'),url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/Vazir-Regular.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Vazir;src:url('vendor/vazir/Vazir-Bold.woff2') format('woff2'),url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/Vazir-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#0a101c;--surface:#101a2a;--surface2:#152238;--border:#25334a;--text:#e7edf6;--muted:#91a2ba;--accent:#50e3bd;--accentInk:#07372e;--grid:#26384d;--edge:#6c829e;--shadow:#0004}html[data-theme=light]{color-scheme:light;--bg:#eef3f8;--surface:#fff;--surface2:#f0f5fa;--border:#d6e0eb;--text:#17283d;--muted:#536981;--accent:#087d6b;--accentInk:#fff;--grid:#d8e2ec;--edge:#647d97;--shadow:#283d5110}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}html[lang=fa] body{font-family:Vazir,Tahoma,sans-serif}button,input,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}a{color:var(--accent)}.top{height:74px;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(15px,4vw,55px);border-bottom:1px solid var(--border);background:var(--surface)}.brand,.top-actions,.row,.controls{display:flex;align-items:center;gap:10px}.brand strong{font-size:23px;letter-spacing:-1px;display:block;line-height:1.2;direction:ltr}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.logo{width:41px;height:41px;border-radius:12px;background:var(--accent);color:var(--accentInk);display:grid;place-items:center;font-size:28px}.dot{color:var(--accent)}.badge{padding:5px 9px;border:1px solid var(--border);border-radius:20px;color:var(--accent);font-size:11px;white-space:nowrap}.btn,.text-btn,.primary{border:1px solid var(--border);background:var(--surface2);border-radius:8px;padding:7px 11px;white-space:nowrap}.btn:hover,.text-btn:hover{border-color:var(--accent)}.text-btn{background:transparent;border-color:transparent;color:var(--accent);padding:3px 5px;font-size:12px}.primary{background:var(--accent);color:var(--accentInk);font-weight:700;border:0}.primary:hover{filter:brightness(1.12)}main{max-width:1800px;margin:auto;padding:24px clamp(12px,3vw,45px) 12px}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:4px 0 20px}.eyebrow{color:var(--accent);font-size:11px;letter-spacing:1px;font-weight:700}h1{font-size:clamp(24px,3vw,39px);line-height:1.35;letter-spacing:-.6px;margin:5px 0}p{margin:5px 0 12px}.intro p{color:var(--muted);margin:4px 0 0}.stats{display:flex;gap:10px}.stats div{min-width:90px;padding:9px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}.stats strong{font-size:24px;line-height:1.2;display:block;font-variant-numeric:tabular-nums}.stats small{color:var(--muted);font-size:11px}.tabs{display:flex;gap:5px;margin-bottom:12px;border-bottom:1px solid var(--border)}.tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:10px 17px;color:var(--muted)}.tabs button.active{color:var(--accent);border-color:var(--accent);font-weight:700}.workspace{display:grid;grid-template-columns:minmax(190px,225px) minmax(0,1fr) minmax(245px,300px);gap:12px;align-items:stretch;min-height:720px}.panel{background:var(--surface);border:1px solid var(--border);border-radius:13px;min-width:0;box-shadow:0 8px 24px var(--shadow)}.filters,.detail{padding:16px;max-height:850px;overflow:auto}.panel-title{font-weight:700;font-size:15px;margin-bottom:10px}.small-title{font-weight:700;color:var(--muted);font-size:12px;margin:8px 0}.search{display:flex;align-items:center;gap:5px;border:1px solid var(--border);background:var(--surface2);border-radius:8px;padding:4px 8px;margin-bottom:12px}.search span{font-size:22px;color:var(--muted)}.search input{width:100%;min-width:0;border:0;outline:none;background:transparent}.row{justify-content:space-between}.category,.type-row{display:flex;align-items:center;gap:7px;padding:5px 0;font-size:12px;cursor:pointer}.category input,.type-row input,.check input{accent-color:var(--accent)}.swatch{width:9px;height:9px;border-radius:50%;flex:none}.category .total{margin-inline-start:auto;color:var(--muted);font-size:10px}.separator{height:1px;background:var(--border);margin:15px 0}.results{max-height:210px;overflow:auto}.result{display:block;text-align:start;background:none;border:0;border-bottom:1px solid var(--border);padding:7px 3px;width:100%;font-size:12px}.result:hover,.result.active{color:var(--accent)}.muted{font-size:12px;color:var(--muted)}.center{display:flex;flex-direction:column;overflow:hidden}.center-head{padding:15px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:5px}.center-head .panel-title{margin:0}.controls{gap:4px;flex-wrap:wrap;justify-content:flex-end}.controls .btn{font-size:12px;padding:5px 8px}.graph-view{position:relative;flex:1;min-height:620px;overflow:hidden;background-image:radial-gradient(var(--grid) 1px,transparent 1px);background-size:20px 20px;display:flex;flex-direction:column}#svg{width:100%;flex:1;min-height:580px;touch-action:none;user-select:none;cursor:grab}#svg:active{cursor:grabbing}.ring{fill:none;stroke:var(--border);stroke-dasharray:3 7}.graph-label{fill:var(--muted);font-size:11px;pointer-events:none}.node{cursor:pointer;outline:none}.node circle{stroke:var(--surface);stroke-width:2}.node:focus circle,.node:hover circle,.node.selected circle{stroke:var(--accent);stroke-width:3}.node text{fill:var(--text);font-size:10px;paint-order:stroke;stroke:var(--surface);stroke-width:3px;stroke-linejoin:round;pointer-events:none}.edge{stroke:var(--edge);stroke-width:1;fill:none;opacity:.25}.edge.DERIVATION{stroke:var(--accent);opacity:.38}.edge.HISTORICAL{stroke:#e5a93f;stroke-dasharray:5 4;opacity:.85}.edge.path{stroke:var(--accent);stroke-width:3;opacity:1;marker-end:url(#arrow)}.edge.focus{stroke-width:1.8;opacity:.9;marker-end:url(#arrow)}.dim{opacity:.12}.node.path circle{stroke:var(--accent);stroke-width:3}.graph-footer{position:absolute;bottom:0;inset-inline:0;background:var(--surface);border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:7px 12px;color:var(--muted);font-size:11px}.tooltip{position:absolute;pointer-events:none;background:var(--surface2);border:1px solid var(--border);border-radius:7px;padding:6px 10px;font-size:12px;max-width:220px;z-index:2;box-shadow:0 4px 12px var(--shadow)}.scroll-view{padding:18px;max-height:740px;overflow:auto;flex:1}.scroll-view[hidden],.graph-view[hidden],.controls[hidden]{display:none}.formula{font-family:Cambria Math,STIX Two Math,Georgia,serif;direction:ltr;text-align:center;unicode-bidi:isolate;background:var(--surface2);border:1px solid var(--border);padding:16px 7px;border-radius:9px;font-size:19px;overflow-wrap:anywhere;margin:12px 0;color:var(--text)}.detail h2{margin:8px 0;font-size:21px;line-height:1.5}.pill{display:inline-block;border:1px solid var(--border);border-radius:20px;padding:2px 9px;font-size:11px;color:var(--muted)}.detail label:not(.check){display:block;color:var(--muted);font-size:12px;margin:9px 0 3px}.detail select{width:100%;background:var(--surface2);border:1px solid var(--border);padding:7px;border-radius:7px;min-width:0}.check{display:flex;align-items:center;gap:6px;font-size:12px;margin:8px 0}.path-actions{margin:10px 0}.path-actions .primary{flex:1}.neighbor{display:block;background:none;border:0;color:var(--accent);padding:3px 0;text-align:start;font-size:12px}.neighbor small{color:var(--muted);margin-inline-start:4px}.detail a{font-size:12px}.timeline-card,.library-card{background:var(--surface2);border:1px solid var(--border);border-radius:9px;padding:12px;margin-bottom:9px;cursor:pointer;text-align:start;width:100%;display:block}.timeline-card:hover,.library-card:hover{border-color:var(--accent)}.timeline-card strong{color:var(--accent);font-size:20px;margin-inline-end:10px}.library-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:8px}.library-card .formula{font-size:15px;padding:9px;margin:6px 0}.path-item{display:block;font-size:12px;color:var(--accent);background:none;border:0;text-align:start;padding:3px 0}.path-relation{color:var(--muted);font-size:11px;margin-inline-start:9px}footer{display:flex;justify-content:space-between;gap:8px;padding-top:13px;color:var(--muted);font-size:11px}#pathResult{max-height:225px;overflow:auto}.error{color:#f87171}@media(max-width:1100px){.workspace{grid-template-columns:180px minmax(0,1fr) 245px}.filters,.detail{padding:11px}.controls .btn{padding:4px}.graph-view{min-height:580px}}@media(max-width:850px){.workspace{grid-template-columns:1fr 1fr}.center{grid-column:1/-1;grid-row:1}.filters,.detail{max-height:none}.intro{align-items:flex-start;flex-direction:column}.graph-view{min-height:510px}#svg{min-height:480px}.stats div{min-width:75px}.top{padding:0 12px}}@media(max-width:510px){.workspace{grid-template-columns:1fr}.center{grid-column:1}.detail{grid-row:2}.filters{grid-row:3}.graph-view{min-height:390px}#svg{min-height:360px}.brand strong{font-size:19px}.brand small{display:none}.badge{font-size:9px}.center-head{flex-wrap:wrap}.intro p{font-size:12px}.tabs button{padding:9px 11px}.stats{width:100%}.stats div{flex:1}footer{flex-direction:column}}
+.edge-reference{display:block;font-size:10px!important;margin-inline-start:12px}.graph-label{font-size:12px}.node text{font-size:10.5px}
+/* V2: progressive disclosure, larger canvas, and explicit graph modes. */
+:root{--bg:#08111e;--surface:#101b2c;--surface2:#16243a;--border:#26374d;--text:#eaf1fa;--muted:#a0b0c5;--accent:#59e2c1;--grid:#23364a;--edge:#8a9eb7;--shadow:#0003}html[data-theme=light]{--bg:#edf2f8;--surface:#fff;--surface2:#f2f6fb;--border:#d9e3ed;--text:#193048;--muted:#536b83;--accent:#087f71;--grid:#dce7ef;--edge:#697f97;--shadow:#20344a0d}
+[hidden]{display:none!important}.top{height:68px;padding-inline:clamp(16px,3vw,48px)}.logo{padding:7px}.brand strong{font-size:22px}main{max-width:1800px;padding:22px clamp(14px,2.4vw,36px)}.intro{padding-bottom:18px;align-items:center}h1{font-size:clamp(24px,2.6vw,35px)}.stats div{min-width:100px;border-radius:12px;padding:12px 16px}.stats strong{font-size:25px}.tabs{gap:12px}.tabs .path-tab{margin-inline-start:auto;border:1px solid var(--border);border-radius:8px;margin-bottom:5px;padding:6px 14px;color:var(--text);background:var(--surface)}.tabs .path-tab.active{border-color:var(--accent);color:var(--accent)}
+.workspace{grid-template-columns:220px minmax(0,1fr);gap:14px;min-height:0;align-items:start}.workspace.with-detail{grid-template-columns:210px minmax(0,1fr) 300px}.panel{border-radius:16px}.filters,.detail{padding:16px;max-height:790px;overflow:auto}.filters .panel-title{font-size:16px}.category{width:100%;border:1px solid transparent;border-radius:8px;background:transparent;text-align:start;padding:9px 7px;gap:8px;font-size:12px;line-height:1.55}.category:hover,.category.active{background:var(--surface2);border-color:var(--border)}.category.active{color:var(--accent);border-color:var(--accent)}.category .total{font-size:11px;font-variant-numeric:tabular-nums}.swatch{width:10px;height:10px}.filter-details{border-top:1px solid var(--border);margin-top:14px;padding-top:12px;color:var(--muted);font-size:12px}.filter-details summary{cursor:pointer}.results{max-height:300px}.center-head{padding:17px 18px;min-height:86px;align-items:center;gap:10px}.center-head .panel-title{font-size:17px}.breadcrumb{font-size:11px;color:var(--accent);margin-bottom:3px}.controls{gap:5px}.controls .btn{padding:7px 9px}.square{min-width:34px;text-align:center;padding:5px 8px}.btn.active{border-color:var(--accent);color:var(--accent)}.graph-view{min-height:0;display:block;position:relative;background-image:radial-gradient(var(--grid) .75px,transparent .75px);background-size:22px 22px;background-color:var(--bg)}#svg{display:block;width:100%;height:auto;min-height:0;aspect-ratio:1000/710;max-height:76vh;overflow:hidden}.graph-footer{position:relative;bottom:auto;padding:10px 15px;flex-wrap:wrap;gap:5px}.graph-note{min-height:30px;text-align:center;color:var(--muted);font-size:12px;padding:0 12px 8px}.ring{stroke:var(--border);stroke-dasharray:3 7;opacity:.8}.node .card{fill:var(--surface);stroke:var(--border);stroke-width:1.2;transition:stroke .12s,fill .12s}.node:hover .card,.node:focus .card,.node.selected .card{stroke:var(--accent);stroke-width:2;fill:var(--surface2)}.node .card-title{font-size:13px;font-weight:700;stroke:none;fill:var(--text)}.node .card-sub{font-size:11px;stroke:none;fill:var(--muted);font-family:inherit}.node .card-equation{font-family:Cambria Math,Georgia,serif;font-size:13px;stroke:none;fill:var(--text);direction:ltr;unicode-bidi:isolate}.node .domain-icon{font-size:20px;stroke:none;font-family:Georgia,serif;direction:ltr}.hub-title{font-size:21px;font-weight:700;fill:var(--text)}.hub-sub{font-size:12px;fill:var(--muted)}.hub-big{font-size:37px;font-weight:700;fill:var(--text)}.hub-mark{fill:var(--accent);font-size:12px;font-weight:700;letter-spacing:1px}.spoke{fill:none;stroke-width:1.5;opacity:.35}.edge{opacity:.55;stroke-width:1.3}.edge.DERIVATION{opacity:.75}.edge.HISTORICAL{opacity:1}.edge.path{opacity:1;stroke-width:2.5}.edge.focus{opacity:.95;stroke-width:2}.edge-label{fill:var(--muted);font-size:10px;paint-order:stroke;stroke:var(--bg);stroke-width:4px}.detail .panel-title{margin:0}.detail .row:first-child{margin-bottom:18px}.detail .formula{font-size:21px}.detail h2{font-size:22px}.detail .neighbor{padding:6px 0;border-bottom:1px solid var(--border);width:100%;line-height:1.5}.detail .neighbor small{display:block}.detail .detail-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.detail .detail-actions .btn{font-size:12px}.scroll-view{max-height:740px}.library-grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.library-card{padding:17px}.timeline-card{position:relative;padding:16px 24px;border-inline-start:3px solid var(--accent)}.center:fullscreen{background:var(--surface);display:flex;justify-content:center;overflow:auto}.center:fullscreen #svg{max-height:calc(100vh - 150px)}.tooltip{z-index:5;max-width:300px}.error-box{padding:20px;color:var(--text);border:1px solid #f87171;border-radius:10px;margin:12px}.loading{fill:var(--muted);font-size:18px}
+@media(max-width:1250px){.workspace.with-detail{grid-template-columns:190px minmax(0,1fr) 265px}.workspace{grid-template-columns:200px minmax(0,1fr)}.center-head{flex-wrap:wrap}.filters,.detail{padding:12px}}
+@media(max-width:1000px){.workspace.with-detail{grid-template-columns:190px minmax(0,1fr)}.workspace.with-detail .detail{grid-column:2;grid-row:2;max-height:none}.center{grid-column:auto;grid-row:auto}.stats div{min-width:75px}.intro{gap:10px}}
+@media(max-width:700px){.workspace,.workspace.with-detail{grid-template-columns:1fr}.center{grid-row:1;grid-column:1}.workspace.with-detail .detail{grid-column:1;grid-row:2}.filters{max-height:none}.intro{align-items:flex-start;flex-direction:column}.stats{width:100%}.stats div{flex:1}.graph-view{min-height:0}#svg{min-height:0;max-height:none}.tabs{gap:0;flex-wrap:wrap}.tabs button{padding:8px 10px;font-size:12px}.tabs .path-tab{margin-inline-start:auto}.center-head{padding:12px}.controls .btn{font-size:11px}.filters #categories{display:grid;grid-template-columns:1fr 1fr}.top-actions{gap:5px}.badge{max-width:130px;overflow:hidden;text-overflow:ellipsis}.graph-note{font-size:11px}}
+@media(max-width:700px){.top{height:auto;min-height:64px;flex-wrap:wrap;gap:8px;padding:10px 12px}.brand{min-width:0}.brand strong{font-size:19px}.brand small{display:none}.top-actions{margin-inline-start:auto;max-width:100%}.top-actions .badge{max-width:108px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top-actions .btn{padding:5px 8px}.stats div{min-width:0;padding:9px 10px}.controls{justify-content:flex-start}.center-head .muted{overflow-wrap:anywhere}}
+
+/* V2.1 – native fullscreen, with a viewport fallback for the graph. */
+.full-control{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1.55;border-color:var(--accent);color:var(--accent)}
+.full-control span[aria-hidden]{font-size:19px;line-height:1;font-family:system-ui,sans-serif}
+.full-status{position:absolute;inset-block-start:8px;inset-inline:12px;z-index:6;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;padding:8px 12px;text-align:center;font-size:12px;pointer-events:none}
+.center:fullscreen,.center.expanded-graph{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;width:100%;height:100%;max-width:none;max-height:none;min-height:0;min-width:0;background:var(--surface);border:0;border-radius:0;overflow:hidden;padding:0;margin:0}
+.center.expanded-graph{position:fixed;inset:0;z-index:10000;width:100vw;height:100dvh}
+html.graph-expanded,html.graph-expanded body{overflow:hidden}
+.center:fullscreen .center-head,.center.expanded-graph .center-head{flex:0 0 auto;min-height:0;padding:12px 20px}
+.center:fullscreen .graph-view,.center.expanded-graph .graph-view{display:flex;flex:1 1 0;flex-direction:column;min-height:0;overflow:hidden}
+.center:fullscreen #svg,.center.expanded-graph #svg{flex:1 1 0;width:100%;height:0;min-height:0;max-height:none;aspect-ratio:auto}
+.center:fullscreen .graph-note,.center.expanded-graph .graph-note,.center:fullscreen .graph-footer,.center.expanded-graph .graph-footer{flex:0 0 auto}
+html.app-fullscreen{background:var(--bg)}
+html.app-fullscreen main{max-width:none;width:100%;padding-top:12px}
+html.app-fullscreen #svg{max-height:none}
+@media(min-width:1001px){html.app-fullscreen body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}html.app-fullscreen .top{flex:0 0 60px}html.app-fullscreen main{display:flex;flex-direction:column;flex:1 1 0;min-height:0;margin:0}html.app-fullscreen .intro,html.app-fullscreen .tabs,html.app-fullscreen footer{flex:0 0 auto}html.app-fullscreen .workspace{flex:1 1 0;min-height:0;align-items:stretch}html.app-fullscreen .workspace .panel{min-height:0;max-height:none}html.app-fullscreen .center .graph-view{display:flex;flex-direction:column;flex:1 1 0;min-height:0}html.app-fullscreen .center #svg{flex:1 1 0;height:0;aspect-ratio:auto;min-height:0}html.app-fullscreen .scroll-view{flex:1 1 0;min-height:0;max-height:none;overflow:auto}}
+@media(max-width:700px){.top-actions{flex-wrap:wrap}.full-control{font-size:11px;gap:4px}.center:fullscreen .center-head,.center.expanded-graph .center-head{padding:9px 12px}.center:fullscreen .graph-footer,.center.expanded-graph .graph-footer{padding:6px 10px}}
+/* V2.2: adaptive animated layout and bibliography */
+#svg{height:clamp(420px,65vh,850px);aspect-ratio:auto;max-height:none;touch-action:none}
+.center:fullscreen #svg,.center.expanded-graph #svg{height:0;max-height:none}
+@media(min-width:1001px){html.app-fullscreen .center #svg{height:0}}
+@media(max-width:700px){#svg{height:clamp(430px,72vh,720px)}}
+.edge,.spoke{transition:opacity .15s;opacity:calc(var(--arrival,1)*.55)}.edge.DERIVATION{opacity:calc(var(--arrival,1)*.75)}.edge.HISTORICAL,.edge.path{opacity:var(--arrival,1)}.edge.focus{opacity:calc(var(--arrival,1)*.95)}.edge.aggregate{stroke:var(--edge);fill:none;stroke-width:1.2;opacity:calc(var(--arrival,1)*.22)}.spoke{opacity:calc(var(--arrival,1)*.35)}.edge.dimmed,.spoke.dimmed{opacity:.08!important}.node.dimmed{filter:grayscale(.7);opacity:.28!important}.node{transition:filter .15s}.auto-layout{border-color:var(--accent);color:var(--accent)}
+.source-notice{border-inline-start:3px solid var(--accent);padding:10px 14px;background:var(--surface2);border-radius:8px}.source-filter{width:100%;border:1px solid var(--border);border-radius:9px;background:var(--bg);color:var(--text);padding:11px;font:inherit}.source-group h3{margin:24px 0 10px;font-size:16px}.source-card{border:1px solid var(--border);border-radius:12px;padding:14px;margin:9px 0;background:var(--surface2)}.source-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}.source-link{display:block;color:var(--accent);font-size:12px;line-height:1.6;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}.source-formulas{margin-top:10px;color:var(--muted);font-size:12px}.source-formulas summary{cursor:pointer}.source-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.source-chips .btn{font-size:11px}.formula-sources{padding:12px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin:16px 0}.formula-sources small{display:block;margin-top:10px}.library-entry{display:flex;flex-direction:column;gap:6px;min-width:0}.library-entry .library-card{width:100%;flex:1}.timeline-entry{margin-bottom:14px}.timeline-entry .timeline-card{width:100%}.timeline-entry>.source-link,.library-entry>.source-link{padding-inline:8px}.source-card .pill{white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.node,.edge,.spoke{transition:none!important}}
+/* V2.3 — one persistent map, all formula nodes, selective relationship emphasis */
+:root{--atlas-up:#75b9ff;--atlas-down:#55edb5;--atlas-both:#c6a5ff;--atlas-history:#e5ad50;--atlas-concept:#a5b1c2;--atlas-route:#ff91bd}
+html[data-theme=light]{--atlas-up:#1767bd;--atlas-down:#057c59;--atlas-both:#7244ad;--atlas-history:#956308;--atlas-concept:#596d83;--atlas-route:#bd2766}
+.atlas-info{display:flex;flex-direction:column;gap:6px;padding:8px 14px;border-bottom:1px solid var(--border);background:var(--surface);font-size:11px;flex-shrink:0}
+#mapSelection{font-size:12px;font-weight:700;overflow-wrap:anywhere;color:var(--text)}.atlas-legend{display:flex;gap:6px 14px;flex-wrap:wrap;color:var(--muted);font-size:10px}.atlas-legend span{display:inline-flex;align-items:center;gap:5px}.atlas-legend span:before{content:'';display:block;width:13px;border-top:2px solid currentColor}.legend-up{color:var(--atlas-up)}.legend-down{color:var(--atlas-down)}.legend-both{color:var(--atlas-both)}.legend-concept{color:var(--atlas-concept)}.legend-history{color:var(--atlas-history)}.atlas-legend .legend-history:before{border-top-style:dashed}.legend-route{color:var(--atlas-route)}
+.scope-select{max-width:100%;font-size:11px}.controls .btn:disabled,.controls select:disabled{opacity:.42;cursor:default}.sector-shape{fill-opacity:.045;stroke-opacity:.20}.sector-shape.sector-dim{fill-opacity:.015;stroke-opacity:.08}.sector-label{font-size:20px;font-weight:700;paint-order:stroke;stroke:var(--bg);stroke-width:3px;stroke-linejoin:round;pointer-events:none}.atlas-node .card{stroke-width:1.2;fill:var(--surface);stroke:var(--border);transition:fill .25s,stroke .25s}.atlas-node .atlas-title{font-size:10.3px;font-weight:700;fill:var(--text);stroke:none}.atlas-node .atlas-equation{font-family:Cambria Math,Georgia,serif;font-size:11px;fill:var(--text);stroke:none;direction:ltr;unicode-bidi:isolate}.atlas-node.faded{opacity:.32}.atlas-node.faded:hover,.atlas-node.faded:focus{opacity:1}.atlas-node.lit .card{stroke:var(--atlas-down);stroke-width:1.8;fill:var(--surface2)}.atlas-node.chosen .card{stroke:var(--accent);stroke-width:3.2;fill:var(--surface2)}.atlas-node.chosen .atlas-title{fill:var(--accent)}.atlas-node:hover .card,.atlas-node:focus .card{stroke:var(--accent);stroke-width:2.6}.atlas-node:focus{outline:none}.atlas-node{transition:opacity .25s}.atlas-edge{fill:none;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:stroke;transition:opacity .2s}.atlas-edge.context{stroke:var(--edge);opacity:.12;stroke-width:.7}.atlas-edge.context.HISTORICAL{stroke:var(--atlas-history);stroke-dasharray:3 4}.atlas-edge.lit{opacity:.94;stroke-width:1.7}.atlas-edge.up{stroke:var(--atlas-up)}.atlas-edge.down{stroke:var(--atlas-down)}.atlas-edge.both{stroke:var(--atlas-both)}.atlas-edge.concept{stroke:var(--atlas-concept);stroke-width:1.25}.atlas-edge.history{stroke:var(--atlas-history);stroke-dasharray:5 3;stroke-width:2}.atlas-edge.route{stroke:var(--atlas-route);stroke-width:2.5}.atlas-hub-count{font-size:24px;font-weight:700;fill:var(--text)}.atlas-hub-caption{font-size:12px;fill:var(--muted)}.trace-detail{border-top:1px solid var(--border);padding-top:10px}.trace-list{margin:8px 0;padding:7px;border:1px solid var(--border);border-radius:8px}.trace-list summary{cursor:pointer;color:var(--accent);font-size:12px}.trace-list .neighbor{font-size:12px}.graph-view #svg{background:radial-gradient(ellipse at center,var(--surface2),var(--bg));height:clamp(470px,70vh,900px)}.center:fullscreen .graph-view #svg,.center.expanded-graph .graph-view #svg{height:0}.center-head .controls{flex-wrap:wrap}.atlas-sectors,.atlas-hub{pointer-events:none}
+@media(min-width:1001px){html.app-fullscreen .center .graph-view #svg{height:0}}
+@media(max-width:700px){.graph-view #svg{height:clamp(430px,72vh,720px)}.atlas-info{padding:7px 10px}.atlas-legend{gap:4px 8px}}
+@media(prefers-reduced-motion:reduce){.atlas-node,.atlas-edge,.atlas-node .card{transition:none!important}}
+html[data-theme=light] .sector-label{fill:color-mix(in srgb,var(--sector-color) 48%,#17283d)}
+@media(min-width:1001px){html:not(.app-fullscreen) .center:not(:fullscreen):not(.expanded-graph) .graph-view #svg{height:clamp(400px,calc(100vh - 420px),850px)}}
+
+/* V2.4: borderless formula typography, full text with an invisible hit target. */
+.atlas-node .atlas-title{font-size:11px;font-weight:700;fill:var(--text);paint-order:stroke;stroke:var(--bg);stroke-width:2.5px;stroke-linejoin:round;pointer-events:none}
+.atlas-node .atlas-equation{font-family:"Cambria Math","DejaVu Sans",Georgia,serif;font-size:13px;font-weight:400;fill:var(--text);stroke:var(--bg);stroke-width:2.7px;stroke-linejoin:round;paint-order:stroke;direction:ltr;unicode-bidi:isolate;pointer-events:none}
+.atlas-node .node-dot{opacity:.9;pointer-events:none;transition:opacity .2s}
+.atlas-node.faded{opacity:.22}.atlas-node.lit .atlas-equation{fill:var(--text)}
+.atlas-node.chosen .atlas-title,.atlas-node.chosen .atlas-equation,.atlas-node:hover .atlas-title,.atlas-node:focus .atlas-title{fill:var(--accent)}
+.atlas-node.chosen .atlas-equation{font-weight:400;text-decoration:underline;text-underline-offset:3px}
+.atlas-node.chosen .node-dot,.atlas-node:focus .node-dot{fill:var(--accent);r:3.5px}
+.atlas-node:focus-visible .atlas-title{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.atlas-node .node-dot{transition:none}}
+</style></head><body>
+<header class="top"><div class="brand"><svg class="logo" viewBox="0 0 42 42" aria-hidden="true"><path d="M9 29 21 9 33 29 21 22Z M9 29H33" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="21" cy="9" r="3"/><circle cx="9" cy="29" r="3"/><circle cx="33" cy="29" r="3"/><circle cx="21" cy="22" r="3"/></g></svg><div><strong>ElectroGraph<span class="dot">.</span></strong><small data-i="tag"></small></div></div><div class="top-actions"><span id="mode" class="badge" role="status">…</span><button id="lang" class="btn">EN</button><button id="appFull" class="btn full-control" type="button" aria-pressed="false"><span aria-hidden="true">⛶</span> <span id="appFullText">تمام‌صفحه</span></button><button id="theme" class="btn" aria-label="Theme">☀</button></div></header>
+<main><section class="intro"><div><div class="eyebrow" data-i="eyebrow"></div><h1 data-i="title"></h1><p data-i="subtitle"></p></div><div class="stats"><div><strong id="countN">—</strong><small data-i="formulas"></small></div><div><strong id="countE">—</strong><small data-i="links"></small></div><div><strong id="countC">—</strong><small data-i="domains"></small></div></div></section>
+<nav class="tabs"><button data-tab="graph" class="active" data-i="graph"></button><button data-tab="timeline" data-i="timeline"></button><button data-tab="library" data-i="library"></button><button data-tab="sources" data-i="sources"></button><button id="openPath" class="path-tab" data-i="pathTitle"></button></nav>
+<div id="workspace" class="workspace"><aside class="panel filters"><div class="panel-title" data-i="explore"></div><div class="search"><span>⌕</span><input id="search" type="search" autocomplete="off"></div><div class="row"><span class="small-title" data-i="categories"></span><button id="resetCat" class="text-btn" data-i="all"></button></div><div id="categories"></div><details class="filter-details"><summary data-i="relationship"></summary><div id="types"></div></details><div id="resultsSection" hidden><div class="separator"></div><div class="small-title" data-i="matches"></div><div id="results" class="results"></div></div></aside>
+<section class="panel center"><div class="center-head"><div><div id="crumb" class="breadcrumb"></div><div class="panel-title" id="viewTitle"></div><div id="viewHint" class="muted"></div></div><div class="controls" id="graphControls"><button id="back" class="btn" data-i="overview"></button><button id="layout" class="btn" data-i="allEdges"></button><button id="autoArrange" class="btn auto-layout" data-i="auto"></button><button id="motion" class="btn" type="button"></button><select id="scope" class="btn scope-select" aria-label="Highlight scope"></select><button id="fitRelated" class="btn" data-i="fitRelated"></button><button id="fitSelected" class="btn" data-i="fitSelected"></button><button id="fit" class="btn" data-i="fit"></button><button id="zoomIn" class="btn square" aria-label="Zoom in">+</button><button id="zoomOut" class="btn square" aria-label="Zoom out">−</button><button id="full" class="btn full-control" type="button" aria-pressed="false"><span id="fullIcon" aria-hidden="true">⛶</span> <span id="fullText">تمام‌صفحه گراف</span></button></div></div><div id="graphView" class="graph-view"><div class="atlas-info"><div id="mapSelection" aria-live="polite"></div><div class="atlas-legend"><span class="legend-up" data-i="legendUp"></span><span class="legend-down" data-i="legendDown"></span><span class="legend-both" data-i="legendBoth"></span><span class="legend-concept" data-i="legendConcept"></span><span class="legend-history" data-i="legendHistory"></span><span class="legend-route" data-i="legendPath"></span></div></div><svg id="svg" viewBox="0 0 1000 710" role="group"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><radialGradient id="halo"><stop offset="0%" stop-color="#37bca9" stop-opacity=".12"/><stop offset="100%" stop-color="#37bca9" stop-opacity="0"/></radialGradient></defs><g id="viewport"></g></svg><div id="tooltip" class="tooltip" hidden></div><div id="fullStatus" class="full-status" role="status" hidden></div><div id="graphNote" class="graph-note" aria-live="polite"></div><div class="graph-footer"><span data-i="gesture"></span><button id="export" class="text-btn" data-i="export"></button></div></div><div id="timelineView" class="scroll-view" hidden></div><div id="libraryView" class="scroll-view" hidden></div><div id="sourcesView" class="scroll-view" hidden><p class="muted source-notice" data-i="sourceNote"></p><input id="sourceFilter" type="search" class="source-filter" autocomplete="off"><div id="sourceList"></div></div></section>
+<aside id="detailPanel" class="panel detail" hidden><div class="row"><div class="panel-title" id="detailTitle" data-i="inspector"></div><button id="closeDetail" class="btn square" aria-label="Close">×</button></div><div id="detail"></div><section id="pathForm" hidden><p class="muted" data-i="pathHint"></p><label data-i="from" for="from"></label><select id="from"></select><label data-i="to" for="to"></label><select id="to"></select><label class="check"><input id="directed" type="checkbox"><span data-i="directed"></span></label><select id="pathKind"></select><div class="row path-actions"><button id="findPath" class="primary" data-i="findPath"></button><button id="clearPath" class="btn" data-i="clear"></button></div><div id="pathResult" aria-live="polite"></div></section></aside></div><footer><span data-i="foot"></span><a id="docs" href="/docs" data-i="api"></a></footer></main><noscript>JavaScript is required / جاوااسکریپت را فعال کنید.</noscript><script>window.ELECTROGRAPH_DATA={
+  "categories": [
+    {
+      "id": "fund",
+      "en": "Circuit fundamentals",
+      "fa": "مبانی مدار",
+      "color": "#38bdf8",
+      "order": 0
+    },
+    {
+      "id": "passive",
+      "en": "Passive components",
+      "fa": "قطعات پسیو",
+      "color": "#2dd4bf",
+      "order": 1
+    },
+    {
+      "id": "ac",
+      "en": "AC & resonance",
+      "fa": "جریان متناوب و تشدید",
+      "color": "#a78bfa",
+      "order": 2
+    },
+    {
+      "id": "analog",
+      "en": "Analog & filters",
+      "fa": "آنالوگ و فیلتر",
+      "color": "#f472b6",
+      "order": 3
+    },
+    {
+      "id": "semi",
+      "en": "Semiconductors",
+      "fa": "نیمه‌رساناها",
+      "color": "#fb923c",
+      "order": 4
+    },
+    {
+      "id": "em",
+      "en": "Electromagnetism",
+      "fa": "الکترومغناطیس",
+      "color": "#facc15",
+      "order": 5
+    },
+    {
+      "id": "power",
+      "en": "Power electronics",
+      "fa": "الکترونیک قدرت",
+      "color": "#34d399",
+      "order": 6
+    },
+    {
+      "id": "digital",
+      "en": "Digital & converters",
+      "fa": "دیجیتال و مبدل‌ها",
+      "color": "#60a5fa",
+      "order": 7
+    },
+    {
+      "id": "signal",
+      "en": "Signals & noise",
+      "fa": "سیگنال و نویز",
+      "color": "#e879f9",
+      "order": 8
+    },
+    {
+      "id": "rf",
+      "en": "RF & transmission",
+      "fa": "فرکانس رادیویی و انتقال",
+      "color": "#f87171",
+      "order": 9
+    },
+    {
+      "id": "control",
+      "en": "Control & stability",
+      "fa": "کنترل و پایداری",
+      "color": "#a3e635",
+      "order": 10
+    },
+    {
+      "id": "measure",
+      "en": "Measurement & sensors",
+      "fa": "اندازه‌گیری و حسگر",
+      "color": "#22d3ee",
+      "order": 11
+    }
+  ],
+  "nodes": [
+    {
+      "id": "charge",
+      "category": "fund",
+      "en": "Electric charge",
+      "fa": "بار الکتریکی",
+      "equation": "Q = Nq",
+      "desc_en": "N carriers of charge q.",
+      "desc_fa": "تعداد N حامل با بار q.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "current",
+      "category": "fund",
+      "en": "Electric current",
+      "fa": "جریان الکتریکی",
+      "equation": "I = dQ/dt",
+      "desc_en": "Rate of charge crossing a surface.",
+      "desc_fa": "نرخ عبور بار از یک سطح.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "voltage",
+      "category": "fund",
+      "en": "Electric potential difference",
+      "fa": "اختلاف پتانسیل",
+      "equation": "V = W/Q",
+      "desc_en": "W is energy transferred per charge.",
+      "desc_fa": "انرژی منتقل‌شده به ازای واحد بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "ohm",
+      "category": "fund",
+      "en": "Ohm’s law",
+      "fa": "قانون اهم",
+      "equation": "V = IR",
+      "desc_en": "Linear ohmic element, fixed temperature.",
+      "desc_fa": "عنصر اهمی خطی در دمای ثابت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1827,
+      "person_en": "Georg Simon Ohm",
+      "person_fa": "گئورگ سیمون اهم",
+      "history_en": "Publication of mathematical theory of the galvanic circuit.",
+      "history_fa": "انتشار نظریه ریاضی مدار گالوانیکی.",
+      "history_source": "https://ethw.org/Archives%3AHistory_of_IEEE_Since_1984_-_TECHNICAL_TOPICS"
+    },
+    {
+      "id": "power",
+      "category": "fund",
+      "en": "Electric power",
+      "fa": "توان الکتریکی",
+      "equation": "p(t) = v(t)i(t)",
+      "desc_en": "Passive sign convention.",
+      "desc_fa": "قرارداد علامت مصرف‌کننده.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "energy",
+      "category": "fund",
+      "en": "Electrical energy",
+      "fa": "انرژی الکتریکی",
+      "equation": "W = ∫ p(t) dt",
+      "desc_en": "Integral over the time interval.",
+      "desc_fa": "انتگرال توان در بازه زمانی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "joule",
+      "category": "fund",
+      "en": "Resistive heating",
+      "fa": "گرمایش ژول",
+      "equation": "P = I²R = V²/R",
+      "desc_en": "DC or RMS values for a linear resistor.",
+      "desc_fa": "مقادیر DC یا مؤثر در مقاومت خطی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "derivation_en": "Substitute V = IR into P = VI.",
+      "derivation_fa": "رابطه V = IR را در P = VI جای‌گذاری کنید."
+    },
+    {
+      "id": "resistivity",
+      "category": "fund",
+      "en": "Resistivity",
+      "fa": "مقاومت ویژه",
+      "equation": "R = ρℓ/A",
+      "desc_en": "Uniform conductor of length ℓ and area A.",
+      "desc_fa": "هادی یکنواخت با طول ℓ و سطح A.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "kcl",
+      "category": "fund",
+      "en": "Kirchhoff current law",
+      "fa": "قانون جریان کیرشهف",
+      "equation": "Σ Iₖ = 0",
+      "desc_en": "Lumped node without unmodelled charge storage.",
+      "desc_fa": "گره متمرکز بدون ذخیره بار مدل‌نشده.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1845,
+      "person_en": "Gustav Kirchhoff",
+      "person_fa": "گوستاو کیرشهف",
+      "history_en": "Publication of circuit laws.",
+      "history_fa": "انتشار قوانین مدار.",
+      "history_source": "https://ieeexplore.ieee.org/document/4066784"
+    },
+    {
+      "id": "kvl",
+      "category": "fund",
+      "en": "Kirchhoff voltage law",
+      "fa": "قانون ولتاژ کیرشهف",
+      "equation": "Σ Vₖ = 0",
+      "desc_en": "Lumped loop; induced emf included as a branch.",
+      "desc_fa": "حلقه متمرکز؛ نیروی محرکه القایی در مدل لحاظ شود.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1845,
+      "person_en": "Gustav Kirchhoff",
+      "person_fa": "گوستاو کیرشهف",
+      "history_en": "Publication of circuit laws.",
+      "history_fa": "انتشار قوانین مدار.",
+      "history_source": "https://ieeexplore.ieee.org/document/4066784"
+    },
+    {
+      "id": "seriesr",
+      "category": "fund",
+      "en": "Series resistors",
+      "fa": "مقاومت‌های سری",
+      "equation": "Rₑq = Σ Rₖ",
+      "desc_en": "Same current in every resistor.",
+      "desc_fa": "جریان مشترک در تمام مقاومت‌ها.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "parallelr",
+      "category": "fund",
+      "en": "Parallel resistors",
+      "fa": "مقاومت‌های موازی",
+      "equation": "1/Rₑq = Σ 1/Rₖ",
+      "desc_en": "Same voltage across every resistor.",
+      "desc_fa": "ولتاژ مشترک دو سر مقاومت‌ها.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "vdiv",
+      "category": "fund",
+      "en": "Voltage divider",
+      "fa": "تقسیم ولتاژ",
+      "equation": "Vₒ = VᵢR₂/(R₁+R₂)",
+      "desc_en": "Unloaded two-resistor divider.",
+      "desc_fa": "تقسیم‌کننده دو مقاومتی بدون بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "derivation_en": "KVL gives I = Vᵢ/(R₁+R₂); Ohm gives Vₒ = IR₂.",
+      "derivation_fa": "از KVL جریان I = Vᵢ/(R₁+R₂) و سپس Vₒ = IR₂ به دست می‌آید."
+    },
+    {
+      "id": "idiv",
+      "category": "fund",
+      "en": "Current divider",
+      "fa": "تقسیم جریان",
+      "equation": "I₁ = IₜR₂/(R₁+R₂)",
+      "desc_en": "Two parallel resistors.",
+      "desc_fa": "دو مقاومت موازی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "thevenin",
+      "category": "fund",
+      "en": "Thévenin equivalent",
+      "fa": "معادل تونن",
+      "equation": "V = Vₜₕ − IRₜₕ",
+      "desc_en": "Linear one-port; I delivered to load.",
+      "desc_fa": "تک‌درگاه خطی؛ I جریان تحویلی به بار.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1883,
+      "person_en": "Léon Charles Thévenin",
+      "person_fa": "لئون شارل تونن",
+      "history_en": "Thévenin published the voltage-source equivalent; Helmholtz had proposed it in 1853.",
+      "history_fa": "تونن معادل منبع ولتاژ را منتشر کرد؛ هلمهولتز در ۱۸۵۳ پیش‌تر آن را مطرح کرده بود.",
+      "history_source": "https://ieeexplore.ieee.org/document/48845"
+    },
+    {
+      "id": "norton",
+      "category": "fund",
+      "en": "Norton equivalent",
+      "fa": "معادل نورتن",
+      "equation": "Iₙ = Vₜₕ/Rₜₕ",
+      "desc_en": "Linear one-port with finite nonzero resistance.",
+      "desc_fa": "تک‌درگاه خطی با مقاومت محدود و غیرصفر.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "year": 1926,
+      "person_en": "Edward Lawry Norton",
+      "person_fa": "ادوارد لوری نورتن",
+      "history_en": "Independent current-source equivalent formulation.",
+      "history_fa": "صورت‌بندی مستقل معادل منبع جریان.",
+      "history_source": "https://technav.ieee.org/topic/equivalent-circuits/"
+    },
+    {
+      "id": "maxpower",
+      "category": "fund",
+      "en": "Maximum power transfer",
+      "fa": "انتقال بیشینه توان",
+      "equation": "Rᴸ = Rₜₕ; Pₘₐₓ = Vₜₕ²/(4Rₜₕ)",
+      "desc_en": "DC positive source resistance.",
+      "desc_fa": "منبع DC با مقاومت داخلی مثبت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "cap",
+      "category": "passive",
+      "en": "Capacitance",
+      "fa": "ظرفیت خازنی",
+      "equation": "Q = CV",
+      "desc_en": "Linear capacitor, constant C.",
+      "desc_fa": "خازن خطی با ظرفیت ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capcurrent",
+      "category": "passive",
+      "en": "Capacitor current",
+      "fa": "جریان خازن",
+      "equation": "i = C dv/dt",
+      "desc_en": "Constant C.",
+      "desc_fa": "ظرفیت ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capenergy",
+      "category": "passive",
+      "en": "Capacitor energy",
+      "fa": "انرژی خازن",
+      "equation": "W = ½CV²",
+      "desc_en": "Ideal linear capacitor.",
+      "desc_fa": "خازن خطی ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capseries",
+      "category": "passive",
+      "en": "Series capacitors",
+      "fa": "خازن‌های سری",
+      "equation": "1/Cₑq = Σ 1/Cₖ",
+      "desc_en": "Isolated intermediate nodes; incremental relation.",
+      "desc_fa": "گره‌های میانی ایزوله؛ رابطه افزایشی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "capparallel",
+      "category": "passive",
+      "en": "Parallel capacitors",
+      "fa": "خازن‌های موازی",
+      "equation": "Cₑq = Σ Cₖ",
+      "desc_en": "Same terminal voltage.",
+      "desc_fa": "ولتاژ مشترک پایانه‌ها.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "ind",
+      "category": "passive",
+      "en": "Inductor voltage",
+      "fa": "ولتاژ سلف",
+      "equation": "v = L di/dt",
+      "desc_en": "Constant L, passive convention.",
+      "desc_fa": "اندوکتانس ثابت و قرارداد مصرف‌کننده.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indenergy",
+      "category": "passive",
+      "en": "Inductor energy",
+      "fa": "انرژی سلف",
+      "equation": "W = ½LI²",
+      "desc_en": "Ideal linear inductor.",
+      "desc_fa": "سلف خطی ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indseries",
+      "category": "passive",
+      "en": "Series inductors",
+      "fa": "سلف‌های سری",
+      "equation": "Lₑq = Σ Lₖ",
+      "desc_en": "No mutual coupling.",
+      "desc_fa": "بدون کوپل متقابل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "indparallel",
+      "category": "passive",
+      "en": "Parallel inductors",
+      "fa": "سلف‌های موازی",
+      "equation": "1/Lₑq = Σ 1/Lₖ",
+      "desc_en": "No mutual coupling.",
+      "desc_fa": "بدون کوپل متقابل.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rc",
+      "category": "passive",
+      "en": "RC time constant",
+      "fa": "ثابت زمانی RC",
+      "equation": "τ = RC",
+      "desc_en": "First-order RC circuit, R seen by C.",
+      "desc_fa": "مدار مرتبه اول؛ مقاومت دیده‌شده از خازن.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "KVL: Vᵢ = Ri + v; substitute i = C dv/dt. The coefficient of dv/dt is RC.",
+      "derivation_fa": "در KVL رابطه Vᵢ = Ri + v و سپس i = C dv/dt را جای‌گذاری کنید؛ ضریب مشتق RC است."
+    },
+    {
+      "id": "rcstep",
+      "category": "passive",
+      "en": "RC step response",
+      "fa": "پاسخ پله RC",
+      "equation": "v(t) = V𝒻 + (V₀−V𝒻)e^(−t/RC)",
+      "desc_en": "Constant final value and initial V₀.",
+      "desc_fa": "مقدار نهایی ثابت و ولتاژ اولیه V₀.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rl",
+      "category": "passive",
+      "en": "RL time constant",
+      "fa": "ثابت زمانی RL",
+      "equation": "τ = L/R",
+      "desc_en": "First-order RL circuit.",
+      "desc_fa": "مدار RL مرتبه اول.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rlstep",
+      "category": "passive",
+      "en": "RL step response",
+      "fa": "پاسخ پله RL",
+      "equation": "i(t) = I𝒻 + (I₀−I𝒻)e^(−tR/L)",
+      "desc_en": "Constant final current.",
+      "desc_fa": "جریان نهایی ثابت.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "omega",
+      "category": "ac",
+      "en": "Angular frequency",
+      "fa": "فرکانس زاویه‌ای",
+      "equation": "ω = 2πf",
+      "desc_en": "Sinusoidal frequency f in Hz.",
+      "desc_fa": "فرکانس سینوسی f بر حسب هرتز.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "rms",
+      "category": "ac",
+      "en": "RMS value",
+      "fa": "مقدار مؤثر",
+      "equation": "Xᵣₘₛ = √[(1/T)∫₀ᵀ x²(t)dt]",
+      "desc_en": "Periodic waveform.",
+      "desc_fa": "شکل موج تناوبی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "sinrms",
+      "category": "ac",
+      "en": "Sine RMS",
+      "fa": "مقدار مؤثر سینوسی",
+      "equation": "Vᵣₘₛ = Vₚ/√2",
+      "desc_en": "Zero-offset sine.",
+      "desc_fa": "سینوس بدون مؤلفه DC.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "zc",
+      "category": "ac",
+      "en": "Capacitor impedance",
+      "fa": "امپدانس خازن",
+      "equation": "Z꜀ = 1/(jωC)",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "zl",
+      "category": "ac",
+      "en": "Inductor impedance",
+      "fa": "امپدانس سلف",
+      "equation": "Zᴸ = jωL",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "impedance",
+      "category": "ac",
+      "en": "Complex Ohm law",
+      "fa": "قانون اهم مختلط",
+      "equation": "Ṽ = ZĨ",
+      "desc_en": "Phasors at one frequency.",
+      "desc_fa": "فازورهای یک فرکانس.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "rlcz",
+      "category": "ac",
+      "en": "Series RLC impedance",
+      "fa": "امپدانس RLC سری",
+      "equation": "Z = R + j(ωL − 1/ωC)",
+      "desc_en": "Ideal series RLC.",
+      "desc_fa": "مدار RLC سری ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "resonance",
+      "category": "ac",
+      "en": "LC resonance",
+      "fa": "تشدید LC",
+      "equation": "f₀ = 1/(2π√LC)",
+      "desc_en": "Ideal LC or series RLC reactance cancellation.",
+      "desc_fa": "خنثی شدن راکتانس در LC یا RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/",
+      "derivation_en": "Set the imaginary part of series RLC impedance to zero: ωL = 1/(ωC). Solve for f.",
+      "derivation_fa": "قسمت موهومی امپدانس RLC سری را صفر کنید: ωL = 1/(ωC). سپس f را به دست آورید."
+    },
+    {
+      "id": "qseries",
+      "category": "ac",
+      "en": "Series RLC quality",
+      "fa": "ضریب کیفیت RLC سری",
+      "equation": "Q = ω₀L/R",
+      "desc_en": "Series RLC with total series resistance R.",
+      "desc_fa": "مدار سری با مقاومت کل R.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "bandwidth",
+      "category": "ac",
+      "en": "Resonant bandwidth",
+      "fa": "پهنای باند تشدید",
+      "equation": "Δf = f₀/Q",
+      "desc_en": "Series RLC half-power bandwidth.",
+      "desc_fa": "پهنای باند نیم‌توان RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "acpower",
+      "category": "ac",
+      "en": "Active AC power",
+      "fa": "توان اکتیو AC",
+      "equation": "P = VᵣₘₛIᵣₘₛ cos φ",
+      "desc_en": "Sinusoidal voltage and current.",
+      "desc_fa": "ولتاژ و جریان سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "reactive",
+      "category": "ac",
+      "en": "Reactive power",
+      "fa": "توان راکتیو",
+      "equation": "Q = VᵣₘₛIᵣₘₛ sin φ",
+      "desc_en": "Sinusoidal steady state.",
+      "desc_fa": "حالت ماندگار سینوسی.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "apparent",
+      "category": "ac",
+      "en": "Apparent power",
+      "fa": "توان ظاهری",
+      "equation": "S = VᵣₘₛIᵣₘₛ",
+      "desc_en": "Single-phase apparent power.",
+      "desc_fa": "توان ظاهری تک‌فاز.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "pf",
+      "category": "ac",
+      "en": "Power factor",
+      "fa": "ضریب توان",
+      "equation": "PF = P/S",
+      "desc_en": "S nonzero; includes distortion in general.",
+      "desc_fa": "توان ظاهری غیرصفر؛ در حالت کلی شامل اعوجاج.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "transfer",
+      "category": "analog",
+      "en": "Transfer function",
+      "fa": "تابع انتقال",
+      "equation": "H(s) = Y(s)/X(s)",
+      "desc_en": "LTI system with zero initial conditions.",
+      "desc_fa": "سیستم خطی تغییرناپذیر با شرایط اولیه صفر.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "lowpass",
+      "category": "analog",
+      "en": "RC low-pass",
+      "fa": "فیلتر پایین‌گذر RC",
+      "equation": "H(s) = 1/(1+sRC)",
+      "desc_en": "Output across capacitor, unloaded.",
+      "desc_fa": "خروجی روی خازن بدون بار.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "highpass",
+      "category": "analog",
+      "en": "RC high-pass",
+      "fa": "فیلتر بالاگذر RC",
+      "equation": "H(s) = sRC/(1+sRC)",
+      "desc_en": "Output across resistor, unloaded.",
+      "desc_fa": "خروجی روی مقاومت بدون بار.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "cutoff",
+      "category": "analog",
+      "en": "RC cutoff",
+      "fa": "فرکانس قطع RC",
+      "equation": "f꜀ = 1/(2πRC)",
+      "desc_en": "First-order −3 dB point.",
+      "desc_fa": "نقطه منفی ۳ دسی‌بل مرتبه اول.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "For low-pass, magnitude squared is 1/[1+(ωRC)²]. Set it to 1/2.",
+      "derivation_fa": "مربع قدرمطلق پایین‌گذر برابر 1/[1+(ωRC)²] است؛ آن را برابر ۱/۲ قرار دهید."
+    },
+    {
+      "id": "db",
+      "category": "analog",
+      "en": "Voltage gain in dB",
+      "fa": "بهره ولتاژ دسی‌بل",
+      "equation": "Aᵥ,dB = 20 log₁₀(∣Vₒ/Vᵢ∣)",
+      "desc_en": "Magnitude ratio uses 20 log₁₀(∣Vₒ/Vᵢ∣).",
+      "desc_fa": "نسبت قدرمطلق ولتاژ در ۲۰ لگاریتم مبنای ده.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opinv",
+      "category": "analog",
+      "en": "Inverting op-amp",
+      "fa": "آپ‌امپ معکوس‌کننده",
+      "equation": "Aᵥ = −R𝒻/Rᵢ",
+      "desc_en": "Ideal op-amp, negative feedback, linear operation.",
+      "desc_fa": "آپ‌امپ ایده‌آل با فیدبک منفی و عملکرد خطی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "Virtual ground gives Iᵢ = Vᵢ/Rᵢ; KCL forces that current through R𝒻, so Vₒ = −IᵢR𝒻.",
+      "derivation_fa": "زمین مجازی جریان Iᵢ = Vᵢ/Rᵢ را تعیین می‌کند؛ KCL همان جریان را از R𝒻 عبور می‌دهد، پس Vₒ = −IᵢR𝒻."
+    },
+    {
+      "id": "opnon",
+      "category": "analog",
+      "en": "Non-inverting op-amp",
+      "fa": "آپ‌امپ غیرمعکوس‌کننده",
+      "equation": "Aᵥ = 1+R𝒻/Rg",
+      "desc_en": "Ideal op-amp in linear negative feedback.",
+      "desc_fa": "آپ‌امپ ایده‌آل در فیدبک منفی خطی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opsum",
+      "category": "analog",
+      "en": "Summing amplifier",
+      "fa": "تقویت‌کننده جمع‌کننده",
+      "equation": "Vₒ = −R𝒻 Σ(Vₖ/Rₖ)",
+      "desc_en": "Ideal inverting summing amplifier.",
+      "desc_fa": "جمع‌کننده معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opint",
+      "category": "analog",
+      "en": "Op-amp integrator",
+      "fa": "انتگرال‌گیر آپ‌امپی",
+      "equation": "H(s) = −1/(sRC)",
+      "desc_en": "Ideal inverting integrator.",
+      "desc_fa": "انتگرال‌گیر معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "opdiff",
+      "category": "analog",
+      "en": "Op-amp differentiator",
+      "fa": "مشتق‌گیر آپ‌امپی",
+      "equation": "H(s) = −sRC",
+      "desc_en": "Ideal inverting differentiator.",
+      "desc_fa": "مشتق‌گیر معکوس ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "feedback",
+      "category": "analog",
+      "en": "Negative feedback gain",
+      "fa": "بهره فیدبک منفی",
+      "equation": "A꜀ₗ = A/(1+Aβ)",
+      "desc_en": "Linear loop with negative summing sign.",
+      "desc_fa": "حلقه خطی با علامت جمع منفی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "gbw",
+      "category": "analog",
+      "en": "Gain bandwidth product",
+      "fa": "حاصل‌ضرب بهره پهنای باند",
+      "equation": "GBW ≈ A꜀ₗ fBW",
+      "desc_en": "Dominant-pole amplifier; use noise gain.",
+      "desc_fa": "تقویت‌کننده تک‌قطب غالب؛ بهره نویز.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "slew",
+      "category": "analog",
+      "en": "Slew-rate requirement",
+      "fa": "نرخ تغییر لازم",
+      "equation": "SR ≥ 2πfVₚ",
+      "desc_en": "For a sinusoidal output without slew limiting.",
+      "desc_fa": "خروجی سینوسی بدون محدودیت نرخ تغییر.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bark",
+      "category": "analog",
+      "en": "Oscillator loop condition",
+      "fa": "شرط حلقه نوسان‌ساز",
+      "equation": "∣Aβ∣ = 1; ∠Aβ = 2πm",
+      "desc_en": "At steady sinusoidal oscillation: magnitude of positive loop gain = 1, phase = 2πm; not sufficient for startup.",
+      "desc_fa": "در نوسان سینوسی ماندگار اندازه بهره حلقه مثبت یک و فاز ۲πm است؛ برای راه‌اندازی کافی نیست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "thermalv",
+      "category": "semi",
+      "en": "Thermal voltage",
+      "fa": "ولتاژ حرارتی",
+      "equation": "Vₜ = kT/q",
+      "desc_en": "Absolute temperature T.",
+      "desc_fa": "دمای مطلق T.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "diode",
+      "category": "semi",
+      "en": "Shockley diode equation",
+      "fa": "معادله دیود شاکلی",
+      "equation": "I = Iₛ(e^(V/nVₜ) − 1)",
+      "desc_en": "Ideal diode model, no series resistance or breakdown.",
+      "desc_fa": "مدل دیود بدون مقاومت سری یا شکست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "diodesmall",
+      "category": "semi",
+      "en": "Diode dynamic resistance",
+      "fa": "مقاومت دینامیکی دیود",
+      "equation": "r_d ≈ nVₜ/I_D",
+      "desc_en": "Forward current much larger than saturation current.",
+      "desc_fa": "جریان مستقیم بسیار بزرگ‌تر از جریان اشباع.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjt",
+      "category": "semi",
+      "en": "BJT current gain",
+      "fa": "بهره جریان BJT",
+      "equation": "I꜀ = βIᵦ",
+      "desc_en": "Forward active region; β not constant in practice.",
+      "desc_fa": "ناحیه فعال مستقیم؛ بتا در عمل ثابت نیست.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjtgm",
+      "category": "semi",
+      "en": "BJT transconductance",
+      "fa": "ترارسانایی BJT",
+      "equation": "gₘ = I꜀/Vₜ",
+      "desc_en": "Small signal, forward active.",
+      "desc_fa": "سیگنال کوچک در ناحیه فعال مستقیم.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bjtrpi",
+      "category": "semi",
+      "en": "BJT input resistance",
+      "fa": "مقاومت ورودی BJT",
+      "equation": "rπ = β/gₘ",
+      "desc_en": "Hybrid-pi small-signal model.",
+      "desc_fa": "مدل سیگنال کوچک هایبرید پی.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "moslin",
+      "category": "semi",
+      "en": "MOSFET triode current",
+      "fa": "جریان ماسفت در ناحیه خطی",
+      "equation": "I_D = k[(V_GS−V_TH)V_DS−V_DS²/2]",
+      "desc_en": "Long-channel NMOS, k=μCox W/L, 0≤VDS<VOV.",
+      "desc_fa": "ماسفت NMOS کانال بلند در ناحیه خطی؛ k=μCox W/L.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mossat",
+      "category": "semi",
+      "en": "MOSFET saturation",
+      "fa": "اشباع ماسفت",
+      "equation": "I_D = ½k(V_GS−V_TH)²",
+      "desc_en": "Long channel, VDS≥VOV>0, ignore channel-length modulation.",
+      "desc_fa": "کانال بلند، ولتاژ درین کافی و صرف‌نظر از مدولاسیون طول کانال.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mosgm",
+      "category": "semi",
+      "en": "MOSFET transconductance",
+      "fa": "ترارسانایی ماسفت",
+      "equation": "gₘ = 2I_D/(V_GS−V_TH)",
+      "desc_en": "Long-channel saturation small signal.",
+      "desc_fa": "سیگنال کوچک در اشباع کانال بلند.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "derivation_en": "Differentiate saturation current with respect to VGS at fixed VDS.",
+      "derivation_fa": "از جریان اشباع نسبت به VGS در VDS ثابت مشتق بگیرید."
+    },
+    {
+      "id": "common",
+      "category": "semi",
+      "en": "Common-source gain",
+      "fa": "بهره سورس مشترک",
+      "equation": "Aᵥ ≈ −gₘ(R_D ∥ rₒ ∥ R_L)",
+      "desc_en": "Source AC-grounded; small signal.",
+      "desc_fa": "سورس زمین AC؛ سیگنال کوچک.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "thermal",
+      "category": "semi",
+      "en": "Junction temperature",
+      "fa": "دمای پیوند",
+      "equation": "Tⱼ ≈ Tₐ + P_D θⱼₐ",
+      "desc_en": "Steady state with specified thermal environment.",
+      "desc_fa": "حالت ماندگار با شرایط حرارتی مشخص.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "faraday",
+      "category": "em",
+      "en": "Faraday induction",
+      "fa": "قانون القای فارادی",
+      "equation": "ℰ = −N dΦ/dt",
+      "desc_en": "N turns linking identical magnetic flux.",
+      "desc_fa": "N دور با شار مغناطیسی مشترک.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1831,
+      "person_en": "Michael Faraday",
+      "person_fa": "مایکل فارادی",
+      "history_en": "Discovery of electromagnetic induction; displayed equation uses modern notation.",
+      "history_fa": "کشف القای الکترومغناطیسی؛ معادله با نمادگذاری امروزی.",
+      "history_source": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "id": "flux",
+      "category": "em",
+      "en": "Magnetic flux",
+      "fa": "شار مغناطیسی",
+      "equation": "Φ = ∫ B·dA",
+      "desc_en": "Surface integral of magnetic flux density.",
+      "desc_fa": "انتگرال سطحی چگالی شار مغناطیسی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "coulomb",
+      "category": "em",
+      "en": "Coulomb law",
+      "fa": "قانون کولن",
+      "equation": "F = q₁q₂/(4πεr²)",
+      "desc_en": "Signed radial force between point charges in uniform medium.",
+      "desc_fa": "نیروی شعاعی علامت‌دار بین بارهای نقطه‌ای در محیط یکنواخت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1785,
+      "person_en": "Charles-Augustin de Coulomb",
+      "person_fa": "شارل آگوستن کولن",
+      "history_en": "Inverse-square electrostatic force experiments.",
+      "history_fa": "آزمایش‌های نیروی الکترواستاتیکی با قانون عکس مربع.",
+      "history_source": "https://www.nationalacademies.org/read/10736/chapter/3"
+    },
+    {
+      "id": "gauss",
+      "category": "em",
+      "en": "Gauss electric law",
+      "fa": "قانون گوس الکتریکی",
+      "equation": "∮ E·dA = Qₑₙ꜀/ε₀",
+      "desc_en": "Vacuum electric field and enclosed total charge.",
+      "desc_fa": "میدان الکتریکی خلأ و بار کل محصور.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "gaussb",
+      "category": "em",
+      "en": "Gauss magnetic law",
+      "fa": "قانون گوس مغناطیسی",
+      "equation": "∮ B·dA = 0",
+      "desc_en": "Closed surface.",
+      "desc_fa": "سطح بسته.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "ampere",
+      "category": "em",
+      "en": "Ampère–Maxwell law",
+      "fa": "قانون آمپر-ماکسول",
+      "equation": "∮ B·dl = μ₀I + μ₀ε₀ dΦ_E/dt",
+      "desc_en": "Vacuum, stationary integration contour.",
+      "desc_fa": "خلأ و مسیر انتگرال ثابت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1865,
+      "person_en": "James Clerk Maxwell",
+      "person_fa": "جیمز کلرک ماکسول",
+      "history_en": "Publication of unified field theory, including displacement current.",
+      "history_fa": "انتشار نظریه یکپارچه میدان شامل جریان جابه‌جایی.",
+      "history_source": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "id": "maxwell",
+      "category": "em",
+      "en": "EM wave speed",
+      "fa": "سرعت موج الکترومغناطیسی",
+      "equation": "c = 1/√(μ₀ε₀)",
+      "desc_en": "Source-free vacuum Maxwell equations.",
+      "desc_fa": "معادلات ماکسول در خلأ بدون منبع.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+      "year": 1865,
+      "person_en": "James Clerk Maxwell",
+      "person_fa": "جیمز کلرک ماکسول",
+      "history_en": "Electromagnetic wave prediction from unified field theory.",
+      "history_fa": "پیش‌بینی موج الکترومغناطیسی از نظریه یکپارچه میدان.",
+      "history_source": "https://ethw.org/Archives%3AHistory_of_IEEE_Since_1984_-_TECHNICAL_TOPICS"
+    },
+    {
+      "id": "transformer",
+      "category": "em",
+      "en": "Ideal transformer",
+      "fa": "ترانسفورماتور ایده‌آل",
+      "equation": "V₂/V₁ = N₂/N₁",
+      "desc_en": "Ideal coupling, same polarity reference.",
+      "desc_fa": "کوپل ایده‌آل و مرجع قطبیت یکسان.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "mutual",
+      "category": "em",
+      "en": "Mutual inductance",
+      "fa": "اندوکتانس متقابل",
+      "equation": "M = k√(L₁L₂)",
+      "desc_en": "k is coupling magnitude between 0 and 1.",
+      "desc_fa": "ضریب کوپل بین صفر و یک.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "parallelplate",
+      "category": "em",
+      "en": "Parallel plate capacitance",
+      "fa": "ظرفیت صفحات موازی",
+      "equation": "C ≈ εA/d",
+      "desc_en": "Neglect fringing; uniform dielectric.",
+      "desc_fa": "صرف‌نظر از اثر لبه؛ دی‌الکتریک یکنواخت.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "solenoid",
+      "category": "em",
+      "en": "Solenoid inductance",
+      "fa": "اندوکتانس سیم‌پیچ",
+      "equation": "L ≈ μN²A/ℓ",
+      "desc_en": "Long solenoid, linear core.",
+      "desc_fa": "سیم‌پیچ بلند با هسته خطی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "duty",
+      "category": "power",
+      "en": "Duty cycle",
+      "fa": "چرخه کاری",
+      "equation": "D = t_on/T",
+      "desc_en": "Periodic switching.",
+      "desc_fa": "کلیدزنی تناوبی.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "eff",
+      "category": "power",
+      "en": "Conversion efficiency",
+      "fa": "بازده تبدیل",
+      "equation": "η = Pₒ/Pᵢ",
+      "desc_en": "Average real powers, input positive.",
+      "desc_fa": "توان‌های حقیقی متوسط؛ ورودی مثبت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buck",
+      "category": "power",
+      "en": "Buck conversion ratio",
+      "fa": "نسبت تبدیل باک",
+      "equation": "Vₒ = DVᵢ",
+      "desc_en": "Ideal steady-state continuous conduction (CCM).",
+      "desc_fa": "حالت ماندگار ایده‌آل با هدایت پیوسته.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/",
+      "derivation_en": "Inductor volt-second balance: D(Vᵢ−Vₒ)+(1−D)(−Vₒ)=0.",
+      "derivation_fa": "تعادل ولت‌ثانیه سلف: D(Vᵢ−Vₒ)+(1−D)(−Vₒ)=0."
+    },
+    {
+      "id": "buckripple",
+      "category": "power",
+      "en": "Buck inductor ripple",
+      "fa": "ریپل جریان سلف باک",
+      "equation": "ΔIᴸ = (Vᵢ−Vₒ)D/(Lfₛ)",
+      "desc_en": "Ideal CCM peak-to-peak ripple.",
+      "desc_fa": "ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buckcap",
+      "category": "power",
+      "en": "Buck capacitor ripple",
+      "fa": "ریپل خازن باک",
+      "equation": "ΔVₒ ≈ ΔIᴸ/(8Cfₛ)",
+      "desc_en": "Triangular current, ignore ESR.",
+      "desc_fa": "جریان مثلثی، صرف‌نظر از ESR.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boost",
+      "category": "power",
+      "en": "Boost conversion ratio",
+      "fa": "نسبت تبدیل بوست",
+      "equation": "Vₒ = Vᵢ/(1−D)",
+      "desc_en": "Ideal CCM, 0≤D<1.",
+      "desc_fa": "هدایت پیوسته ایده‌آل و D کمتر از یک.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/",
+      "derivation_en": "Volt-second balance: DVᵢ+(1−D)(Vᵢ−Vₒ)=0.",
+      "derivation_fa": "تعادل ولت‌ثانیه: DVᵢ+(1−D)(Vᵢ−Vₒ)=0."
+    },
+    {
+      "id": "boostripple",
+      "category": "power",
+      "en": "Boost inductor ripple",
+      "fa": "ریپل جریان سلف بوست",
+      "equation": "ΔIᴸ = VᵢD/(Lfₛ)",
+      "desc_en": "Ideal CCM peak-to-peak ripple.",
+      "desc_fa": "ریپل پیک‌تاپیک در هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "buckboost",
+      "category": "power",
+      "en": "Inverting buck-boost",
+      "fa": "باک‌بوست معکوس",
+      "equation": "Vₒ = −VᵢD/(1−D)",
+      "desc_en": "Ideal CCM inverting topology.",
+      "desc_fa": "توپولوژی معکوس با هدایت پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "flyback",
+      "category": "power",
+      "en": "Flyback conversion ratio",
+      "fa": "نسبت تبدیل فلای‌بک",
+      "equation": "Vₒ = (Nₛ/Nₚ)VᵢD/(1−D)",
+      "desc_en": "Ideal CCM, magnitude with rectifying polarity.",
+      "desc_fa": "هدایت پیوسته ایده‌آل؛ قدرمطلق با قطبیت یکسوساز.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "conduction",
+      "category": "power",
+      "en": "MOSFET conduction loss",
+      "fa": "تلفات هدایت ماسفت",
+      "equation": "Pcond = Iᵣₘₛ² R_DS(on)",
+      "desc_en": "RMS over full cycle; resistance approximately constant.",
+      "desc_fa": "جریان مؤثر در کل دوره؛ مقاومت تقریباً ثابت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "switchloss",
+      "category": "power",
+      "en": "Switching overlap loss",
+      "fa": "تلفات هم‌پوشانی کلیدزنی",
+      "equation": "Psw ≈ ½VI(tᵣ+t𝒻)fₛ",
+      "desc_en": "Linear hard-switching overlap approximation.",
+      "desc_fa": "تقریب هم‌پوشانی خطی در کلیدزنی سخت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "gateloss",
+      "category": "power",
+      "en": "Gate drive power",
+      "fa": "توان درایو گیت",
+      "equation": "Pgate ≈ Qg Vg fₛ",
+      "desc_en": "Conventional non-energy-recovering gate drive.",
+      "desc_fa": "درایو گیت معمولی بدون بازیابی انرژی.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "rectifier",
+      "category": "power",
+      "en": "Rectifier reservoir ripple",
+      "fa": "ریپل خازن یکسوساز",
+      "equation": "ΔV ≈ Iload/(Cfᵣ)",
+      "desc_en": "Small ripple, approximately constant load current; fᵣ ripple frequency.",
+      "desc_fa": "ریپل کوچک، جریان بار تقریباً ثابت؛ fᵣ فرکانس ریپل.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "linearreg",
+      "category": "power",
+      "en": "Linear regulator loss",
+      "fa": "تلفات رگولاتور خطی",
+      "equation": "P_D ≈ (Vᵢ−Vₒ)Iₒ",
+      "desc_en": "Neglect quiescent current.",
+      "desc_fa": "صرف‌نظر از جریان سکون.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boolean",
+      "category": "digital",
+      "en": "De Morgan law",
+      "fa": "قانون دمورگان",
+      "equation": "¬(A·B) = ¬A + ¬B",
+      "desc_en": "Boolean algebra, + means OR.",
+      "desc_fa": "جبر بول؛ جمع به معنی OR.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "halfadder",
+      "category": "digital",
+      "en": "Half adder",
+      "fa": "نیم‌جمع‌کننده",
+      "equation": "S = A ⊕ B; C = A·B",
+      "desc_en": "Two single-bit inputs.",
+      "desc_fa": "دو ورودی تک‌بیتی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "fulladder",
+      "category": "digital",
+      "en": "Full adder",
+      "fa": "جمع‌کننده کامل",
+      "equation": "S = A⊕B⊕Cᵢ; Cₒ = AB+Cᵢ(A⊕B)",
+      "desc_en": "Single-bit addition with carry.",
+      "desc_fa": "جمع تک‌بیتی همراه نقلی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "digpower",
+      "category": "digital",
+      "en": "CMOS dynamic power",
+      "fa": "توان دینامیکی CMOS",
+      "equation": "P ≈ α Cᴸ V_DD² f",
+      "desc_en": "α rising transitions per clock cycle; ignore leakage and short-circuit.",
+      "desc_fa": "α تعداد گذار صعودی در هر سیکل؛ بدون نشتی و اتصال کوتاه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "timing",
+      "category": "digital",
+      "en": "Synchronous timing",
+      "fa": "زمان‌بندی سنکرون",
+      "equation": "Tclk ≥ tCQ,max+tPD,max+tsetup",
+      "desc_en": "Zero skew/jitter; one register-to-register path.",
+      "desc_fa": "بدون اسکوی کلاک و جیتر؛ یک مسیر رجیستر به رجیستر.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "clockmax",
+      "category": "digital",
+      "en": "Maximum clock rate",
+      "fa": "حداکثر فرکانس کلاک",
+      "equation": "fₘₐₓ ≤ 1/(tCQ+tPD+tsetup)",
+      "desc_en": "Same zero-skew assumptions; maximum delays.",
+      "desc_fa": "فرض بدون اسکوی کلاک؛ تأخیرهای بیشینه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "hold",
+      "category": "digital",
+      "en": "Hold-time constraint",
+      "fa": "قید زمان نگهداری",
+      "equation": "tCQ,min+tCD,min ≥ thold",
+      "desc_en": "Zero clock skew; minimum delays.",
+      "desc_fa": "اسکوی صفر و تأخیرهای کمینه.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "adc",
+      "category": "digital",
+      "en": "Ideal ADC step",
+      "fa": "گام ADC ایده‌آل",
+      "equation": "Δ = FSR/2ᴺ",
+      "desc_en": "N-bit uniform quantizer, full-scale range FSR.",
+      "desc_fa": "کوانتیزر یکنواخت N بیتی با گستره کامل FSR.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "quant",
+      "category": "digital",
+      "en": "Quantization noise",
+      "fa": "نویز کوانتیزاسیون",
+      "equation": "σq = Δ/√12",
+      "desc_en": "Uniform uncorrelated error model, no overload.",
+      "desc_fa": "مدل خطای یکنواخت و نامرتبط، بدون اضافه‌بار.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "For uniform error on [−Δ/2, Δ/2], variance = Δ²/12.",
+      "derivation_fa": "برای خطای یکنواخت در بازه [−Δ/2, Δ/2]، واریانس Δ²/12 است."
+    },
+    {
+      "id": "adcsnr",
+      "category": "digital",
+      "en": "Ideal ADC SNR",
+      "fa": "نسبت سیگنال به نویز ADC",
+      "equation": "SNR ≈ 6.02N + 1.76 dB",
+      "desc_en": "Full-scale sine, ideal uniform quantization.",
+      "desc_fa": "سینوس تمام‌مقیاس و کوانتیزاسیون یکنواخت ایده‌آل.",
+      "source": "https://www.allaboutcircuits.com/textbook/",
+      "derivation_en": "Full-scale sine RMS = FSR/(2√2). Divide by Δ/√12 and take 20 log₁₀.",
+      "derivation_fa": "مقدار مؤثر سینوس تمام‌مقیاس FSR/(2√2) است؛ بر Δ/√12 تقسیم و ۲۰ لگاریتم بگیرید."
+    },
+    {
+      "id": "dac",
+      "category": "digital",
+      "en": "Ideal unipolar DAC",
+      "fa": "مبدل DAC تک‌قطبی ایده‌آل",
+      "equation": "Vₒ = Vref·D/2ᴺ",
+      "desc_en": "Binary code D from 0 to 2ᴺ−1.",
+      "desc_fa": "کد باینری D از صفر تا ۲ به توان N منهای یک.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "fourier",
+      "category": "signal",
+      "en": "Fourier transform",
+      "fa": "تبدیل فوریه",
+      "equation": "X(f) = ∫ x(t)e^(−j2πft) dt",
+      "desc_en": "Integral over all time, when transform exists.",
+      "desc_fa": "انتگرال روی کل زمان در صورت وجود تبدیل.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/",
+      "year": 1822,
+      "person_en": "Joseph Fourier",
+      "person_fa": "ژوزف فوریه",
+      "history_en": "Heat theory publication develops Fourier series and integrals; the displayed transform uses later notation.",
+      "history_fa": "انتشار نظریه گرما و توسعه سری‌ها و انتگرال‌های فوریه؛ رابطه نمایشی نمادگذاری متأخر دارد.",
+      "history_source": "https://doi.org/10.1016/B978-044450871-3/50107-8"
+    },
+    {
+      "id": "convolve",
+      "category": "signal",
+      "en": "Convolution",
+      "fa": "کانولوشن",
+      "equation": "y(t) = ∫ x(τ)h(t−τ)dτ",
+      "desc_en": "Continuous LTI system; all-time integral.",
+      "desc_fa": "سیستم LTI پیوسته؛ انتگرال روی کل زمان.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "convfreq",
+      "category": "signal",
+      "en": "Convolution theorem",
+      "fa": "قضیه کانولوشن",
+      "equation": "Y(f) = X(f)H(f)",
+      "desc_en": "Transforms exist in the chosen convention.",
+      "desc_fa": "تبدیل‌ها در قرارداد انتخابی وجود دارند.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "laplace",
+      "category": "signal",
+      "en": "Laplace transform",
+      "fa": "تبدیل لاپلاس",
+      "equation": "X(s) = ∫₀∞ x(t)e^(−st)dt",
+      "desc_en": "Unilateral transform in region of convergence.",
+      "desc_fa": "تبدیل یک‌طرفه در ناحیه همگرایی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "sample",
+      "category": "signal",
+      "en": "Sampling theorem",
+      "fa": "قضیه نمونه‌برداری",
+      "equation": "fₛ > 2B",
+      "desc_en": "Ideal baseband signal limited to B Hz.",
+      "desc_fa": "سیگنال باندپایه ایده‌آل محدود به B هرتز.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/",
+      "year": 1949,
+      "person_en": "Claude Shannon",
+      "person_fa": "کلود شانون",
+      "history_en": "Communication in the Presence of Noise includes a sampling-theorem formulation; earlier results also exist.",
+      "history_fa": "مقاله ارتباط در حضور نویز شامل صورت‌بندی قضیه نمونه‌برداری است؛ نتایج پیشین نیز وجود دارند.",
+      "history_source": "https://doi.org/10.1109/JRPROC.1949.232969"
+    },
+    {
+      "id": "dft",
+      "category": "signal",
+      "en": "Discrete Fourier transform",
+      "fa": "تبدیل فوریه گسسته",
+      "equation": "X[k] = Σₙ₌₀ᴺ⁻¹ x[n]e^(−j2πkn/N)",
+      "desc_en": "N equally spaced samples.",
+      "desc_fa": "N نمونه با فاصله مساوی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "fird",
+      "category": "signal",
+      "en": "FIR filter",
+      "fa": "فیلتر FIR",
+      "equation": "y[n] = Σₖ₌₀ᴹ bₖx[n−k]",
+      "desc_en": "Finite impulse response.",
+      "desc_fa": "پاسخ ضربه محدود.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "iird",
+      "category": "signal",
+      "en": "IIR filter",
+      "fa": "فیلتر IIR",
+      "equation": "y[n] = Σ bₖx[n−k] − Σ aₖy[n−k]",
+      "desc_en": "Normalized a₀=1; feedback sum starts at k=1.",
+      "desc_fa": "نرمال‌سازی a₀=1؛ جمع فیدبک از k=1.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "shannon",
+      "category": "signal",
+      "en": "Shannon channel capacity",
+      "fa": "ظرفیت کانال شانون",
+      "equation": "C = B log₂(1+S/N)",
+      "desc_en": "Band-limited AWGN channel, S/N linear.",
+      "desc_fa": "کانال نویز سفید گاوسی محدود به باند؛ نسبت خطی.",
+      "source": "https://ieeexplore.ieee.org/document/6773024",
+      "year": 1948,
+      "person_en": "Claude Shannon",
+      "person_fa": "کلود شانون",
+      "history_en": "Publication of A Mathematical Theory of Communication.",
+      "history_fa": "انتشار مقاله نظریه ریاضی ارتباطات.",
+      "history_source": "https://ieeexplore.ieee.org/document/6773024"
+    },
+    {
+      "id": "noise",
+      "category": "signal",
+      "en": "Johnson noise voltage",
+      "fa": "نویز حرارتی جانسون",
+      "equation": "vₙ = √(4kTRB)",
+      "desc_en": "Resistor open-circuit RMS, classical white-noise band.",
+      "desc_fa": "ولتاژ مؤثر مدار باز مقاومت در باند نویز سفید کلاسیک.",
+      "source": "https://doi.org/10.1103/PhysRev.32.110",
+      "year": 1928,
+      "person_en": "J. B. Johnson / Harry Nyquist",
+      "person_fa": "جان جانسون / هری نایکوئیست",
+      "history_en": "Johnson measured thermal noise; Nyquist provided the theoretical explanation.",
+      "history_fa": "جانسون نویز حرارتی را اندازه‌گیری کرد و نایکوئیست توضیح نظری ارائه داد.",
+      "history_source": "https://doi.org/10.1103/PhysRev.32.110"
+    },
+    {
+      "id": "snr",
+      "category": "signal",
+      "en": "Signal-to-noise ratio",
+      "fa": "نسبت سیگنال به نویز",
+      "equation": "SNR_dB = 10 log₁₀(Pₛ/Pₙ)",
+      "desc_en": "Same bandwidth for signal and noise powers.",
+      "desc_fa": "پهنای باند یکسان برای توان سیگنال و نویز.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "shot",
+      "category": "signal",
+      "en": "Shot noise current",
+      "fa": "نویز شات",
+      "equation": "iₙ = √(2qIB)",
+      "desc_en": "Independent Poisson carrier flow, one-sided bandwidth.",
+      "desc_fa": "عبور مستقل پواسونی حامل‌ها، پهنای باند یک‌طرفه.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "wavelength",
+      "category": "rf",
+      "en": "Wavelength",
+      "fa": "طول موج",
+      "equation": "λ = vₚ/f",
+      "desc_en": "Phase velocity vₚ in medium.",
+      "desc_fa": "سرعت فاز در محیط.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "linez",
+      "category": "rf",
+      "en": "Transmission line impedance",
+      "fa": "امپدانس خط انتقال",
+      "equation": "Z₀ = √[(R′+jωL′)/(G′+jωC′)]",
+      "desc_en": "Uniform line; primed values per unit length.",
+      "desc_fa": "خط یکنواخت؛ پارامترهای واحد طول.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "reflection",
+      "category": "rf",
+      "en": "Reflection coefficient",
+      "fa": "ضریب بازتاب",
+      "equation": "Γ = (Zᴸ−Z₀)/(Zᴸ+Z₀)",
+      "desc_en": "Voltage-wave coefficient at load.",
+      "desc_fa": "ضریب موج ولتاژ در محل بار.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "vswr",
+      "category": "rf",
+      "en": "Standing wave ratio",
+      "fa": "نسبت موج ایستاده",
+      "equation": "VSWR = (1+∣Γ∣)/(1−∣Γ∣)",
+      "desc_en": "Lossless line, passive load with magnitude Γ<1.",
+      "desc_fa": "خط بدون تلفات و بار پسیو با قدرمطلق گاما کمتر از یک.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "returnloss",
+      "category": "rf",
+      "en": "Return loss",
+      "fa": "تلفات بازگشتی",
+      "equation": "RL = −20 log₁₀∣Γ∣",
+      "desc_en": "Reflection magnitude, dB.",
+      "desc_fa": "قدر مطلق بازتاب بر حسب دسی‌بل.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "quarter",
+      "category": "rf",
+      "en": "Quarter-wave transformer",
+      "fa": "ترانس ربع موج",
+      "equation": "Zₜ = √(Z₀Rᴸ)",
+      "desc_en": "Lossless quarter wavelength, real positive load.",
+      "desc_fa": "خط ربع موج بی‌تلفات با بار حقیقی مثبت.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "friis",
+      "category": "rf",
+      "en": "Friis transmission",
+      "fa": "رابطه انتقال فریس",
+      "equation": "Pᵣ/Pₜ = GₜGᵣ(λ/4πd)²",
+      "desc_en": "Free-space far field, matched polarization and antennas.",
+      "desc_fa": "فضای آزاد میدان دور، تطبیق قطبش و آنتن.",
+      "source": "https://doi.org/10.1109/JRPROC.1946.234568",
+      "year": 1946,
+      "person_en": "Harald T. Friis",
+      "person_fa": "هارالد فریس",
+      "history_en": "Publication of a simple radio transmission formula; modern form shown.",
+      "history_fa": "انتشار رابطه ساده انتقال رادیویی؛ صورت امروزی نمایش داده شده است.",
+      "history_source": "https://doi.org/10.1109/JRPROC.1946.234568"
+    },
+    {
+      "id": "fspl",
+      "category": "rf",
+      "en": "Free-space path loss",
+      "fa": "تلفات مسیر فضای آزاد",
+      "equation": "L_dB = 20 log₁₀(4πd/λ)",
+      "desc_en": "Isotropic free-space reference.",
+      "desc_fa": "مرجع همسانگرد در فضای آزاد.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "star",
+      "category": "fund",
+      "en": "Delta to star resistance",
+      "fa": "تبدیل مثلث به ستاره",
+      "equation": "R_A = R_AB R_CA/(R_AB+R_BC+R_CA)",
+      "desc_en": "Passive delta; cyclic permutations give other arms.",
+      "desc_fa": "مثلث پسیو؛ جایگشت دوری دو شاخه دیگر را می‌دهد.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "loadeddiv",
+      "category": "fund",
+      "en": "Loaded voltage divider",
+      "fa": "تقسیم ولتاژ با بار",
+      "equation": "Vₒ = Vᵢ(R₂∥Rᴸ)/(R₁+R₂∥Rᴸ)",
+      "desc_en": "Resistive load across lower resistor.",
+      "desc_fa": "بار مقاومتی موازی مقاومت پایینی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations"
+    },
+    {
+      "id": "capesr",
+      "category": "passive",
+      "en": "Capacitor ESR loss",
+      "fa": "تلفات ESR خازن",
+      "equation": "P ≈ Iᵣₘₛ² ESR",
+      "desc_en": "Frequency-appropriate effective series resistance.",
+      "desc_fa": "مقاومت سری معادل در فرکانس موردنظر.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "selfres",
+      "category": "passive",
+      "en": "Self-resonant frequency",
+      "fa": "فرکانس خودتشدیدی",
+      "equation": "fₛᵣ ≈ 1/(2π√(ESL·C))",
+      "desc_en": "Single parasitic series inductance model for capacitor.",
+      "desc_fa": "مدل خازن با یک سلف سری پارازیتی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "rlcdamp",
+      "category": "ac",
+      "en": "Series RLC damping",
+      "fa": "میرایی RLC سری",
+      "equation": "ζ = (R/2)√(C/L)",
+      "desc_en": "Natural response of series RLC.",
+      "desc_fa": "پاسخ طبیعی مدار RLC سری.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "complexpower",
+      "category": "ac",
+      "en": "Complex power",
+      "fa": "توان مختلط",
+      "equation": "S̃ = Ṽ Ĩ* = P + jQ",
+      "desc_en": "RMS phasors and passive convention.",
+      "desc_fa": "فازورهای مؤثر و قرارداد مصرف‌کننده.",
+      "source": "https://www.allaboutcircuits.com/textbook/alternating-current/"
+    },
+    {
+      "id": "butter",
+      "category": "analog",
+      "en": "Butterworth magnitude",
+      "fa": "دامنه فیلتر باترورث",
+      "equation": "∣H(jω)∣ = 1/√[1+(ω/ω꜀)^(2n)]",
+      "desc_en": "Normalized low-pass, order n.",
+      "desc_fa": "پایین‌گذر نرمال مرتبه n.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "wein",
+      "category": "analog",
+      "en": "Wien bridge frequency",
+      "fa": "فرکانس پل وین",
+      "equation": "f₀ = 1/(2πRC)",
+      "desc_en": "Equal R and C in lead-lag network.",
+      "desc_fa": "مقاومت‌ها و خازن‌های برابر در شبکه پیش‌فاز و پس‌فاز.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "555",
+      "category": "analog",
+      "en": "555 astable frequency",
+      "fa": "فرکانس آستابل ۵۵۵",
+      "equation": "f ≈ 1/[ln(2)(R_A+2R_B)C]",
+      "desc_en": "Standard astable connection, ideal 1/3 and 2/3 thresholds.",
+      "desc_fa": "اتصال آستابل متداول؛ آستانه‌های ایده‌آل یک‌سوم و دوسوم.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "cmrr",
+      "category": "analog",
+      "en": "Common-mode rejection",
+      "fa": "نسبت حذف حالت مشترک",
+      "equation": "CMRR_dB = 20 log₁₀∣A_d/A_cm∣",
+      "desc_en": "Differential gain divided by common-mode gain.",
+      "desc_fa": "بهره تفاضلی تقسیم بر بهره حالت مشترک.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "led",
+      "category": "semi",
+      "en": "LED series resistor",
+      "fa": "مقاومت سری LED",
+      "equation": "R = (Vₛ−V_F)/I_F",
+      "desc_en": "DC supply; use LED forward voltage at target current.",
+      "desc_fa": "منبع DC؛ ولتاژ مستقیم LED در جریان هدف.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "mosoff",
+      "category": "semi",
+      "en": "MOSFET subthreshold slope",
+      "fa": "شیب زیرآستانه ماسفت",
+      "equation": "S ≈ ln(10)·n·Vₜ",
+      "desc_en": "Weak inversion model; volts per decade.",
+      "desc_fa": "مدل وارونگی ضعیف؛ ولت بر دهه.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "bodyeffect",
+      "category": "semi",
+      "en": "MOS body effect",
+      "fa": "اثر بدنه ماسفت",
+      "equation": "V_TH = V_TH0 + γ(√(2φ_F+V_SB)−√(2φ_F))",
+      "desc_en": "Long-channel NMOS with reverse-biased source-body junction.",
+      "desc_fa": "ماسفت کانال بلند با پیوند سورس-بدنه بایاس معکوس.",
+      "source": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/"
+    },
+    {
+      "id": "hall",
+      "category": "em",
+      "en": "Hall voltage",
+      "fa": "ولتاژ هال",
+      "equation": "V_H = IB/(nqt)",
+      "desc_en": "Single carrier type, perpendicular field; signed q.",
+      "desc_fa": "یک نوع حامل، میدان عمود، بار علامت‌دار q.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "skin",
+      "category": "em",
+      "en": "Skin depth",
+      "fa": "عمق نفوذ پوستی",
+      "equation": "δ = √[2/(ωμσ)]",
+      "desc_en": "Good conductor, sinusoidal steady state.",
+      "desc_fa": "هادی خوب در حالت ماندگار سینوسی.",
+      "source": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves"
+    },
+    {
+      "id": "buckboundary",
+      "category": "power",
+      "en": "Buck CCM boundary",
+      "fa": "مرز هدایت پیوسته باک",
+      "equation": "Iₒ,crit = ΔIᴸ/2",
+      "desc_en": "Ideal buck at boundary between CCM and DCM.",
+      "desc_fa": "باک ایده‌آل در مرز هدایت پیوسته و ناپیوسته.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "boostboundary",
+      "category": "power",
+      "en": "Boost CCM boundary",
+      "fa": "مرز هدایت پیوسته بوست",
+      "equation": "Iₒ,crit = (1−D)ΔIᴸ/2",
+      "desc_en": "Ideal boost at conduction-mode boundary.",
+      "desc_fa": "بوست ایده‌آل در مرز دو حالت هدایت.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "thermalres",
+      "category": "power",
+      "en": "Thermal resistance chain",
+      "fa": "زنجیره مقاومت حرارتی",
+      "equation": "Tⱼ ≈ Tₐ+P(θJC+θCS+θSA)",
+      "desc_en": "Single steady-state heat path through heatsink.",
+      "desc_fa": "مسیر حرارتی واحد در حالت ماندگار با هیت‌سینک.",
+      "source": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/lists/typed-lecture-notes/"
+    },
+    {
+      "id": "rcosc",
+      "category": "digital",
+      "en": "Clock period",
+      "fa": "دوره کلاک",
+      "equation": "T = 1/f",
+      "desc_en": "Periodic digital clock.",
+      "desc_fa": "کلاک دیجیتال تناوبی.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "enob",
+      "category": "digital",
+      "en": "Effective number of bits",
+      "fa": "تعداد بیت مؤثر",
+      "equation": "ENOB = (SINAD_dB−1.76)/6.02",
+      "desc_en": "Full-scale sine test; SINAD includes distortion.",
+      "desc_fa": "آزمون سینوس تمام‌مقیاس؛ SINAD شامل اعوجاج است.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "throughput",
+      "category": "digital",
+      "en": "Data throughput",
+      "fa": "نرخ داده",
+      "equation": "R_b = fclk·b·u",
+      "desc_en": "b payload bits per cycle; u utilization fraction.",
+      "desc_fa": "b بیت مفید در هر سیکل و u ضریب بهره‌برداری.",
+      "source": "https://www.allaboutcircuits.com/textbook/"
+    },
+    {
+      "id": "ztransform",
+      "category": "signal",
+      "en": "Z transform",
+      "fa": "تبدیل زد",
+      "equation": "X(z) = Σₙ x[n]z^(−n)",
+      "desc_en": "Bilateral transform with region of convergence.",
+      "desc_fa": "تبدیل دوطرفه همراه ناحیه همگرایی.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "parseval",
+      "category": "signal",
+      "en": "Parseval energy identity",
+      "fa": "همانی انرژی پارسوال",
+      "equation": "∫∣x(t)∣²dt = ∫∣X(f)∣²df",
+      "desc_en": "Square-integrable signal and Hz Fourier convention.",
+      "desc_fa": "سیگنال با مربع انتگرال‌پذیر و قرارداد هرتز فوریه.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "nyqfilter",
+      "category": "signal",
+      "en": "Aliased frequency",
+      "fa": "فرکانس الیاس",
+      "equation": "f_alias = ∣f−round(f/fₛ)fₛ∣",
+      "desc_en": "Real single-tone sampling, alias in first Nyquist zone.",
+      "desc_fa": "نمونه‌برداری تک‌فرکانس حقیقی در ناحیه اول نایکوئیست.",
+      "source": "https://ocw.mit.edu/courses/res-6-008-digital-signal-processing-spring-2011/"
+    },
+    {
+      "id": "lineinput",
+      "category": "rf",
+      "en": "Lossless line input impedance",
+      "fa": "امپدانس ورودی خط بی‌تلفات",
+      "equation": "Zin = Z₀(Zᴸ+jZ₀tanβℓ)/(Z₀+jZᴸtanβℓ)",
+      "desc_en": "Lossless line of length ℓ; β phase constant.",
+      "desc_fa": "خط بی‌تلفات با طول ℓ؛ بتا ثابت فاز.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "phaseconst",
+      "category": "rf",
+      "en": "Phase constant",
+      "fa": "ثابت فاز",
+      "equation": "β = 2π/λ",
+      "desc_en": "Uniform propagating wave.",
+      "desc_fa": "موج منتشرشونده یکنواخت.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "rfdelay",
+      "category": "rf",
+      "en": "Line propagation delay",
+      "fa": "تأخیر انتشار خط",
+      "equation": "t_d = ℓ/vₚ",
+      "desc_en": "Nondispersive transmission line.",
+      "desc_fa": "خط انتقال غیرپاشنده.",
+      "source": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Fundamentals_of_Microwave_and_RF_Design_(Steer)"
+    },
+    {
+      "id": "loopgain",
+      "category": "control",
+      "en": "Loop gain",
+      "fa": "بهره حلقه",
+      "equation": "L(s) = G(s)H(s)",
+      "desc_en": "Forward path G, feedback H.",
+      "desc_fa": "مسیر مستقیم G و بازخورد H.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "closedloop",
+      "category": "control",
+      "en": "Closed-loop transfer",
+      "fa": "تابع انتقال حلقه بسته",
+      "equation": "T(s) = G(s)/(1+L(s))",
+      "desc_en": "Single negative-feedback loop.",
+      "desc_fa": "حلقه فیدبک منفی واحد.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "pid",
+      "category": "control",
+      "en": "PID controller",
+      "fa": "کنترل‌کننده PID",
+      "equation": "u(t) = Kₚe + Kᵢ∫e dt + K_d de/dt",
+      "desc_en": "Ideal parallel continuous-time controller.",
+      "desc_fa": "کنترل‌کننده موازی پیوسته ایده‌آل.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "secondorder",
+      "category": "control",
+      "en": "Second-order response",
+      "fa": "پاسخ مرتبه دوم",
+      "equation": "H(s) = ωₙ²/(s²+2ζωₙs+ωₙ²)",
+      "desc_en": "Unity DC gain, standard second-order model.",
+      "desc_fa": "بهره DC واحد و مدل استاندارد مرتبه دوم.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "overshoot",
+      "category": "control",
+      "en": "Step overshoot",
+      "fa": "فراجهش پاسخ پله",
+      "equation": "Mₚ = e^(−πζ/√(1−ζ²))",
+      "desc_en": "Underdamped standard second-order system, 0<ζ<1.",
+      "desc_fa": "سیستم مرتبه دوم کم‌میرا با میرایی بین صفر و یک.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "settling",
+      "category": "control",
+      "en": "Settling time",
+      "fa": "زمان نشست",
+      "equation": "tₛ ≈ 4/(ζωₙ)",
+      "desc_en": "Approximate 2% settling time for standard underdamped response.",
+      "desc_fa": "تقریب زمان نشست دو درصد برای پاسخ کم‌میرا.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "phasemargin",
+      "category": "control",
+      "en": "Phase margin",
+      "fa": "حاشیه فاز",
+      "equation": "PM = 180°+∠L(jωgc)",
+      "desc_en": "At unity loop magnitude; interpret with Nyquist criterion.",
+      "desc_fa": "در اندازه واحد بهره حلقه؛ با معیار نایکوئیست تفسیر شود.",
+      "source": "https://ocw.mit.edu/courses/6-302-feedback-systems-spring-2007/"
+    },
+    {
+      "id": "shunt",
+      "category": "measure",
+      "en": "Current shunt",
+      "fa": "شنت اندازه‌گیری جریان",
+      "equation": "I = Vsh/Rsh",
+      "desc_en": "Calibrated shunt, account for self-heating.",
+      "desc_fa": "شنت کالیبره؛ گرمایش خودی لحاظ شود.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "bridge",
+      "category": "measure",
+      "en": "Wheatstone bridge balance",
+      "fa": "تعادل پل وتستون",
+      "equation": "R₁/R₂ = R₃/R₄",
+      "desc_en": "Two dividers, zero differential voltage.",
+      "desc_fa": "دو تقسیم‌کننده با ولتاژ تفاضلی صفر.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "strain",
+      "category": "measure",
+      "en": "Strain gauge factor",
+      "fa": "ضریب گیج کرنش",
+      "equation": "GF = (ΔR/R)/ε",
+      "desc_en": "Small mechanical strain ε.",
+      "desc_fa": "کرنش مکانیکی کوچک ε.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "thermistor",
+      "category": "measure",
+      "en": "NTC beta model",
+      "fa": "مدل بتای ترمیستور NTC",
+      "equation": "R(T) = R₀ e^[B(1/T−1/T₀)]",
+      "desc_en": "Temperature in kelvin, approximate constant beta B.",
+      "desc_fa": "دما بر حسب کلوین و بتای تقریباً ثابت.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "uncertainty",
+      "category": "measure",
+      "en": "Independent uncertainty propagation",
+      "fa": "انتشار عدم قطعیت مستقل",
+      "equation": "u_y ≈ √[Σ(∂f/∂xᵢ)²uᵢ²]",
+      "desc_en": "First-order propagation of uncorrelated input uncertainties.",
+      "desc_fa": "انتشار مرتبه اول عدم قطعیت ورودی‌های نامرتبط.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    },
+    {
+      "id": "scope",
+      "category": "measure",
+      "en": "Oscilloscope rise time",
+      "fa": "زمان خیز اسیلوسکوپ",
+      "equation": "tᵣ ≈ 0.35/BW",
+      "desc_en": "Single-pole response; 10–90% rise time.",
+      "desc_fa": "پاسخ تک‌قطبی؛ زمان خیز ۱۰ تا ۹۰ درصد.",
+      "source": "https://ocw.mit.edu/courses/6-071j-introduction-to-electronics-signals-and-measurement-spring-2006/pages/lecture-notes/"
+    }
+  ],
+  "edges": [
+    {
+      "source": "charge",
+      "target": "current",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "voltage",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "ohm",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "ohm",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "power",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "power",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "energy",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "joule",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "joule",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "resistivity",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "kcl",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "kvl",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "seriesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "seriesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "parallelr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "parallelr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "seriesr",
+      "target": "vdiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "vdiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "idiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "idiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "thevenin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "thevenin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thevenin",
+      "target": "norton",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "norton",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thevenin",
+      "target": "maxpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "maxpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "charge",
+      "target": "cap",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "cap",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cap",
+      "target": "capcurrent",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "current",
+      "target": "capcurrent",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "energy",
+      "target": "capenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "capseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "capparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "capparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "current",
+      "target": "ind",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "ind",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ind",
+      "target": "indenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "energy",
+      "target": "indenergy",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "indseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "indseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "indparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "indparallel",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "rcstep",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rl",
+      "target": "rlstep",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "rms",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "sinrms",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "zc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "zc",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "zl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "zl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "zc",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "zl",
+      "target": "impedance",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "rlcz",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "rlcz",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "resonance",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "resonance",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resonance",
+      "target": "qseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "qseries",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "qseries",
+      "target": "bandwidth",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "acpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "reactive",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "apparent",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "apparent",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "pf",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "apparent",
+      "target": "pf",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "transfer",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "lowpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rc",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "highpass",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "lowpass",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "highpass",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "cutoff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "db",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "kcl",
+      "target": "opinv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "opinv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "vdiv",
+      "target": "opnon",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "opnon",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opsum",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kcl",
+      "target": "opsum",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "opint",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "opinv",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "zc",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "opdiff",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "feedback",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "gbw",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "slew",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "bark",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "bark",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "thermalv",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thermalv",
+      "target": "diode",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "diode",
+      "target": "diodesmall",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "diode",
+      "target": "bjt",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "kcl",
+      "target": "bjt",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bjt",
+      "target": "bjtgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermalv",
+      "target": "bjtgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "bjtgm",
+      "target": "bjtrpi",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "bjt",
+      "target": "bjtrpi",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "voltage",
+      "target": "moslin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "moslin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "mossat",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "mossat",
+      "target": "mosgm",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "mosgm",
+      "target": "common",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "common",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "joule",
+      "target": "thermal",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "faraday",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "coulomb",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "coulomb",
+      "target": "gauss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "gaussb",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "ampere",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gauss",
+      "target": "ampere",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ampere",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gaussb",
+      "target": "maxwell",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "transformer",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "mutual",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "mutual",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cap",
+      "target": "parallelplate",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "gauss",
+      "target": "parallelplate",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ind",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "solenoid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "duty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "eff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "duty",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "buck",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buck",
+      "target": "buckripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "buckripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buckripple",
+      "target": "buckcap",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "buckcap",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "duty",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "boost",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boost",
+      "target": "boostripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ind",
+      "target": "boostripple",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "buck",
+      "target": "buckboost",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "boost",
+      "target": "buckboost",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "buckboost",
+      "target": "flyback",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transformer",
+      "target": "flyback",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "moslin",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rms",
+      "target": "conduction",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "switchloss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "duty",
+      "target": "switchloss",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "duty",
+      "target": "gateloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "rectifier",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "power",
+      "target": "linearreg",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "eff",
+      "target": "linearreg",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boolean",
+      "target": "halfadder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "halfadder",
+      "target": "fulladder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "capenergy",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "timing",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "timing",
+      "target": "clockmax",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "timing",
+      "target": "hold",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "adc",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "adc",
+      "target": "quant",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rms",
+      "target": "quant",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "quant",
+      "target": "adcsnr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "sinrms",
+      "target": "adcsnr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "adc",
+      "target": "dac",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "fourier",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "convolve",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "convfreq",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "convolve",
+      "target": "convfreq",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "laplace",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "sample",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "dft",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "dft",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "convolve",
+      "target": "fird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "fird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fird",
+      "target": "iird",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "shannon",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "thermalv",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "noise",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "snr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "shot",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "maxwell",
+      "target": "wavelength",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "wavelength",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "impedance",
+      "target": "linez",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "linez",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "linez",
+      "target": "reflection",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "vswr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "reflection",
+      "target": "returnloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "db",
+      "target": "returnloss",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "linez",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "quarter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "friis",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "power",
+      "target": "friis",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "friis",
+      "target": "fspl",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "star",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "seriesr",
+      "target": "star",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "vdiv",
+      "target": "loadeddiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "parallelr",
+      "target": "loadeddiv",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "joule",
+      "target": "capesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "capcurrent",
+      "target": "capesr",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resonance",
+      "target": "selfres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cap",
+      "target": "selfres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rlcz",
+      "target": "rlcdamp",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "resonance",
+      "target": "rlcdamp",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "acpower",
+      "target": "complexpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "reactive",
+      "target": "complexpower",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "butter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "lowpass",
+      "target": "butter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bark",
+      "target": "wein",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "cutoff",
+      "target": "wein",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rcstep",
+      "target": "555",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "db",
+      "target": "cmrr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "opnon",
+      "target": "cmrr",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "kvl",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "diode",
+      "target": "led",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermalv",
+      "target": "mosoff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "mosoff",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "bodyeffect",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "current",
+      "target": "hall",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "hall",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ampere",
+      "target": "skin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "omega",
+      "target": "skin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "buckripple",
+      "target": "buckboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boostripple",
+      "target": "boostboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "boost",
+      "target": "boostboundary",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "thermal",
+      "target": "thermalres",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "omega",
+      "target": "rcosc",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "adcsnr",
+      "target": "enob",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "rcosc",
+      "target": "throughput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "ztransform",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "laplace",
+      "target": "ztransform",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "fourier",
+      "target": "parseval",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rms",
+      "target": "parseval",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "nyqfilter",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "linez",
+      "target": "lineinput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "reflection",
+      "target": "lineinput",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "phaseconst",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "wavelength",
+      "target": "rfdelay",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "linez",
+      "target": "rfdelay",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "feedback",
+      "target": "loopgain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "loopgain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "loopgain",
+      "target": "closedloop",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "feedback",
+      "target": "closedloop",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "transfer",
+      "target": "pid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "feedback",
+      "target": "pid",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "secondorder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "rlcdamp",
+      "target": "secondorder",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "secondorder",
+      "target": "overshoot",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "secondorder",
+      "target": "settling",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "loopgain",
+      "target": "phasemargin",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "ohm",
+      "target": "shunt",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "vdiv",
+      "target": "bridge",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "ohm",
+      "target": "bridge",
+      "type": "DERIVATION"
+    },
+    {
+      "source": "resistivity",
+      "target": "strain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "bridge",
+      "target": "strain",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "resistivity",
+      "target": "thermistor",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "shunt",
+      "target": "uncertainty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "transfer",
+      "target": "uncertainty",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "cutoff",
+      "target": "scope",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "faraday",
+      "target": "ampere",
+      "type": "HISTORICAL",
+      "reference": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "source": "faraday",
+      "target": "maxwell",
+      "type": "HISTORICAL",
+      "reference": "https://doi.org/10.1093/acrefore/9780190871994.013.131"
+    },
+    {
+      "source": "kcl",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "kvl",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "ohm",
+      "target": "thevenin",
+      "type": "HISTORICAL",
+      "reference": "https://ieee-cas.org/files/ieeecass/2022-01/a_short_history_of_circuits_and_systems-_ebook-_web.pdf"
+    },
+    {
+      "source": "boolean",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "charge",
+      "target": "flux",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "voltage",
+      "target": "omega",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "flux",
+      "target": "faraday",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "moslin",
+      "target": "digpower",
+      "type": "CONCEPT"
+    },
+    {
+      "source": "sample",
+      "target": "adc",
+      "type": "CONCEPT"
+    }
+  ]
+};</script><script>'use strict';
+const $=id=>document.getElementById(id), SVG='http://www.w3.org/2000/svg';
+const words={en:{tag:'The engineering knowledge atlas',eyebrow:'INTERACTIVE KNOWLEDGE GRAPH / 01',title:'Explore the laws of electronics',subtitle:'From fundamental laws to modern circuits — trace the connections, not just the equations.',formulas:'Formulas',links:'Relationships',domains:'Domains',graph:'Knowledge graph',timeline:'Discovery timeline',library:'Formula library',explore:'Explore',categories:'DOMAINS',all:'All',relationship:'RELATIONSHIPS',matches:'FORMULA INDEX',inspector:'Formula inspector',pathTitle:'Find a connection',pathHint:'Trace the shortest relationship path between two formulas (up to 20 links).',from:'Starting formula',to:'Destination formula',directed:'Follow arrow direction only',findPath:'Find path',clear:'Clear',circular:'Circular',radial:'Focused radial',fit:'Fit',gesture:'Scroll to zoom · drag to pan · select a node',export:'Export JSON',foot:'ElectroGraph v1.0 · Curated educational dataset; conceptual links are not proof of historical influence.',api:'API documentation',placeholder:'Search formulas…',neo4j:'● Neo4j connected',demo:'◉ Local demo · no database',loading:'Loading graph…',failed:'Graph unavailable. Check server and reload.',graphHint:'Color = domain · arrows = source to dependent formula',timeHint:'Documented historical milestones only; undated formulas are excluded.',libHint:'Search and browse the curated equation catalog.',condition:'Meaning & assumptions',derivation:'Derivation',history:'Historical milestone',reference:'Technical reading ↗',historyRef:'Historical source ↗',related:'Related formulas',incoming:'from',outgoing:'to',unknown:'Date not documented in this dataset.',none:'No matches.',noPath:'No path found under these constraints.',pathError:'Path query failed. Check the connection.',pathCount:'links',allTypes:'All relationship types',CONCEPT:'Conceptual relationship',DERIVATION:'Mathematical dependency',HISTORICAL:'Historical influence',center:'ELECTRONICS',select:'Select a formula to inspect.',timelineIntro:'Dates represent documented milestones, not necessarily the first appearance of the modern notation.',noResults:'No formulas match your filters.',source:'Source',target:'Target',reset:'Reset view',theme:'Switch theme',zoomIn:'Zoom in',zoomOut:'Zoom out'},fa:{tag:'اطلس دانش مهندسی',eyebrow:'گراف دانش تعاملی / ۰۱',title:'دنیای فرمول‌های الکترونیک',subtitle:'از قوانین بنیادی تا مدارهای مدرن؛ مسیر ارتباط فرمول‌ها را کشف کنید.',formulas:'فرمول',links:'ارتباط',domains:'حوزه',graph:'گراف دانش',timeline:'خط زمانی کشف',library:'کتابخانه فرمول‌ها',explore:'کاوش',categories:'حوزه‌های تخصصی',all:'همه',relationship:'نوع ارتباط',matches:'فهرست فرمول‌ها',inspector:'جزئیات فرمول',pathTitle:'یافتن مسیر ارتباط',pathHint:'کوتاه‌ترین مسیر ارتباط دو فرمول را پیدا کنید (حداکثر ۲۰ پیوند).',from:'فرمول مبدأ',to:'فرمول مقصد',directed:'فقط در جهت پیکان‌ها',findPath:'یافتن مسیر',clear:'پاک کردن',circular:'دایره‌ای',radial:'شعاعی متمرکز',fit:'نمای کامل',gesture:'اسکرول: بزرگ‌نمایی · کشیدن: جابه‌جایی · کلیک: انتخاب',export:'خروجی JSON',foot:'الکتروگراف نسخه ۱٫۰ · مجموعه آموزشی منتخب؛ ارتباط مفهومی الزاماً رابطه تاریخی نیست.',api:'مستندات API',placeholder:'جستجوی فرمول‌ها…',neo4j:'● اتصال به Neo4j',demo:'◉ نمایش محلی · بدون پایگاه داده',loading:'در حال بارگذاری گراف…',failed:'گراف در دسترس نیست؛ سرور را بررسی و صفحه را تازه‌سازی کنید.',graphHint:'رنگ = حوزه · پیکان = از مبنا به فرمول وابسته',timeHint:'فقط رویدادهای تاریخی مستند؛ فرمول‌های بدون تاریخ نمایش داده نمی‌شوند.',libHint:'جستجو و مرور مجموعه فرمول‌های منتخب.',condition:'معنی و شرایط اعتبار',derivation:'استخراج رابطه',history:'نقطه عطف تاریخی',reference:'مرجع آموزشی ↗',historyRef:'مرجع تاریخی ↗',related:'فرمول‌های مرتبط',incoming:'از',outgoing:'به',unknown:'تاریخ در این مجموعه مستند نشده است.',none:'موردی یافت نشد.',noPath:'با این شرایط مسیری پیدا نشد.',pathError:'خطا در یافتن مسیر؛ اتصال را بررسی کنید.',pathCount:'پیوند',allTypes:'همه انواع ارتباط',CONCEPT:'ارتباط مفهومی',DERIVATION:'وابستگی ریاضی',HISTORICAL:'تأثیر تاریخی',center:'الکترونیک',select:'یک فرمول را برای مشاهده جزئیات انتخاب کنید.',timelineIntro:'تاریخ‌ها به نقاط عطف مستند اشاره دارند، نه لزوماً نخستین کاربرد نمادگذاری امروزی.',noResults:'فرمولی با این فیلترها یافت نشد.',source:'مبدأ',target:'مقصد',reset:'بازنشانی نما',theme:'تغییر پوسته',zoomIn:'بزرگ‌نمایی',zoomOut:'کوچک‌نمایی'}};
+Object.assign(words.en,{eyebrow:'KNOWLEDGE ATLAS / V2.2',foot:'ElectroGraph 2.2 · Curated educational dataset · Conceptual links are not historical proof.',overview:'All domains',allEdges:'Show links',hideEdges:'Hide links',focus:'Explore neighbors',domainView:'Domain map',focusView:'Formula neighborhood',searchView:'Search results',pathView:'Connection path',overviewHint:'Choose a domain to reveal its formulas.',domainHint:'Select a formula to see its immediate relationships.',focusHint:'Direct neighbors only · arrows retain the direction of the stored relationship.',searchHint:'Select a matching formula to explore its neighborhood.',pathGraphHint:'Numbered steps follow the requested traversal; arrows show stored relationship direction.',overviewNote:'12 domains • Expand a domain to see individual formulas. Spokes indicate membership, not derivation.',domainNote:'Only links inside this domain are shown when enabled. Select a formula to explore cross-domain links.',focusNote:'Solid mint: mathematical · gray: conceptual · dashed amber: historical.',searchNote:'Showing up to 20 results on the canvas; the full list is in the sidebar.',pathNote:'A shortest relationship path is not necessarily a derivation or a discovery sequence.',hub:'ELECTRONICS ATLAS',choose:'Choose a domain',directLinks:'direct neighbors',close:'Close',fullscreen:'Fullscreen',openInGraph:'Explore in graph',useFrom:'Set as start',useTo:'Set as destination',domainBack:'Back to domain',showing:'Showing',of:'of',linksHidden:'Links hidden',linksShown:'Links shown',noNeighbors:'No direct neighbors match the relationship filters.'});
+Object.assign(words.fa,{eyebrow:'اطلس دانش مهندسی / نسخه ۲٫۲',foot:'الکتروگراف ۲٫۲ · مجموعه آموزشی منتخب · ارتباط مفهومی الزاماً شاهد تاریخی نیست.',overview:'همه حوزه‌ها',allEdges:'نمایش ارتباط‌ها',hideEdges:'پنهان کردن ارتباط‌ها',focus:'کاوش همسایه‌ها',domainView:'نقشه حوزه تخصصی',focusView:'شبکه فرمول‌های مرتبط',searchView:'نتایج جستجو',pathView:'مسیر ارتباط',overviewHint:'یک حوزه را انتخاب کنید تا فرمول‌های آن نمایش داده شوند.',domainHint:'یک فرمول را انتخاب کنید تا ارتباط‌های مستقیم آن نمایش داده شود.',focusHint:'فقط همسایه‌های مستقیم؛ جهت پیکان‌ها مطابق رابطه ثبت‌شده است.',searchHint:'یک فرمول را انتخاب کنید تا شبکه ارتباطی آن باز شود.',pathGraphHint:'شماره‌ها ترتیب پیمایش مسیرند؛ پیکان‌ها جهت رابطه ثبت‌شده را نشان می‌دهند.',overviewNote:'برای دیدن فرمول‌ها، یکی از حوزه‌ها را باز کنید. خطوط شعاعی نشان‌دهنده عضویت در حوزه‌اند، نه استخراج ریاضی.',domainNote:'با فعال کردن ارتباط‌ها، فقط پیوندهای درون این حوزه دیده می‌شوند. برای پیوندهای بین حوزه‌ها، فرمول را انتخاب کنید.',focusNote:'خط سبز: ریاضی · خاکستری: مفهومی · خط‌چین طلایی: تاریخی.',searchNote:'حداکثر ۲۰ نتیجه روی گراف؛ فهرست کامل در پنل جستجو است.',pathNote:'کوتاه‌ترین مسیر ارتباط لزوماً مسیر استخراج ریاضی یا کشف تاریخی نیست.',hub:'اطلس الکترونیک',choose:'انتخاب یک حوزه',directLinks:'همسایه مستقیم',close:'بستن',fullscreen:'تمام‌صفحه',openInGraph:'کاوش در گراف',useFrom:'انتخاب به‌عنوان مبدأ',useTo:'انتخاب به‌عنوان مقصد',domainBack:'بازگشت به حوزه',showing:'نمایش',of:'از',linksHidden:'ارتباط‌ها پنهان',linksShown:'ارتباط‌ها نمایان',noNeighbors:'با این فیلترها همسایه مستقیمی وجود ندارد.'});
+Object.assign(words.en,{sources:'Sources',sourcesHint:'Browse technical reading and historical references by formula.',sourceNote:'References are reading guides; broad course or book links are not equation-level citations. Historical links are recorded in the dataset and have not all been independently verified.',technical:'Technical reading',historical:'Historical references',edgeSources:'Historical relationship references',sourceCount:'linked formulas',sourceSearch:'Filter references or formula names…',openSource:'Open reference ↗',auto:'Auto arrange',motionOn:'Motion on',motionOff:'Motion off',autoHint:'Reflow and fit all visible nodes',motionHint:'Enable or disable animated transitions',sourceFor:'References for this formula',sourceGeneral:'General reading / dataset reference',sourceSpecific:'Focused reading',sourceUnknown:'No reference recorded',sourceEdge:'Linked relationship',sourceEmpty:'No matching references.',pathGraphHint:'Follow numbered cards in sequence; arrows retain the recorded relationship direction.'});
+Object.assign(words.fa,{sources:'منابع علمی',sourcesHint:'مرور مراجع آموزشی و تاریخی بر اساس فرمول.',sourceNote:'منابع، راهنمای مطالعه‌اند؛ لینک کلی کتاب یا درس، ارجاع دقیق به یک معادله نیست. تمام مراجع تاریخی ثبت‌شده مستقلاً بازبینی نشده‌اند.',technical:'منابع آموزشی',historical:'مراجع تاریخی',edgeSources:'مراجع روابط تاریخی',sourceCount:'فرمول مرتبط',sourceSearch:'جستجوی منبع یا نام فرمول…',openSource:'باز کردن مرجع ↗',auto:'مرتب‌سازی خودکار',motionOn:'انیمیشن روشن',motionOff:'انیمیشن خاموش',autoHint:'چیدمان مجدد و نمایش کامل گره‌ها',motionHint:'فعال یا غیرفعال کردن حرکت نمودار',sourceFor:'منابع این فرمول',sourceGeneral:'مطالعه عمومی / مرجع ثبت‌شده',sourceSpecific:'مطالعه متمرکز',sourceUnknown:'مرجعی ثبت نشده است',sourceEdge:'رابطه مرتبط',sourceEmpty:'منبع مطابق جستجو یافت نشد.',pathGraphHint:'کارت‌های شماره‌دار را به‌ترتیب دنبال کنید؛ جهت پیکان‌ها مطابق رابطه ثبت‌شده است.'});
+Object.assign(words.en,{eyebrow:'KNOWLEDGE ATLAS / V2.3',foot:'ElectroGraph 2.3 · Recorded dependencies are not necessarily historical discoveries.',title:'One map. Every formula.',subtitle:'Select any formula to illuminate its relationships and evolution without leaving the map.',overview:'Clear selection',allEdges:'Context links on',hideEdges:'Context links off',overviewHint:'All formulas remain on the same map. Select any node or search to highlight it.',graphHint:'All formulas stay in view. Click a node to illuminate its recorded dependencies.',pathGraphHint:'The shortest path is highlighted in the same complete map.',fitRelated:'Fit highlighted',fitSelected:'Zoom to selection',evolution:'Evolution + direct',directOnly:'Direct only',connected:'Connected network',scope:'Highlight scope',upstream:'Prerequisites',downstream:'Dependent formulas',conceptDirect:'Direct conceptual links',historyRoutes:'Recorded historical routes',selectedLabel:'Selected',directCount:'direct links',highlightCount:'highlighted links',graphCount:'formulas on map',contextNote:'Faded nodes and links stay on the map. Green: downstream · Blue: upstream · Gold: historical · Gray: conceptual.',mapNote:'Colored sectors = domains. All equations are present; zoom to read small cards.',noHistory:'No historical route is recorded for this selection.',historyCaution:'Only recorded historical links are highlighted; mathematical dependencies do not establish discovery chronology.',noHighlight:'No highlighted links for this selection and filter.',legendUp:'Upstream',legendDown:'Downstream',legendBoth:'Both directions',legendConcept:'Conceptual',legendHistory:'Historical',legendPath:'Shortest path',focusCount:'highlighted formulas',context:'Context',matchesHint:'Matching formulas are emphasized; no nodes are removed.',all:'All',autoHint:'Reflow and fit the complete map',openInGraph:'Highlight on map',auto:'Auto arrange',graphFull:'Fullscreen graph',connectedNote:'Connected mode follows all enabled links without regard to direction; it is not a historical timeline.',yearLabel:'Recorded year',pathNote:'Shortest path only; not necessarily a derivation or historical path.',noneSelected:'Select any formula',noMatchMap:'No matching formulas; the complete map is still present.'});
+Object.assign(words.fa,{eyebrow:'اطلس دانش مهندسی / نسخه ۲٫۳',foot:'الکتروگراف ۲٫۳ · وابستگی ریاضی لزوماً شاهد کشف تاریخی نیست.',title:'همه فرمول‌ها، یک نقشه',subtitle:'روی هر فرمول کلیک کنید تا روابط و مسیر تکامل آن بدون خروج از نقشه روشن شوند.',overview:'پاک کردن انتخاب',allEdges:'خطوط زمینه روشن',hideEdges:'خطوط زمینه خاموش',overviewHint:'تمام فرمول‌ها در همین نقشه باقی می‌مانند. یک گره را انتخاب یا جستجو کنید.',graphHint:'همه فرمول‌ها در یک نقشه‌اند؛ با کلیک روی هر فرمول مسیرهای ثبت‌شده روشن می‌شوند.',pathGraphHint:'کوتاه‌ترین مسیر در همین نقشه کامل برجسته می‌شود.',fitRelated:'نمای مسیرهای روشن',fitSelected:'بزرگ‌نمایی انتخاب',evolution:'تکامل + روابط مستقیم',directOnly:'فقط روابط مستقیم',connected:'تمام شبکه متصل',scope:'محدوده برجسته‌سازی',upstream:'فرمول‌های پیش‌نیاز',downstream:'فرمول‌های وابسته',conceptDirect:'روابط مفهومی مستقیم',historyRoutes:'مسیرهای تاریخی ثبت‌شده',selectedLabel:'انتخاب‌شده',directCount:'رابطه مستقیم',highlightCount:'رابطه روشن',graphCount:'فرمول روی نقشه',contextNote:'گره‌ها و خطوط کم‌رنگ همچنان روی نقشه‌اند. سبز: تکامل ریاضی · آبی: پیش‌نیاز · طلایی: تاریخی · خاکستری: مفهومی.',mapNote:'بخش‌های رنگی = حوزه‌ها؛ همه معادلات حاضرند. برای خواندن کارت‌های کوچک بزرگ‌نمایی کنید.',noHistory:'برای این انتخاب مسیر تاریخی ثبت نشده است.',historyCaution:'فقط روابط تاریخی ثبت‌شده روشن می‌شوند؛ وابستگی ریاضی اثبات ترتیب کشف نیست.',noHighlight:'با این انتخاب و فیلتر رابطه‌ای برای برجسته‌سازی نیست.',legendUp:'پیش‌نیاز',legendDown:'فرمول وابسته',legendBoth:'هر دو جهت',legendConcept:'مفهومی',legendHistory:'تاریخی',legendPath:'کوتاه‌ترین مسیر',focusCount:'فرمول روشن',context:'زمینه',matchesHint:'نتیجه‌های مطابق جستجو روشن می‌شوند؛ هیچ گره‌ای حذف نمی‌شود.',all:'همه',autoHint:'بازچینی و نمایش کامل نقشه',openInGraph:'برجسته کردن روی نقشه',auto:'مرتب‌سازی خودکار',connectedNote:'حالت شبکه متصل، تمام پیوندهای فعال را در هر دو جهت دنبال می‌کند؛ این یک خط زمانی تاریخی نیست.',yearLabel:'سال ثبت‌شده',pathNote:'کوتاه‌ترین مسیر لزوماً مسیر استخراج یا کشف تاریخی نیست.',noneSelected:'یک فرمول انتخاب کنید',noMatchMap:'نتیجه‌ای یافت نشد؛ نقشه کامل همچنان نمایش داده می‌شود.'});
+function store(k,v){try{localStorage.setItem(k,v)}catch{}}function load(k,d){try{return localStorage.getItem(k)||d}catch{return d}}
+Object.assign(words.en,{eyebrow:'KNOWLEDGE ATLAS / V2.4',foot:'ElectroGraph 2.4 · Recorded dependencies are not necessarily historical discoveries.'});
+Object.assign(words.fa,{eyebrow:'اطلس دانش مهندسی / نسخه ۲٫۴',foot:'الکتروگراف ۲٫۴ · وابستگی ریاضی لزوماً شاهد کشف تاریخی نیست.'});
+let lang=load('eg-lang','fa')==='en'?'en':'fa',theme=load('eg-theme','dark')==='light'?'light':'dark',data,mode='loading',nodes,cats,activeCats=new Set(),activeTypes=new Set(['CONCEPT','DERIVATION','HISTORICAL']),selected=null,tab='graph',layout='overview',path=null,pathMessage='',scale=1,pan={x:0,y:0};
+let domain=null,showEdges=true,panelMode=null,searching=false,scope='evolution',currentFocus=new Set(),mapPositions=new Map();
+const t=k=>words[lang][k]||k, name=n=>n?.[lang]||'', num=n=>new Intl.NumberFormat(lang==='fa'?'fa-IR':'en-US',{useGrouping:false}).format(n);
+function el(tag,cls,txt){let e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e}function se(tag,attrs={},txt){let e=document.createElementNS(SVG,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(txt!==undefined)e.textContent=txt;return e}function button(cls,txt,fn){let e=el('button',cls,txt);e.type='button';e.onclick=fn;return e}function link(url,label){let e=el('a','',label);if(/^https:\/\//.test(url)){e.href=url;e.target='_blank';e.rel='noopener noreferrer'}return e}function option(v,l){let e=el('option','',l);e.value=v;return e}
+function normalize(s){return s.toLowerCase().normalize('NFKC').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/\u200c/g,' ').trim()}
+function match(n){let q=normalize($('search').value);return (q||activeCats.has(n.category))&&(!q||normalize([n.id,n.en,n.fa,n.equation,n.desc_en,n.desc_fa].join(' ')).includes(q))}
+function applyLocale(){document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';document.documentElement.dataset.theme=theme;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));$('lang').textContent=lang==='fa'?'EN':'فارسی';$('theme').textContent=theme==='dark'?'☀':'☾';$('theme').setAttribute('aria-label',t('theme'));$('zoomIn').setAttribute('aria-label',t('zoomIn'));$('zoomOut').setAttribute('aria-label',t('zoomOut'));$('search').placeholder=t('placeholder');$('search').setAttribute('aria-label',t('placeholder'));$('svg').setAttribute('aria-label',t('graph'));$('mode').textContent=t(mode==='neo4j'?'neo4j':mode==='demo'?'demo':mode==='loading'?'loading':'failed');syncFullscreen();syncMotion();$('scope').setAttribute('aria-label',t('scope'));$('scope').replaceChildren(...['evolution','directOnly','connected'].map(k=>option(k,t(k))));$('scope').value=scope;$('sourceFilter').placeholder=t('sourceSearch');$('sourceFilter').setAttribute('aria-label',t('sourceSearch'));$('closeDetail').setAttribute('aria-label',t('close'));$('docs').hidden=!!window.ELECTROGRAPH_DATA;document.title=lang==='fa'?'الکتروگراف | اطلس فرمول‌ها':'ElectroGraph | Formula atlas';if(data){renderFilters();renderSelects();renderAll()}}
+function renderFilters(){let box=$('categories');box.replaceChildren();for(let c of data.categories){let b=button('category'+(domain===c.id?' active':''),'',()=>openDomain(c.id));let dot=el('span','swatch');dot.style.background=c.color;b.append(dot,el('span','',name(c)),el('span','total',num(data.nodes.filter(n=>n.category===c.id).length)));b.setAttribute('aria-pressed',String(domain===c.id));box.append(b)}box=$('types');box.replaceChildren();for(let k of ['CONCEPT','DERIVATION','HISTORICAL']){let l=el('label','type-row'),i=el('input');i.type='checkbox';i.checked=activeTypes.has(k);i.onchange=()=>{i.checked?activeTypes.add(k):activeTypes.delete(k);renderAll()};let dot=el('span','swatch');dot.style.background=k==='HISTORICAL'?'#e5a93f':k==='DERIVATION'?'var(--accent)':'var(--edge)';l.append(i,dot,el('span','',t(k)));box.append(l)}}
+function openDomain(id){domain=domain===id?null:id;activeCats=domain?new Set([domain]):new Set(cats.keys());selected=null;path=null;pathMessage='';tab='graph';panelMode=null;$('search').value='';renderFilters();renderAll()}
+function overview(){domain=null;activeCats=new Set(cats.keys());selected=null;path=null;pathMessage='';tab='graph';panelMode=null;$('search').value='';fit(false);renderFilters();renderAll()}
+function openPanel(mode){panelMode=mode;renderAll()}
+function renderSelects(){for(let [id,def] of [['from','ohm'],['to','buck']]){let x=$(id),v=x.value||def;x.replaceChildren(...[...data.nodes].sort((a,b)=>name(a).localeCompare(name(b),lang)).map(n=>option(n.id,name(n))));x.value=v}let x=$('pathKind'),v=x.value||'all';x.replaceChildren(option('all',t('allTypes')),...['CONCEPT','DERIVATION','HISTORICAL'].map(k=>option(k,t(k))));x.value=v}
+function select(id,showGraph=false){if(!nodes.has(id))return;selected=id;panelMode='formula';tab='graph';domain=null;activeCats=new Set(cats.keys());$('search').value='';path=null;pathMessage='';renderFilters();renderAll()}
+function renderResults(){let found=data.nodes.filter(match).sort((a,b)=>name(a).localeCompare(name(b),lang));$('resultsSection').hidden=!(domain||$('search').value.trim());$('results').replaceChildren(...found.map(n=>button('result'+(n.id===selected?' active':''),name(n),()=>select(n.id))));if(!found.length)$('results').append(el('p','muted',t('none')));$('countN').textContent=num(data.nodes.length);$('countE').textContent=num(data.edges.length);$('countC').textContent=num(data.categories.length)}
+function renderDetail(){let box=$('detail');box.replaceChildren();let n=nodes.get(selected);if(!n){box.append(el('p','muted',t('select')));return}let pill=el('span','pill',name(cats.get(n.category)));pill.style.borderColor=cats.get(n.category).color;let actions=el('div','detail-actions');actions.append(button('btn',t('openInGraph'),()=>select(n.id,true)),button('btn',t('useFrom'),()=>{$('from').value=n.id;openPanel('path')}),button('btn',t('useTo'),()=>{$('to').value=n.id;openPanel('path')}));box.append(pill,el('h2','',name(n)),el('div','formula',n.equation),actions,el('div','small-title',t('condition')),el('p','',n['desc_'+lang]));if(n['derivation_'+lang])box.append(el('div','small-title',t('derivation')),el('p','',n['derivation_'+lang]));box.append(el('div','small-title',t('history')));if(n.year){box.append(el('p','',num(n.year)+' · '+n['person_'+lang]),el('p','muted',n['history_'+lang]),link(n.history_source,t('historyRef')))}else box.append(el('p','muted',t('unknown')));box.append(formulaSources(n));box.append(traceDetails(n.id));box.append(el('div','small-title',t('related')));let edges=data.edges.filter(e=>e.source===n.id||e.target===n.id);for(let e of edges){let out=e.source===n.id,other=nodes.get(out?e.target:e.source);let b=button('neighbor',name(other),()=>select(other.id,true));b.append(el('small','',` · ${t(out?'outgoing':'incoming')} · ${t(e.type)}`));box.append(b);if(e.reference){let a=link(e.reference,t('historyRef'));a.className='edge-reference';box.append(a)}}}
+const osBase='https://openstax.org/books/university-physics-volume-2/pages/';
+const specific={charge:osBase+'5-1-electric-charge',current:osBase+'9-1-electrical-current',voltage:osBase+'7-2-electric-potential-and-potential-difference',ohm:osBase+'9-4-ohms-law',power:osBase+'9-5-electrical-energy-and-power',energy:osBase+'9-5-electrical-energy-and-power',joule:osBase+'9-5-electrical-energy-and-power',resistivity:osBase+'9-key-equations'};
+const historyExtra={ohm:'https://mathshistory.st-andrews.ac.uk/Biographies/Ohm/'};
+function focusedSource(n){return specific[n.id]||null}
+function sourceName(url){if(!url)return t('sourceUnknown');if(url.startsWith(osBase)){let slug=url.slice(osBase.length).replaceAll('-',' ');return 'OpenStax · University Physics 2 · '+slug}if(url.includes('ocw.mit.edu')){let names={'6-002':'6.002 · Circuits and Electronics','6-622':'6.622 · Power Electronics','6-302':'6.302 · Feedback Systems','6-071j':'6.071J · Electronics, Signals and Measurement','res-6-008':'RES.6-008 · Digital Signal Processing'};return 'MIT OCW · '+(Object.entries(names).find(([key])=>url.includes(key))?.[1]||'Course materials')}if(url.includes('allaboutcircuits.com'))return 'All About Circuits · '+(url.includes('alternating-current')?'Alternating Current':'Electronics textbook');if(url.includes('libretexts.org'))return 'Engineering LibreTexts · Fundamentals of Microwave and RF Design (Steer)';if(url.includes('mathshistory.st-andrews.ac.uk'))return 'MacTutor · University of St Andrews · Georg Simon Ohm';if(url.includes('doi.org/'))return 'DOI · '+url.split('doi.org/')[1];if(url.includes('ieee'))return 'IEEE · '+url.split('/').filter(Boolean).at(-1);try{return new URL(url).hostname+' · '+decodeURIComponent(new URL(url).pathname.split('/').filter(Boolean).at(-1)||'')}catch{return url}}
+function sourceLink(url){let a=link(url,sourceName(url)+' ↗');a.className='source-link';a.dir='auto';a.title=url;return a}
+function formulaSources(n){let section=el('section','formula-sources');section.append(el('div','small-title',t('sourceFor')));let items=[[focusedSource(n),'sourceSpecific'],[n.source,'sourceGeneral'],[historyExtra[n.id],'historical'],[n.history_source,'historical']];let seen=new Set();for(let [url,label] of items)if(url&&!seen.has(url)){seen.add(url);section.append(el('small','muted',t(label)),sourceLink(url))}if(!seen.size)section.append(el('p','muted',t('sourceUnknown')));return section}
+function renderSources(){let box=$('sourceList');box.replaceChildren();let groups=new Map(),q=normalize($('sourceFilter').value);function add(url,kind,id,edge){if(!url)return;let key=kind+'|'+url;if(!groups.has(key))groups.set(key,{url,kind,ids:new Set(),edges:[]});let g=groups.get(key);if(id)g.ids.add(id);if(edge){g.ids.add(edge.source);g.ids.add(edge.target);g.edges.push(edge)}}for(let n of data.nodes){add(n.source,'technical',n.id);add(focusedSource(n),'technical',n.id);add(n.history_source,'historical',n.id);add(historyExtra[n.id],'historical',n.id)}for(let e of data.edges)if(e.reference)add(e.reference,'edgeSources',null,e);for(let kind of ['technical','historical','edgeSources']){let items=[...groups.values()].filter(g=>g.kind===kind&&(!q||normalize([g.url,sourceName(g.url),...[...g.ids].map(id=>{let n=nodes.get(id);return [n?.fa,n?.en,n?.equation].join(' ')})].join(' ')).includes(q)));if(!items.length)continue;let section=el('section','source-group');section.append(el('h3','',t(kind)));for(let g of items.sort((a,b)=>sourceName(a.url).localeCompare(sourceName(b.url)))){let card=el('article','source-card'),header=el('div','source-heading');header.append(sourceLink(g.url),el('span','pill',num(g.ids.size)+' '+t('sourceCount')));card.append(header);let details=el('details','source-formulas'),summary=el('summary','',t('related'));details.append(summary);let chips=el('div','source-chips');for(let id of [...g.ids].sort((a,b)=>name(nodes.get(a)).localeCompare(name(nodes.get(b)),lang)))chips.append(button('btn',name(nodes.get(id)),()=>select(id,true)));details.append(chips);for(let e of g.edges)details.append(el('p','muted',name(nodes.get(e.source))+' → '+name(nodes.get(e.target))));card.append(details);section.append(card)}box.append(section)}if(!box.childElementCount)box.append(el('p','muted',t('sourceEmpty')))}
+function renderTimeline(){let box=$('timelineView');box.replaceChildren(el('p','muted',t('timelineIntro')));let list=data.nodes.filter(n=>n.year&&match(n)).sort((a,b)=>a.year-b.year);for(let n of list){let b=button('timeline-card','',()=>select(n.id));b.append(el('strong','',num(n.year)),el('span','',name(n)),el('div','muted',n['person_'+lang]),el('p','',n['history_'+lang]));let wrap=el('div','timeline-entry');wrap.append(b);if(n.history_source)wrap.append(sourceLink(n.history_source));box.append(wrap)}if(!list.length)box.append(el('p','muted',t('none')))}
+function renderLibrary(){let box=$('libraryView');box.replaceChildren();let grid=el('div','library-grid');for(let n of data.nodes.filter(match).sort((a,b)=>name(a).localeCompare(name(b),lang))){let b=button('library-card','',()=>select(n.id));b.append(el('strong','',name(n)),el('div','formula',n.equation),el('div','muted',name(cats.get(n.category))));let wrap=el('div','library-entry');wrap.append(b);if(n.source)wrap.append(sourceLink(focusedSource(n)||n.source));grid.append(wrap)}box.append(grid);if(!grid.childElementCount)box.append(el('p','muted',t('none')))}
+const CX=500,CY=350,icons=['Ω','C','∿','A','β','Φ','⚡','01','ƒ','λ','Σ','Δ'];
+function updateTransform(){let x=renderBox?renderBox.x+renderBox.w/2:CX,y=renderBox?renderBox.y+renderBox.h/2:CY;$('viewport').setAttribute('transform',`translate(${pan.x} ${pan.y}) translate(${x} ${y}) scale(${scale}) translate(${-x} ${-y})`)}
+function graphText(g,x,y,text,cls,attrs={}){g.append(se('text',{x,y,'text-anchor':'middle',class:cls,...attrs},text))}
+// Even vertical spacing on each half of an ellipse prevents label collisions.
+// Responsive collision-free ellipse. Try several aspect ratios and phase offsets,
+// choose the candidate with the largest scale in the actual canvas.
+let frame={x:0,y:0,w:1000,h:700}, motion=load('eg-motion','auto'), animationId=0, rendered=new Map(), renderBox=null, previousScene='', edgeRecords=[], cardRecords=[];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+function motionEnabled(){return motion==='on'||(motion==='auto'&&!reduced.matches)}
+function canvasRatio(){let b=$('svg').getBoundingClientRect();return b.width>0&&b.height>0?Math.max(.35,Math.min(4,b.width/b.height)):1.4}
+function boundsFor(points,withHub=true){let p=[...points.values()];if(withHub||!p.length)p.push({x:CX,y:CY});let minX=Math.min(...p.map(a=>a.x-116)),maxX=Math.max(...p.map(a=>a.x+116)),minY=Math.min(...p.map(a=>a.y-47)),maxY=Math.max(...p.map(a=>a.y+47));if(withHub){minY=Math.min(minY,CY-112);maxY=Math.max(maxY,CY+112)}return{x:minX-18,y:minY-18,w:maxX-minX+36,h:maxY-minY+36}}
+function fitBox(b){let ratio=canvasRatio(),w=Math.max(b.w,b.h*ratio),h=w/ratio;return{x:b.x+(b.w-w)/2,y:b.y+(b.h-h)/2,w,h}}
+function orbit(list){let best=new Map(),bestScore=Infinity,n=list.length;if(!n)return best;let ratio=canvasRatio();for(let shape of [.45,.65,.85,1.05,1.3,1.6,2,2.5,3.2])for(let phase of [0,.25,.5,.75]){let pts=list.map((_,i)=>{let a=-Math.PI/2+2*Math.PI*(i+phase)/n;return{x:shape*Math.cos(a),y:Math.sin(a)}}),r=0;for(let i=0;i<n;i++){let a=pts[i];r=Math.max(r,1/Math.max(Math.abs(a.x)/214,Math.abs(a.y)/142));for(let j=0;j<i;j++){let b=pts[j];r=Math.max(r,1/Math.max(Math.abs(a.x-b.x)/218,Math.abs(a.y-b.y)/84))}}let m=new Map(list.map((v,i)=>[v.id,{x:CX+pts[i].x*r,y:CY+pts[i].y*r}])),b=boundsFor(m),score=Math.max(b.w/ratio,b.h);if(score<bestScore){bestScore=score;best=m}}
+// Dense views may use two curved banks rather than a single perimeter.
+if(n>=10){let left=Math.ceil(n/2),right=n-left;let m=new Map(list.map((v,i)=>{let side=i<left?-1:1,k=i<left?i:i-left,count=i<left?left:right,y=(k-(count-1)/2)*84,x=side*(218+68*Math.sqrt(Math.max(0,1-(y/Math.max(1,count*45))**2)));return[v.id,{x:CX+x,y:CY+y}]})),b=boundsFor(m),score=Math.max(b.w/ratio,b.h);if(score<bestScore){bestScore=score;best=m}}
+if(n>=8&&ratio<.85){let upper=Math.ceil(n/2),lower=n-upper,m=new Map(list.map((v,i)=>{let side=i<upper?-1:1,k=i<upper?i:i-upper,row=Math.floor(k/2),col=k%2;return[v.id,{x:CX+(col?116:-116),y:CY+side*(154+row*84)}]})),b=boundsFor(m),score=Math.max(b.w/ratio,b.h);if(score<bestScore){bestScore=score;best=m}}
+return best}
+function pathPositions(list){let best=new Map(),score=Infinity,n=list.length,ratio=canvasRatio();for(let cols=1;cols<=n;cols++){let rows=Math.ceil(n/cols),w=(cols-1)*242,h=(rows-1)*112,m=new Map(list.map((v,i)=>{let row=Math.floor(i/cols),col=i%cols;return[v.id,{x:CX-w/2+(row%2?cols-1-col:col)*242,y:CY-h/2+row*112}]})),b=boundsFor(m,false),q=Math.max(b.w/ratio,b.h);if(q<score){score=q;best=m}}return best}
+function rings(g){g.append(se('circle',{cx:CX,cy:CY,r:180,fill:'url(#halo)'}));for(let r of [125,220,300])g.append(se('circle',{cx:CX,cy:CY,r,class:'ring'}))}
+function hub(g,title,sub,eq,color){g.append(se('circle',{cx:CX,cy:CY,r:92,fill:'var(--surface)',stroke:color||'var(--accent)','stroke-width':1.5}));graphText(g,CX,CY-35,t('hub'),'hub-mark');graphText(g,CX,CY-4,short(title,23),'hub-title');graphText(g,CX,CY+24,short(eq||sub,24),eq?'hub-big':'hub-sub',eq?{'font-size':20,style:'font-size:20px;direction:ltr;unicode-bidi:isolate'}:{});if(eq)graphText(g,CX,CY+49,sub,'hub-sub')}
+function short(s,n){return [...String(s||'')].length>n?[...s].slice(0,n-1).join('')+'…':s}
+function card(g,item,p,opts={}){let {color='var(--accent)',subtitle='',equation='',icon='',step='',action,domainCard=false}=opts;let w=domainCard?192:188,h=domainCard?65:48;let n=se('g',{class:'node',transform:`translate(${p.x} ${p.y})`,tabindex:0,role:'button','aria-label':name(item)+' '+(equation||subtitle),'data-id':item.id});n.append(se('rect',{x:-w/2,y:-h/2,width:w,height:h,rx:11,class:'card'}),se('rect',{x:-w/2+1,y:-h/2+6,width:4,height:h-12,rx:2,fill:color}));if(domainCard){graphText(n,-69,5,icon,'domain-icon',{fill:color});graphText(n,11,-4,short(name(item),24),'card-title',{'font-size':12,style:'font-size:12px'});graphText(n,11,15,subtitle,'card-sub')}else{graphText(n,0,-5,short(name(item),24),'card-title');graphText(n,0,13,short(equation||subtitle,28),'card-equation');if(step){n.append(se('circle',{cx:-84,cy:-19,r:10,fill:color,stroke:'var(--surface)'}));graphText(n,-84,-15,step,'card-sub',{style:'fill:#08111e;font-weight:bold'})}}n.append(se('title',{},name(item)+' — '+(equation||subtitle)));n.addEventListener('click',e=>{e.stopPropagation();action()});n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}});n.addEventListener('pointerenter',e=>{let tip=$('tooltip');tip.textContent=name(item)+' · '+(equation||subtitle);tip.hidden=false;moveTip(e)});n.addEventListener('pointermove',moveTip);n.addEventListener('pointerleave',()=>{$('tooltip').hidden=true});g.append(n);return n}
+function borderPoint(a,b,hw,hh){let dx=b.x-a.x,dy=b.y-a.y,ratio=1/Math.max(Math.abs(dx)/(hw||1),Math.abs(dy)/(hh||1),.0001);return {x:a.x+dx*ratio,y:a.y+dy*ratio}}
+function edgeGeometry(a,b,hubA=false,hubB=false,curve=0){let circlePoint=(u,v,r)=>{let d=Math.hypot(v.x-u.x,v.y-u.y)||1;return{x:u.x+(v.x-u.x)*r/d,y:u.y+(v.y-u.y)*r/d}};let p=hubA?circlePoint(a,b,94):borderPoint(a,b,94,24),q=hubB?circlePoint(b,a,98):borderPoint(b,a,98,27);let dx=q.x-p.x,dy=q.y-p.y;return `M${p.x},${p.y} Q${(p.x+q.x)/2-dy*curve},${(p.y+q.y)/2+dx*curve} ${q.x},${q.y}`}
+function addEdge(g,a,b,type,extra='',hubA=false,hubB=false,curve=0,color=''){let attrs=type==='spoke'?{class:'spoke',stroke:color}:type==='aggregate'?{class:'edge aggregate'}:{class:'edge '+type+' '+extra,'marker-end':'url(#arrow)'};let e=se('path',attrs);g.append(e);edgeRecords.push({e,a,b,type,hubA,hubB,curve})}
+function addCard(g,item,p,opts){let e=card(g,item,p,opts);cardRecords.push({e,id:item.id,p});e.addEventListener('pointerenter',()=>highlight(item.id));e.addEventListener('pointerleave',()=>highlight(null));e.addEventListener('focus',()=>highlight(item.id));e.addEventListener('blur',()=>highlight(null))}
+function highlight(id){let connected=new Set([id]);for(let r of edgeRecords)if(r.a===id||r.b===id){connected.add(r.a);connected.add(r.b)}let relevant=id&&edgeRecords.some(r=>r.a===id||r.b===id);for(let r of edgeRecords)r.e.classList.toggle('dimmed',!!relevant&&r.a!==id&&r.b!==id);for(let r of cardRecords)r.e.classList.toggle('dimmed',!!relevant&&!connected.has(r.id))}
+function setBox(b){renderBox=b;$('svg').setAttribute('viewBox',`${b.x} ${b.y} ${b.w} ${b.h}`)}
+// Keep every formula in a stable, circular domain sector. All paths use the same coordinates.
+// Measure full labels using the actual SVG font metrics. The invisible hit area
+// provides a convenient click target; no visible frame or background is drawn.
+const NH=42;
+let labelMetrics=new Map(), metricsLocale='';
+function measureLabels(){
+ const group=se('g',{visibility:'hidden','pointer-events':'none'});$('svg').append(group);
+ const title=se('text',{class:'atlas-title','text-anchor':'middle'}),eq=se('text',{class:'atlas-equation','text-anchor':'middle',direction:'ltr'});group.classList.add('atlas-node');group.append(title,eq);
+ labelMetrics=new Map();
+ for(const n of data.nodes){title.textContent=name(n);eq.textContent=n.equation;let w=Math.max(title.getComputedTextLength(),eq.getComputedTextLength());labelMetrics.set(n.id,{w:Math.max(45,Math.ceil(w)+18),h:NH});}
+ group.remove();metricsLocale=lang;
+}
+function metric(id){return labelMetrics.get(id)||{w:120,h:NH}}
+function nodeBounds(points,ids=points.keys()){let x=Infinity,y=Infinity,r=-Infinity,b=-Infinity;for(let id of ids){let p=points.get(id);if(!p)continue;let m=metric(id);x=Math.min(x,p.x-m.w/2);r=Math.max(r,p.x+m.w/2);y=Math.min(y,p.y-m.h/2);b=Math.max(b,p.y+m.h/2)}return{x,y,w:r-x,h:b-y};}
+function sectorMap(){
+ const ratio=canvasRatio(),groups=[...data.categories].sort((a,b)=>a.order-b.order).map(c=>({c,items:data.nodes.filter(n=>n.category===c.id)}));
+ const total=groups.reduce((a,g)=>a+g.items.length+3,0);let angle=-Math.PI/2;
+ for(const g of groups){g.a=angle;angle+=2*Math.PI*(g.items.length+3)/total;g.b=angle;}
+ let best;
+ for(const rings of [4,5,6,7])for(const shape of [.85,1.1,1.35,1.65,2,2.4]){
+  const radii=Array.from({length:rings},(_,i)=>1.15+i*.60),sum=radii.reduce((a,b)=>a+b,0),raw=[];
+  for(const g of groups){let counts=radii.map(r=>Math.floor(g.items.length*r/sum)),left=g.items.length-counts.reduce((a,b)=>a+b,0);let priorities=radii.map((r,i)=>[i,g.items.length*r/sum-counts[i]]).sort((a,b)=>b[1]-a[1]);for(let j=0;j<left;j++)counts[priorities[j][0]]++;
+   let at=0;counts.forEach((count,i)=>{for(let k=0;k<count;k++){let a=g.a+.035+(g.b-g.a-.07)*(k+.5)/count;raw.push({id:g.items[at++].id,x:shape*radii[i]*Math.cos(a),y:radii[i]*Math.sin(a)})}});
+  }
+  let unit=1;for(let i=0;i<raw.length;i++)for(let j=0;j<i;j++)unit=Math.max(unit,1/Math.max(Math.abs(raw[i].x-raw[j].x)/((metric(raw[i].id).w+metric(raw[j].id).w)/2+12),Math.abs(raw[i].y-raw[j].y)/(NH+12),1e-8));
+  const outer=radii.at(-1)*unit,rx=shape*outer,ry=outer,pad=Math.max(...[...labelMetrics.values()].map(m=>m.w/2))+25,w=2*(rx+pad+60),h=2*(ry+100),score=Math.max(w/ratio,h);
+  if(!best||score<best.score)best={score,groups,shape,unit,radii,rx,ry,pad,pos:new Map(raw.map(n=>[n.id,{x:n.x*unit,y:n.y*unit}]))};
+ }
+ return best;
+}
+function ellipsePoint(rx,ry,a){return{x:rx*Math.cos(a),y:ry*Math.sin(a)}}
+function wedge(rx,ry,ix,iy,a,b){let p=ellipsePoint(rx,ry,a),q=ellipsePoint(rx,ry,b),r=ellipsePoint(ix,iy,b),s=ellipsePoint(ix,iy,a);return `M${p.x},${p.y} A${rx},${ry} 0 0 1 ${q.x},${q.y} L${r.x},${r.y} A${ix},${iy} 0 0 0 ${s.x},${s.y} Z`}
+function edgeKey(e){return e.source+'|'+e.target+'|'+e.type}
+function traverse(id,edges,reverse=false,both=false){let adj=new Map(),add=(a,b,e)=>{if(!adj.has(a))adj.set(a,[]);adj.get(a).push([b,e])};for(const e of edges){add(reverse?e.target:e.source,reverse?e.source:e.target,e);if(both)add(e.target,e.source,e)}let levels=new Map([[id,0]]),keys=new Set(),queue=[id];for(let i=0;i<queue.length;i++){let a=queue[i];for(let [b,e] of adj.get(a)||[]){keys.add(edgeKey(e));if(!levels.has(b)){levels.set(b,levels.get(a)+1);queue.push(b)}}}return{levels,keys}}
+function traces(id){let edges=data.edges.filter(e=>activeTypes.has(e.type)),math=edges.filter(e=>e.type==='DERIVATION'),hist=edges.filter(e=>e.type==='HISTORICAL');return{direct:edges.filter(e=>e.source===id||e.target===id),up:traverse(id,math,true),down:traverse(id,math),histUp:traverse(id,hist,true),histDown:traverse(id,hist),network:traverse(id,edges,false,true)}}
+function traceDetails(id){let tr=traces(id),section=el('section','trace-detail');section.append(el('p','muted',t('historyCaution')));for(let [label,levels] of [['upstream',tr.up.levels],['downstream',tr.down.levels],['historyRoutes',new Map([...tr.histUp.levels,...tr.histDown.levels])]]){let entries=[...levels].filter(([key])=>key!==id).sort((a,b)=>a[1]-b[1]);let d=el('details','trace-list');d.append(el('summary','',t(label)+' · '+num(entries.length)));for(let [key,depth] of entries){let n=nodes.get(key),b=button('neighbor',name(n),()=>select(key,true));b.append(el('small','',num(depth)+' '+t('pathCount')+(n.year?' · '+num(n.year):'')));d.append(b)}if(!entries.length)d.append(el('p','muted',t(label==='historyRoutes'?'noHistory':'none')));if(label==='historyRoutes'){let keys=new Set([...tr.histUp.keys,...tr.histDown.keys]);for(let e of data.edges)if(keys.has(edgeKey(e))&&e.reference){d.append(el('p','muted',name(nodes.get(e.source))+' → '+name(nodes.get(e.target))),sourceLink(e.reference))}}section.append(d)}return section}
+function mapFocus(){let ids=new Set(),keys=new Map(),direct=0,search=$('search').value.trim();const add=(key,kind)=>{if(keys.has(key)&&keys.get(key)!==kind&&['up','down'].includes(keys.get(key))&&['up','down'].includes(kind))keys.set(key,'both');else keys.set(key,kind)};
+ if(path){for(let id of path.nodes)ids.add(id);for(let e of path.edges)keys.set(edgeKey(e),'route');}
+ else if(selected){ids.add(selected);let tr=traces(selected);direct=tr.direct.length;for(let e of tr.direct)add(edgeKey(e),e.type==='HISTORICAL'?'history':e.type==='CONCEPT'?'concept':e.target===selected?'up':'down');if(scope==='evolution'){for(let k of tr.up.keys)add(k,'up');for(let k of tr.down.keys)add(k,'down');for(let k of [...tr.histUp.keys,...tr.histDown.keys])add(k,'history')}else if(scope==='connected'){for(let e of data.edges)if(tr.network.keys.has(edgeKey(e))&&!keys.has(edgeKey(e)))add(edgeKey(e),e.type==='HISTORICAL'?'history':e.type==='CONCEPT'?'concept':'both')}
+  for(let e of data.edges)if(keys.has(edgeKey(e))){ids.add(e.source);ids.add(e.target)}
+ }else if(search||domain){for(let n of data.nodes)if(match(n))ids.add(n.id);for(let e of data.edges)if(activeTypes.has(e.type)&&ids.has(e.source)&&ids.has(e.target))keys.set(edgeKey(e),e.type==='HISTORICAL'?'history':e.type==='CONCEPT'?'concept':'both')}
+ return {ids,keys,direct,active:!!(path||selected||search||domain)};
+}
+function mapCard(g,n,p,state){let cat=cats.get(n.category),c=se('g',{class:'node atlas-node '+state,transform:`translate(${p.x} ${p.y})`,tabindex:0,role:'button','aria-label':name(n)+' '+n.equation,'aria-pressed':String(selected===n.id),'data-id':n.id});
+ const m=metric(n.id);c.style.setProperty('--node-color',cat.color);
+ c.append(se('rect',{x:-m.w/2,y:-m.h/2,width:m.w,height:m.h,class:'node-hit',fill:'transparent','pointer-events':'all'}));
+ graphText(c,0,-8,name(n),'atlas-title');graphText(c,0,10,n.equation,'atlas-equation',{direction:'ltr'});
+ c.append(se('circle',{cx:0,cy:18,r:1.9,class:'node-dot',fill:cat.color}));c.append(se('title',{},name(n)+' — '+n.equation));c.onclick=e=>{e.stopPropagation();select(n.id,true)};c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select(n.id,true)}};c.onpointerenter=e=>{let tip=$('tooltip');tip.textContent=name(n)+' · '+n.equation;tip.hidden=false;moveTip(e)};c.onpointermove=moveTip;c.onpointerleave=()=>{$('tooltip').hidden=true};g.append(c);return c}
+function mapEdge(a,b,curve,from,to){let A=metric(from),B=metric(to),p=borderPoint(a,b,A.w/2,A.h/2),q=borderPoint(b,a,B.w/2+3,B.h/2+2),dx=q.x-p.x,dy=q.y-p.y;return `M${p.x},${p.y} Q${(p.x+q.x)/2-dy*curve},${(p.y+q.y)/2+dx*curve} ${q.x},${q.y}`}
+function fitSubset(ids){let points=[...ids].filter(id=>mapPositions.has(id));if(!points.length||!renderBox)return;let b=nodeBounds(mapPositions,points),minX=b.x-35,maxX=b.x+b.w+35,minY=b.y-35,maxY=b.y+b.h+35;scale=Math.min(20,Math.max(1,Math.min(renderBox.w/(maxX-minX),renderBox.h/(maxY-minY))));let cx=renderBox.x+renderBox.w/2,cy=renderBox.y+renderBox.h/2;pan={x:scale*(cx-(minX+maxX)/2),y:scale*(cy-(minY+maxY)/2)};updateTransform()}
+let mapCache=null,mapCacheRatio=0;
+function renderGraph(){cancelAnimationFrame(animationId);let g=$('viewport');g.replaceChildren();$('tooltip').hidden=true;let ratio=canvasRatio();if(metricsLocale!==lang||!labelMetrics.size){measureLabels();mapCache=null}if(!mapCache||Math.abs(ratio-mapCacheRatio)>.16){mapCache=sectorMap();mapCacheRatio=ratio}let m=mapCache,focus=mapFocus(),pos=m.pos;currentFocus=focus.ids;mapPositions=pos;
+ const target=fitBox({x:-m.rx-m.pad-90,y:-m.ry-110,w:2*(m.rx+m.pad+90),h:2*(m.ry+110)});let base=g.appendChild(se('g',{class:'atlas-sectors'}));
+ for(let group of m.groups){let {c,a,b}=group,mid=(a+b)/2,dim=focus.active&&!group.items.some(n=>focus.ids.has(n.id));base.append(se('path',{d:wedge(m.rx+m.pad,m.ry+44,m.shape*m.unit*.75,m.unit*.75,a+.012,b-.012),fill:c.color,stroke:c.color,'stroke-width':1,class:'sector-shape'+(dim?' sector-dim':'')}));let pt=ellipsePoint(m.rx+m.pad+28,m.ry+68,mid);let label=se('text',{x:pt.x,y:pt.y,'text-anchor':'middle','dominant-baseline':'middle',class:'sector-label',fill:c.color,style:'--sector-color:'+c.color},name(c));base.append(label)}
+ const edgeLayer=g.appendChild(se('g',{class:'atlas-edges'})),nodeLayer=g.appendChild(se('g',{class:'atlas-nodes'})),edges=[],cards=[];
+ let allEdges=data.edges.filter(e=>activeTypes.has(e.type)||(path&&focus.keys.has(edgeKey(e))));allEdges.sort((a,b)=>Number(focus.keys.has(edgeKey(a)))-Number(focus.keys.has(edgeKey(b))));
+ for(let [i,e] of allEdges.entries()){let kind=focus.keys.get(edgeKey(e)),isContext=!kind;if(isContext&&!showEdges)continue;let cls='atlas-edge '+(kind?'lit '+kind:'context '+e.type);let a=se('path',{class:cls,'marker-end':kind?'url(#arrow)':'none','data-source':e.source,'data-target':e.target,'data-type':e.type});a.append(se('title',{},name(nodes.get(e.source))+' → '+name(nodes.get(e.target))+' · '+t(e.type)));edgeLayer.append(a);edges.push({e:a,from:e.source,to:e.target,curve:(i%3-1)*.055})}
+ let ordered=[...data.nodes].sort((a,b)=>Number(focus.ids.has(a.id))-Number(focus.ids.has(b.id)));for(let n of ordered){let state=selected===n.id?'chosen':focus.ids.has(n.id)?'lit':focus.active?'faded':'normal';let c=mapCard(nodeLayer,n,pos.get(n.id),state);cards.push({id:n.id,e:c})}
+ const hubLayer=g.appendChild(se('g',{class:'atlas-hub','pointer-events':'none'}));let h=se('circle',{r:Math.max(35,Math.min(72,m.unit*.48)),fill:'var(--surface)',stroke:'var(--border)'});hubLayer.append(h);graphText(hubLayer,0,-3,num(data.nodes.length),'atlas-hub-count');graphText(hubLayer,0,15,t('formulas'),'atlas-hub-caption');
+ $('fitRelated').disabled=!focus.ids.size;$('fitSelected').disabled=!selected;$('scope').disabled=!selected||!!path;$('layout').textContent=t(showEdges?'allEdges':'hideEdges');$('layout').setAttribute('aria-pressed',String(showEdges));
+ $('mapSelection').textContent=(selected?name(nodes.get(selected))+' · '+nodes.get(selected).equation+' | ':'')+num(data.nodes.length)+' '+t('graphCount')+(focus.active?' · '+num(focus.ids.size)+' '+t('focusCount')+' · '+num(focus.keys.size)+' '+t('highlightCount')+(selected&&!path?' · '+num(focus.direct)+' '+t('directCount'):''):'');
+ $('graphNote').textContent=path?t('pathNote'):selected?(scope==='connected'?t('connectedNote'):focus.keys.size?t('contextNote'):t('noHighlight')):focus.active?(focus.ids.size?t('matchesHint'):t('noMatchMap')):t('mapNote');
+ const old=rendered,oldBox=renderBox||target,from=new Map([...pos].map(([id,p])=>[id,old.get(id)||p]));let changed=Math.abs(oldBox.w-target.w)>1||Math.abs(oldBox.h-target.h)>1||[...pos].some(([id,p])=>Math.hypot(p.x-from.get(id).x,p.y-from.get(id).y)>1);function draw(f){let k=1-Math.pow(1-f,3),points=new Map();for(let [id,p] of pos){let a=from.get(id);points.set(id,{x:a.x+(p.x-a.x)*k,y:a.y+(p.y-a.y)*k})}rendered=points;let b={};for(let key of ['x','y','w','h'])b[key]=oldBox[key]+(target[key]-oldBox[key])*k;setBox(b);updateTransform();for(let c of cards){let p=points.get(c.id);c.e.setAttribute('transform',`translate(${p.x} ${p.y})`)}for(let r of edges)r.e.setAttribute('d',mapEdge(points.get(r.from),points.get(r.to),r.curve,r.from,r.to));base.style.opacity=String(.5+.5*k)}
+ if(motionEnabled()&&changed&&old.size){let time=performance.now();function tick(now){let f=Math.min(1,(now-time)/450);draw(f);if(f<1)animationId=requestAnimationFrame(tick)}draw(0);animationId=requestAnimationFrame(tick)}else draw(1);
+ if(motionEnabled()&&focus.active&&g.animate){for(let e of edges.filter(r=>r.e.classList.contains('lit')))e.e.animate([{opacity:.12},{opacity:1}],{duration:420,easing:'ease-out'});for(let c of cards.filter(r=>r.e.classList.contains('chosen')))c.e.querySelector('.node-dot').animate([{opacity:.2},{opacity:1}],{duration:500})}
+}
+function moveTip(e){let box=$('graphView').getBoundingClientRect(),tip=$('tooltip');tip.style.left=Math.max(5,Math.min(e.clientX-box.left+10,box.width-tip.offsetWidth-5))+'px';tip.style.top=Math.max(5,e.clientY-box.top+12)+'px'}
+function renderPath(){let box=$('pathResult');box.replaceChildren();if(pathMessage){box.append(el('p','muted',t(pathMessage)));return}if(!path)return;box.append(el('strong','',num(path.edges.length)+' '+t('pathCount')));path.nodes.forEach((id,i)=>{if(i){let e=path.edges[i-1];box.append(el('div','path-relation',(e.source===path.nodes[i-1]?'↓ ':'↑ ')+t(e.type)))}box.append(button('path-item',name(nodes.get(id)),()=>{selected=id;panelMode='formula';tab='graph';renderAll()}))})}
+function renderAll(){document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));$('graphView').hidden=tab!=='graph';$('graphControls').hidden=tab!=='graph';$('timelineView').hidden=tab!=='timeline';$('libraryView').hidden=tab!=='library';$('sourcesView').hidden=tab!=='sources';$('viewTitle').textContent=t(tab==='graph'?'graph':tab);$('viewHint').textContent=t(tab==='graph'?(path?'pathGraphHint':'overviewHint'):tab==='timeline'?'timeHint':tab==='sources'?'sourcesHint':'libHint');$('crumb').textContent=t('hub');$('back').hidden=false;$('back').textContent=t('overview');$('layout').hidden=false;$('detailPanel').hidden=!panelMode;$('workspace').classList.toggle('with-detail',!!panelMode);$('detail').hidden=panelMode!=='formula';$('pathForm').hidden=panelMode!=='path';$('detailTitle').textContent=t(panelMode==='path'?'pathTitle':'inspector');$('openPath').classList.toggle('active',panelMode==='path');renderResults();if(panelMode==='formula')renderDetail();renderPath();if(tab==='graph')renderGraph();else if(tab==='timeline')renderTimeline();else if(tab==='sources')renderSources();else renderLibrary()}
+function localPath(start,end,directed,kind){let adj=new Map();function add(a,b,e){let x=adj.get(a)||[];x.push([b,e]);adj.set(a,x)}for(let e of data.edges){if(kind!=='all'&&e.type!==kind)continue;add(e.source,e.target,e);if(!directed)add(e.target,e.source,e)}let q=[[start,[start],[]]],seen=new Set([start]);for(let i=0;i<q.length;i++){let [a,p,es]=q[i];if(a===end)return{nodes:p,edges:es};if(es.length>=20)continue;for(let [b,e] of adj.get(a)||[])if(!seen.has(b)){seen.add(b);q.push([b,[...p,b],[...es,e]])}}return{nodes:[],edges:[]}}
+async function findPath(){let start=$('from').value,end=$('to').value,directed=$('directed').checked,kind=$('pathKind').value;let b=$('findPath');b.disabled=true;try{let p;if(window.ELECTROGRAPH_DATA)p=localPath(start,end,directed,kind);else{let res=await fetch('/api/path?'+new URLSearchParams({start,end,directed,kind}));if(!res.ok)throw Error(res.status);p=await res.json()}path=p.nodes.length?p:null;pathMessage=path?'':'noPath';if(path){selected=start;tab='graph';$('search').value='';panelMode='path';fit(false)}renderAll()}catch(e){path=null;pathMessage='pathError';renderAll()}finally{b.disabled=false}}
+function syncMotion(){$('motion').textContent=t(motionEnabled()?'motionOn':'motionOff');$('motion').setAttribute('aria-pressed',String(motionEnabled()));$('motion').title=t('motionHint');$('autoArrange').title=t('autoHint')}
+function fit(redraw=true){scale=1;pan={x:0,y:0};if(redraw)updateTransform()}
+function zoom(f){let old=scale;scale=Math.max(.45,Math.min(20,scale*f));updateTransform()}
+function point(e){let p=$('svg').createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform($('svg').getScreenCTM().inverse())}
+function bind(){document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;renderAll()});$('lang').onclick=()=>{lang=lang==='fa'?'en':'fa';store('eg-lang',lang);applyLocale()};$('theme').onclick=()=>{theme=theme==='dark'?'light':'dark';store('eg-theme',theme);applyLocale()};$('search').oninput=()=>{path=null;pathMessage='';selected=null;domain=null;activeCats=new Set(cats.keys());if(panelMode==='formula')panelMode=null;renderFilters();renderAll()};$('resetCat').onclick=overview;$('back').onclick=overview;$('layout').onclick=()=>{showEdges=!showEdges;renderAll()};$('openPath').onclick=()=>openPanel('path');$('closeDetail').onclick=()=>{panelMode=null;renderAll()};$('full').onclick=toggleGraphFullscreen;$('appFull').onclick=toggleAppFullscreen;document.addEventListener('fullscreenchange',syncFullscreen);document.addEventListener('keydown',fullscreenKeys);$('fit').onclick=()=>fit();$('autoArrange').onclick=()=>{fit(false);renderGraph()};$('fitRelated').onclick=()=>fitSubset(currentFocus);$('fitSelected').onclick=()=>{if(selected)fitSubset(new Set([selected]))};$('scope').onchange=()=>{scope=$('scope').value;renderAll()};$('motion').onclick=()=>{motion=motionEnabled()?'off':'on';store('eg-motion',motion);syncMotion();renderGraph()};$('sourceFilter').oninput=renderSources;let sizeTimer;let observer=new ResizeObserver(()=>{clearTimeout(sizeTimer);sizeTimer=setTimeout(()=>{if(tab==='graph'&&data){renderGraph()}},100)});observer.observe($('svg'));$('zoomIn').onclick=()=>zoom(1.2);$('zoomOut').onclick=()=>zoom(1/1.2);$('findPath').onclick=findPath;$('clearPath').onclick=()=>{path=null;selected=null;pathMessage='';renderAll()};$('export').onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));let a=el('a');a.href=url;a.download='electrograph.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};let svg=$('svg'),drag=null;svg.addEventListener('wheel',e=>{e.preventDefault();let p=point(e),old=scale;zoom(Math.exp(-e.deltaY*.0015));let cx=renderBox.x+renderBox.w/2,cy=renderBox.y+renderBox.h/2;pan.x=p.x-cx-(p.x-cx-pan.x)*scale/old;pan.y=p.y-cy-(p.y-cy-pan.y)*scale/old;updateTransform()},{passive:false});svg.addEventListener('pointerdown',e=>{if(e.target.closest('.node'))return;drag=point(e);svg.setPointerCapture(e.pointerId)});svg.addEventListener('pointermove',e=>{if(!drag)return;let p=point(e);pan.x+=p.x-drag.x;pan.y+=p.y-drag.y;drag=p;updateTransform()});for(let ev of ['pointerup','pointercancel','lostpointercapture'])svg.addEventListener(ev,()=>drag=null)}
+
+Object.assign(words.en,{graphFull:'Fullscreen graph',exitGraphFull:'Exit graph fullscreen',appFull:'Fullscreen app',exitAppFull:'Exit fullscreen',fullTip:'F — toggle graph fullscreen · Esc — exit',fullFallback:'Expanded view · browser fullscreen unavailable. Press Esc to exit.',appFallback:'Browser fullscreen unavailable. Press F11 to use browser fullscreen.'});
+Object.assign(words.fa,{graphFull:'تمام‌صفحه گراف',exitGraphFull:'خروج از تمام‌صفحه گراف',appFull:'تمام‌صفحه برنامه',exitAppFull:'خروج از تمام‌صفحه',fullTip:'کلید F برای تمام‌صفحه گراف؛ Esc برای خروج',fullFallback:'نمای گسترده؛ تمام‌صفحه مرورگر در دسترس نیست. برای خروج Esc را بزنید.',appFallback:'تمام‌صفحه مرورگر در دسترس نیست. از کلید F11 استفاده کنید.'});
+const graphCenter=()=>document.querySelector('.center');
+let appFullNotice=false;
+function graphIsFull(){return document.fullscreenElement===graphCenter()||graphCenter().classList.contains('expanded-graph')}
+function syncFullscreen(){
+ const g=graphIsFull(),a=document.fullscreenElement===document.documentElement;
+ for(const [id,txt,active] of [['full',g?'exitGraphFull':'graphFull',g],['appFull',a?'exitAppFull':'appFull',a]]){
+  const b=$(id);$(id+'Text').textContent=t(txt);b.setAttribute('aria-label',t(txt));b.setAttribute('aria-pressed',String(active));b.classList.toggle('active',active);b.title=id==='full'?t('fullTip'):t(txt);
+ }
+ $('fullIcon').textContent=g?'↙':'⛶';
+ const fallback=graphCenter().classList.contains('expanded-graph');
+ $('fullStatus').hidden=!(fallback||appFullNotice);$('fullStatus').textContent=t(fallback?'fullFallback':'appFallback');
+ document.documentElement.classList.toggle('graph-expanded',fallback);
+ document.documentElement.classList.toggle('app-fullscreen',a);
+ $('tooltip').hidden=true;
+}
+async function toggleGraphFullscreen(){
+ const center=graphCenter();appFullNotice=false;
+ if(center.classList.contains('expanded-graph'))center.classList.remove('expanded-graph');
+ else if(document.fullscreenElement===center){try{await document.exitFullscreen()}catch(e){console.warn(e)}}
+ else {try{if(!center.requestFullscreen)throw Error('Fullscreen unavailable');await center.requestFullscreen()}catch(e){center.classList.add('expanded-graph')}}
+ syncFullscreen();
+}
+async function toggleAppFullscreen(){
+ appFullNotice=false;
+ try{if(document.fullscreenElement===document.documentElement)await document.exitFullscreen();else {if(!document.documentElement.requestFullscreen)throw Error('Fullscreen unavailable');await document.documentElement.requestFullscreen()}}
+ catch(e){appFullNotice=true}
+ syncFullscreen();
+}
+function fullscreenKeys(e){
+ if(e.key==='Escape'&&graphCenter().classList.contains('expanded-graph')){graphCenter().classList.remove('expanded-graph');syncFullscreen();return}
+ if(e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.target.closest?.('input,textarea,select,[contenteditable]'))return;
+ if(e.code==='KeyF'&&tab==='graph'){e.preventDefault();toggleGraphFullscreen()}
+}
+
+async function init(){applyLocale();$('mode').textContent=t('loading');try{if(window.ELECTROGRAPH_DATA){data=window.ELECTROGRAPH_DATA;mode='demo'}else{let [g,h]=await Promise.all([fetch('/api/graph'),fetch('/api/health')]);if(!g.ok||!h.ok)throw Error('API');data=await g.json();mode=(await h.json()).mode}nodes=new Map(data.nodes.map(n=>[n.id,n]));cats=new Map(data.categories.map(c=>[c.id,c]));activeCats=new Set(cats.keys());bind();applyLocale();if(document.fonts){const remeasure=()=>{metricsLocale='';mapCache=null;if(tab==='graph')renderGraph()};document.fonts.ready.then(remeasure);document.fonts.addEventListener('loadingdone',remeasure)}}catch(e){$('mode').textContent=t('failed');$('mode').classList.add('error');$('graphNote').textContent=t('failed');$('viewTitle').textContent=t('failed');$('graphNote').classList.add('error-box');console.error(e)}}init();
+</script></body></html>
