@@ -34,7 +34,3 @@ For a Python-only server demo: create a virtual environment, `pip install -r req
 **Verification and limits:** Data validation and demo API unit tests passed. Chromium headless tested 165 complete labels and 289 edges without visible formula frames or overlapping formula hit areas in English and Persian at desktop and mobile widths, plus selection, zoom and graph fullscreen. The test used fallback fonts and embedded data. Live Docker/Neo4j execution and actual CDN font download could not be tested in the build environment. This curated educational dataset does not exhaust the field and has not undergone independent scientific peer review. Undated formulas are intentionally undated; historical milestones are not necessarily the first appearance of modern notation. Technical reading links may be domain-level references. This is a local read-only web application, not an authenticated public service. For public deployment add HTTPS, authentication/authorization, rate limits, backups, and security review.
 
 See `README-fa.md` for detailed Persian instructions.
-
-## Publication
-
-This source archive is ready to commit to a public GitHub repository. See [PUBLISH-fa.md](PUBLISH-fa.md) for Windows instructions. A public source repository is not a public Neo4j deployment. No project-wide software license has been selected; the repository owner should choose one before inviting reuse or contributions. External reference links and the font dependency retain their respective terms.
