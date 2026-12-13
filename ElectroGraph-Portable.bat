@@ -105,7 +105,7 @@ function StartNeo {
     $psi.Arguments='-Xms128m -Xmx768m -Dfile.encoding=UTF-8 --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED -cp "'+$neoCP+'" NeoBridge "'+$dataPath+'" "'+$neoState.RunDir+'"'
     $psi.UseShellExecute=$false;$psi.CreateNoWindow=$true;$psi.RedirectStandardInput=$true;$psi.RedirectStandardOutput=$true;$psi.RedirectStandardError=$true
     $psi.StandardOutputEncoding=$utf8;$psi.StandardErrorEncoding=$utf8
-    
+
     $neoState.Process=[Diagnostics.Process]::Start($psi)
     $neoState.ErrorTask=$neoState.Process.StandardError.ReadToEndAsync()
     Log NEO4J ('Java bridge process started; PID '+$neoState.Process.Id)
