@@ -165,7 +165,7 @@ try {
     try {
         $zip=[IO.Compression.ZipFile]::Open($partial,[IO.Compression.ZipArchiveMode]::Create)
         try {
-            $include=@('ElectroGraph-Portable.bat','Prepare-Offline-Package.bat','README.md','README-fa.md','.gitignore')
+            $include=@('ElectroGraph-Portable.bat','Prepare-Offline-Package.bat','README.md','README-fa.md','LICENSE','.gitignore')
             foreach($file in @(Get-ChildItem -LiteralPath $root -File -Force | Where-Object {$_.Name -in $include})){
                 [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,$file.FullName,('ElectroGraph/'+$file.Name),[IO.Compression.CompressionLevel]::Optimal)|Out-Null
             }
@@ -184,5 +184,5 @@ try {
     Say 'The runtime directory contains the official engines and Java. No installation or PATH changes.'
     Say 'Keep runtime with this project; downloads is a removable cache, not a runtime dependency.'
     Say ('OFFLINE PACKAGE: '+$final)
-    Say 'Copy this ZIP to any compatible Windows x64 computer; no downloads are needed there.'
+    Say 'Copy this ZIP to any compatible Windows x64 computer; no downloads are needed there.' 
 } catch {Say ('ERROR '+$_.Exception.Message);Say ('Diagnostics saved: '+$logDir);exit 1} finally {if(Test-Path -LiteralPath $stage){try{Remove-Item -LiteralPath $stage -Recurse -Force}catch{Say ('WARN stage cleanup: '+$_.Exception.Message)}}}

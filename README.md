@@ -1,5 +1,7 @@
 # ElectroGraph
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 [فارسی](README-fa.md) · English
 
 An interactive, bilingual electronics knowledge graph for Windows. Explore mathematical dependencies, conceptual connections and documented historical relationships between electronics formulas on a single circular map. The application uses **Neo4j Embedded** for graph queries and the official **Gephi Toolkit** for network layout analysis, with a portable local server and offline LaTeX rendering.
@@ -111,4 +113,10 @@ python source/build_bat.py
 - [MathJax](https://www.mathjax.org/)
 - [Vazirmatn](https://github.com/rastikerdar/vazirmatn)
 
-Runtime archives, binaries, logs, personal reports and secrets are excluded from Git. Third-party components remain subject to their own licenses; the builder retains distribution license files and obtains the Vazirmatn OFL text. The MathJax license is included in `source/math/`. No separate license has been assigned to the project code; public visibility is not an open-source license. Review distribution terms before publishing a binary release.
+Runtime archives, binaries, logs, personal reports and secrets are excluded from Git. Third-party components remain subject to their own licenses; the builder retains distribution license files and obtains the Vazirmatn OFL text. The MathJax license is included in `source/math/`. Review distribution terms before publishing a binary release.
+
+## License
+
+ElectroGraph's original source code and project-owned documentation are licensed under the [MIT License](LICENSE) (SPDX: `MIT`). Copyright (c) 2026 Hamid Valinejad Jalili.
+
+Third-party components, including Neo4j, Gephi Toolkit, Eclipse Temurin/OpenJDK, MathJax and Vazirmatn, retain their respective licenses. The MIT license does not relicense these components or third-party assets. Preserve their license and notice files and satisfy applicable redistribution obligations when publishing an offline binary package.
