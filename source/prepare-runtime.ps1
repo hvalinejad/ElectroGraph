@@ -184,5 +184,5 @@ try {
     Say 'The runtime directory contains the official engines and Java. No installation or PATH changes.'
     Say 'Keep runtime with this project; downloads is a removable cache, not a runtime dependency.'
     Say ('OFFLINE PACKAGE: '+$final)
-    Say 'Copy this ZIP to any compatible Windows x64 computer; no downloads are needed there.' 
+    Say 'Copy this ZIP to any compatible Windows x64 computer; no downloads are needed there.'
 } catch {Say ('ERROR '+$_.Exception.Message);Say ('Diagnostics saved: '+$logDir);exit 1} finally {if(Test-Path -LiteralPath $stage){try{Remove-Item -LiteralPath $stage -Recurse -Force}catch{Say ('WARN stage cleanup: '+$_.Exception.Message)}}}
