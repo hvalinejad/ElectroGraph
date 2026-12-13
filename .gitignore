@@ -18,3 +18,27 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# Optional downloaded Gephi dependency
+gephi/gephi-toolkit.jar
+*.class
+
+source/gephi/gephi-toolkit.jar
+
+# Third-party portable runtime, download cache and build outputs
+runtime/
+runtime-stage-*/
+downloads/
+dashboard-test.png
+
+# Private reports, local diagnostics, and portable runtime backups
+*.docx
+*.pdf
+~$*
+report_workspace/
+prepare-logs/
+runtime*/
+*.partial
+*.jar
+*.jks
+*.pfx

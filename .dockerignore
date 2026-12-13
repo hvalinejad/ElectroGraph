@@ -1,8 +1,0 @@
-__pycache__
-**/__pycache__
-.venv
-.env
-.git
-*.zip
-demo.html
-tests

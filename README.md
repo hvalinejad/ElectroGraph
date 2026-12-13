@@ -1,36 +1,114 @@
-# ElectroGraph — Electronics Knowledge Atlas
+# ElectroGraph
 
-**Version 2.4.0** · [راهنمای فارسی](README-fa.md)
+[فارسی](README-fa.md) · English
 
-A bilingual Persian (RTL, Vazir) / English electronics formula atlas with light/dark themes, a single adaptive circular SVG knowledge graph with borderless, unabridged formula labels, formula search, domain and edge filters, a historical timeline, a formula library, shortest-path exploration and JSON export. Seed dataset: 165 formulas, 289 relationships, 12 domains, 14 dated milestone records, 11 sample derivation notes.
+An interactive, bilingual electronics knowledge graph for Windows. Explore mathematical dependencies, conceptual connections and documented historical relationships between electronics formulas on a single circular map. The application uses **Neo4j Embedded** for graph queries and the official **Gephi Toolkit** for network layout analysis, with a portable local server and offline LaTeX rendering.
 
-Select a formula to highlight direct links, upstream mathematical dependencies, downstream uses and recorded historical links, without leaving the map. All formulas stay in the graph; use Fit, Zoom to selection, or Fit highlighted to navigate. Text is displayed in full rather than truncated, but zoom is needed to read the dense overview. Sources, animated reflow, full-screen modes and reduced-motion support are included.
+## Features
 
-**Quick preview:** Open `demo.html` in a modern browser. The embedded dataset and local BFS path search work without a server; this mode does not connect to Neo4j. Vazir is fetched from a CDN, with a system fallback if offline.
+- 165 formulas across 12 electronics domains, with 289 typed formula-to-formula relationships.
+- One circular graph; selecting a formula highlights related nodes without navigating into a separate graph.
+- Full LaTeX expressions rendered as precomputed MathJax SVG; no runtime CDN or math library download.
+- Persian (RTL) and English (LTR), Vazirmatn when the portable font assets are prepared, light/dark themes, zoom, pan, animated transitions and fullscreen.
+- Single-screen dashboard, collapsible panels, formula search, library, historical timeline, scientific reference links and shortest-path explorer.
+- Engine selection, real engine self-tests, GEXF import/export and JSON export.
+- Local CMD logging and persistent diagnostic logs.
 
-**Real Neo4j:** Install Docker + Compose; copy `.env.example` to `.env`, set a unique nonempty password before first launch (keep the existing database password if upgrading), and run:
+## Dataset
 
-```sh
-docker compose up --build -d
-docker compose ps
-docker compose logs -f web
+| Relation | Count | Meaning |
+| --- | ---: | --- |
+| `CONCEPT` | 148 | Conceptual connection |
+| `DERIVATION` | 136 | Mathematical dependency |
+| `HISTORICAL` | 5 | Recorded historical relationship |
+| Total | 289 | Formula-to-formula edges |
+
+The 12 categories span circuit fundamentals, passive components, AC, analog electronics, semiconductors, electromagnetism, power electronics, digital electronics, signal processing, RF, control and measurement. This is a curated educational dataset, not an exhaustive or independently peer-reviewed encyclopedia. Mathematical dependency does not establish historical chronology. Source links are stored in the dataset; external reference pages require internet access.
+
+## Quick start (Windows x64)
+
+**This repository is the source and offline-package builder, not the prebuilt binary runtime.** The first preparation needs internet access (or the official archives and their checksum files in `downloads/`). No Docker, installed JDK, Neo4j service, Gephi Desktop, Python or Node.js is required for end-user execution.
+
+1. Download or clone the repository into a writable folder.
+2. Double-click `Prepare-Offline-Package.bat` once. It downloads the pinned official distributions, verifies archive checksums, extracts a portable JDK and Neo4j, compiles both Java adapters, runs engine smoke tests and obtains the Persian font assets.
+3. After successful preparation, keep `runtime/` beside `ElectroGraph-Portable.bat`. A complete offline ZIP is also created in the parent directory. Extract that ZIP on another compatible Windows x64 computer for offline use.
+4. Double-click `ElectroGraph-Portable.bat`. The default browser opens the loopback dashboard (normally `http://127.0.0.1:8765/`; see CMD for the actual port). Keep the CMD window open.
+5. Select Neo4j or Gephi in the engine bar. Use **Test engines** to check their availability. Preview is explicitly labeled and is not a substitute for a real engine test.
+
+Run from PowerShell to request startup tests:
+
+```powershell
+.\ElectroGraph-Portable.bat --test
 ```
 
-Open `http://localhost:8000`. Neo4j Browser: `http://localhost:7474`, user `neo4j`, password from `.env`. API docs: `http://localhost:8000/docs`. All published ports are bound to localhost. Docker builds require network access; the Vazir font is installed from npm at build time, not included in this archive. `docker compose down` stops containers while keeping the database volume; `down -v` deletes it. Changing `.env` does not reset an existing Neo4j database password.
+The launcher uses built-in Windows PowerShell 5.1 and a browser. Runtime binaries stay in the local project folder; no PATH changes or system-wide service installation are required. The server binds to loopback only; it is not intended for public web hosting.
 
-## API and graph model
+## How the engines work
 
-- `GET /api/health`: connection state; `mode=neo4j` confirms database mode.
-- `GET /api/graph`: bilingual category and formula properties and typed edges.
-- `GET /api/path?start=ohm&end=buck&directed=false&kind=all`: shortest path, maximum 20 edges. `kind` may be `CONCEPT`, `DERIVATION`, `HISTORICAL` or `all`.
-- `Formula` and `Category` nodes have unique IDs. Formula nodes connect through `IN_CATEGORY`, `CONCEPT` (pedagogical relation), `DERIVATION` (mathematical dependency, not a standalone proof), and `HISTORICAL` (documented influence, source URL attached). Neo4j mode uses parameterized Cypher and `shortestPath`. The local demo uses BFS. No silent fallback from a broken Neo4j connection.
+| Component | Pinned dependency | Purpose |
+| --- | --- | --- |
+| Java | Eclipse Temurin JDK 21.0.8+9, Windows x64 | Portable Java runtime and compiler |
+| Neo4j | Community 5.26.35 | Embedded property graph, Cypher queries and shortest paths |
+| Gephi | Toolkit 0.11.3 | Official Graph API and ForceAtlas2 layout |
+| MathJax | 3.2.2 (build time) | LaTeX-to-SVG cache generation |
+| Vazirmatn | 33.003 | Persian web font |
+
+Neo4j creates a temporary local database, seeds `Formula` and `Category` nodes and typed relationships from `graph.json`, and communicates through a private JSON stdin/stdout protocol with the PowerShell launcher. It does not need a Bolt server. The dashboard can retrieve the graph and request a Cypher shortest path through local HTTP endpoints.
+
+Gephi builds a directed typed multigraph, runs the actual ForceAtlas2 algorithm for 300 iterations and exports the resulting coordinates in GEXF. The UI maps the layout's angular ordering onto its readable circular sectors; the displayed circular graph is not a raw ForceAtlas2 plot. Neo4j and Gephi serve different purposes and neither is emulated under its name.
+
+The preview mode uses embedded data if the official runtime is unavailable; it does not mark unavailable engines as passing.
+
+## Verification and diagnostics
+
+A Windows preparation run reported successful official-engine tests: Neo4j returned 165 formulas, 289 formula relationships, 12 categories and a three-hop Cypher path; Gephi reported 165 nodes, 289 edges, 300 ForceAtlas2 iterations and 165 exported positions. The preparation ZIP was created successfully. The Gephi run emitted a Java module-access warning; the launcher and preparation script include `--add-opens=java.base/java.net=ALL-UNNAMED` to address it. Live Neo4j availability in the dashboard was not confirmed after the shared-state launcher correction. The preparation tests alone do not prove live browser integration.
+
+Preparation logs are in `prepare-logs/`. Runtime logs are shown in CMD and saved under `%LOCALAPPDATA%\ElectroGraph\logs` when possible. If preparation says `runtime already exists`, do not delete the runtime: use the launcher instead. To deliberately rebuild, stop the application and rename the existing runtime first. Keep `downloads/` to reuse verified archives.
+
+When the dashboard reports Neo4j unavailable, run the launcher with `--test` and inspect the startup log. If running, check the actual port from CMD, for example:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8765/api/health
+```
+
+A successful preparation does not imply a successful live connection. Do not treat preview data as a database test.
+
+## Source layout
+
+```text
+ElectroGraph-Portable.bat       # generated standalone launcher + UI payload
+Prepare-Offline-Package.bat    # Windows dependency preparation
+source/
+  launcher.ps1                 # loopback server and engine communication
+  prepare-runtime.ps1          # downloads, validation, compilation, tests, ZIP
+  static/                     # dashboard HTML, CSS, JS, cached SVG equations
+  data/                       # formula records, LaTeX and graph JSON
+  neo4j/NeoBridge.java         # official Neo4j adapter
+  gephi/GephiBridge.java        # official Gephi adapter
+  gephi/graph.gexf              # graph exchange seed
+  math/render_math.cjs          # MathJax rendering at development time
+  build_data.py                # dataset generator
+  build_bat.py                 # launcher and GEXF generator
+  tests/dashboard_smoke.py     # browser smoke test (simulated unavailable engines)
+```
 
 ## Development
 
-Edit `data/formulas.txt` (eight pipe-separated fields) and `build_data.py` (categories, history, edge classification and derivation notes). Run `python build_data.py` and `python build_demo.py` to regenerate the JSON and HTML. Rebuild the Docker service to seed updated records. The seed uses additive MERGE operations; old records or changed edge types are not automatically deleted. Back up before removing data via Cypher.
+Python is needed only for development scripts. After editing data, regenerate the data and the LaTeX SVG cache before rebuilding the launcher. Node.js and `mathjax-full@3.2.2` are needed only to regenerate the cache. Use `source/build_bat.py` to rebuild the BAT and GEXF. The browser test requires Python Playwright and Chromium (set `CHROMIUM_PATH` to its executable). It deliberately simulates unavailable engines and does not replace the real Windows preparation tests.
 
-For a Python-only server demo: create a virtual environment, `pip install -r requirements.txt`, then `python -m uvicorn app:app --reload`. Default `GRAPH_MODE=demo` can be overridden with `GRAPH_MODE=neo4j`, `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD`, `NEO4J_DATABASE` (default neo4j). To test: install `httpx` and run `python -m unittest discover -s tests -v`.
+```sh
+python source/build_data.py
+npm install --no-save mathjax-full@3.2.2
+node source/math/render_math.cjs
+python source/build_bat.py
+```
 
-**Verification and limits:** Data validation and demo API unit tests passed. Chromium headless tested 165 complete labels and 289 edges without visible formula frames or overlapping formula hit areas in English and Persian at desktop and mobile widths, plus selection, zoom and graph fullscreen. The test used fallback fonts and embedded data. Live Docker/Neo4j execution and actual CDN font download could not be tested in the build environment. This curated educational dataset does not exhaust the field and has not undergone independent scientific peer review. Undated formulas are intentionally undated; historical milestones are not necessarily the first appearance of modern notation. Technical reading links may be domain-level references. This is a local read-only web application, not an authenticated public service. For public deployment add HTTPS, authentication/authorization, rate limits, backups, and security review.
+## References and distribution
 
-See `README-fa.md` for detailed Persian instructions.
+- [Neo4j embedded Java API](https://neo4j.com/docs/java-reference/current/java-embedded/setup/)
+- [Gephi Toolkit](https://gephi.org/toolkit/)
+- [Eclipse Temurin](https://adoptium.net/)
+- [MathJax](https://www.mathjax.org/)
+- [Vazirmatn](https://github.com/rastikerdar/vazirmatn)
+
+Runtime archives, binaries, logs, personal reports and secrets are excluded from Git. Third-party components remain subject to their own licenses; the builder retains distribution license files and obtains the Vazirmatn OFL text. The MathJax license is included in `source/math/`. No separate license has been assigned to the project code; public visibility is not an open-source license. Review distribution terms before publishing a binary release.
